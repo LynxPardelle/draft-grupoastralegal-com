@@ -149,9 +149,13 @@
         "whatsapp": "Send WhatsApp",
         "email": "Send email"
       },
-      "shortcut": "Estimate a possible ISAI refund",
+      "shortcut": "ISAI calculator",
       "fast": "Chat on WhatsApp",
-      "safe": "Start with the topic and city. Please keep files private until we agree on a channel."
+      "safe": "Start with the topic and city. Please keep files private until we agree on a channel.",
+      "guidesTitle": "Legal guides in Spanish",
+      "guidesLink0": "Sucesiones y testamentos · ES",
+      "guidesLink1": "Litigio civil · ES",
+      "guidesLink2": "Propiedad intelectual · ES"
     }
   }
 }

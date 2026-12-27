@@ -715,7 +715,8 @@
         "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
         "components": [
           "moreLink0",
-          "moreLink1"
+          "moreLink1",
+          "moreLink2"
         ]
       }
     },
@@ -725,14 +726,25 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink0",
       "config": {
         "text": "",
-        "href": "/registro-de-marca",
-        "classes": "secondaryAction ank-color-titleColor"
+        "href": "/propiedad-intelectual",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
       }
     },
     {
       "id": "moreLink1",
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.moreLink1",
+      "config": {
+        "text": "",
+        "href": "/registro-de-marca",
+        "classes": "secondaryAction ank-color-titleColor"
+      }
+    },
+    {
+      "id": "moreLink2",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.moreLink2",
       "config": {
         "text": "",
         "href": "/soft-landing-empresas-chinas",

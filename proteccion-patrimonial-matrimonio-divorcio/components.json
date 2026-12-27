@@ -715,7 +715,9 @@
         "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
         "components": [
           "moreLink0",
-          "moreLink1"
+          "moreLink1",
+          "moreLink2",
+          "moreLink3"
         ]
       }
     },
@@ -725,8 +727,9 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink0",
       "config": {
         "text": "",
-        "href": "/recursos-legales",
-        "classes": "secondaryAction ank-color-titleColor"
+        "href": "/divorcio-y-convenios",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
       }
     },
     {
@@ -735,8 +738,31 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink1",
       "config": {
         "text": "",
-        "href": "/servicios",
-        "classes": "secondaryAction ank-color-titleColor"
+        "href": "/capitulaciones-y-proteccion-patrimonial",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "moreLink2",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.moreLink2",
+      "config": {
+        "text": "",
+        "href": "/sucesiones-y-testamentos",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "moreLink3",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.moreLink3",
+      "config": {
+        "text": "",
+        "href": "/litigio-civil",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
       }
     },
     {

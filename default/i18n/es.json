@@ -149,9 +149,13 @@
         "whatsapp": "Enviar WhatsApp",
         "email": "Enviar correo"
       },
-      "shortcut": "Calcular una posible devolución de ISAI",
+      "shortcut": "Calculadora de ISAI",
       "fast": "Escribir por WhatsApp",
-      "safe": "Para empezar, cuéntanos el tema y tu ciudad. Evita enviar expedientes por mensaje."
+      "safe": "Para empezar, cuéntanos el tema y tu ciudad. Evita enviar expedientes por mensaje.",
+      "guidesTitle": "Herencias, contratos y propiedad intelectual",
+      "guidesLink0": "Sucesiones y testamentos",
+      "guidesLink1": "Litigio civil",
+      "guidesLink2": "Propiedad intelectual"
     }
   }
 }

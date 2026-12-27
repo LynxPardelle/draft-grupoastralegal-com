@@ -101,7 +101,13 @@
       "contactTitle": "需要选择路径？",
       "contactDescription": "简短初步评估可以帮助识别所需文件和第一项决策。",
       "contactLabel": "预约评估",
-      "directory": "服务领域"
+      "directory": "服务领域",
+      "extraTitle": "西班牙语法律指南",
+      "extraLink0": "Sucesiones y testamentos · ES",
+      "extraLink1": "Litigio civil · ES",
+      "extraLink2": "Propiedad intelectual · ES",
+      "extraLink3": "Divorcio y convenios · ES",
+      "extraLink4": "Capitulaciones y protección patrimonial · ES"
     }
   }
 }

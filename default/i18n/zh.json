@@ -149,9 +149,13 @@
         "whatsapp": "发送 WhatsApp",
         "email": "发送邮件"
       },
-      "shortcut": "估算购房税退税金额",
+      "shortcut": "购房税计算器",
       "fast": "通过 WhatsApp 咨询",
-      "safe": "首次联系只需说明主题和所在城市，无需发送文件。"
+      "safe": "首次联系只需说明主题和所在城市，无需发送文件。",
+      "guidesTitle": "西班牙语法律指南",
+      "guidesLink0": "Sucesiones y testamentos · ES",
+      "guidesLink1": "Litigio civil · ES",
+      "guidesLink2": "Propiedad intelectual · ES"
     }
   }
 }

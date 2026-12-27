@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "propiedad-intelectual",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Servicios legales",
+      "title": "¿Necesitas registrar una marca o solicitar una patente?",
+      "summary": "Si quieres distinguir tus productos o servicios por un nombre o logotipo, empieza por revisar la marca. Si desarrollaste una solución técnica, pregunta por la viabilidad de una patente antes de presentar los detalles al público. Una empresa puede necesitar ambas revisiones para un mismo producto.",
+      "sections": [
+        {
+          "heading": "La identidad de tu producto",
+          "text": "Para revisar una marca prepara el nombre, una versión del diseño y una lista concreta de lo que vendes o planeas vender. Comenta si otra empresa ya utiliza un signo similar y si tienes registros de otros países."
+        },
+        {
+          "heading": "El funcionamiento de tu invención",
+          "text": "Para la primera llamada describe el problema que resuelves y si ya mostraste el desarrollo a terceros. Reserva los planos, fórmulas y archivos técnicos para el canal que acuerdes con el despacho."
+        },
+        {
+          "heading": "Un ejemplo para distinguirlas",
+          "text": "Si lanzas un envase con un dosificador nuevo, el nombre comercial del producto puede motivar una búsqueda de marca. El mecanismo del dosificador merece una revisión técnica independiente. La apariencia del envase también puede requerir una consulta sobre diseño industrial."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20propiedad%20intelectual.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "choiceTitle": "Elige qué necesitas proteger",
+      "choiceLink0": "Registro de marca",
+      "choiceLink1": "Registro de patentes",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿El nombre de la empresa protege por sí solo la marca?",
+          "a": "La denominación de la sociedad y la marca cumplen funciones distintas. Revisa por separado el nombre que vas a usar frente a clientes y los productos o servicios que identifica."
+        },
+        {
+          "q": "¿Puedo proteger el nombre y el logotipo?",
+          "a": "Lleva las versiones que usas juntas y por separado. La estrategia de solicitud depende del signo, los antecedentes y el presupuesto."
+        },
+        {
+          "q": "¿Qué pasa si el producto ya se mostró en una feria?",
+          "a": "Anota la fecha, el lugar, el material que se exhibió y quién pudo verlo. Consulta cuanto antes cómo afecta esa divulgación a las opciones disponibles."
+        },
+        {
+          "q": "¿Mi registro extranjero sirve en México?",
+          "a": "Indica en qué país solicitaste protección, quién aparece como titular y la fecha de presentación. Hay que verificar si existe cobertura en México y qué trámite corresponde."
+        },
+        {
+          "q": "¿Qué debo incluir en el presupuesto?",
+          "a": "Pide que se distingan búsqueda, preparación, tarifas oficiales, respuestas a requerimientos y seguimiento. Pregunta si el monto cambia por clase o por solicitud."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Ley Federal de Protección a la Propiedad Industrial, artículos 170 a 173 y 214 a 230"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Soft landing para empresas internacionales",
+      "relatedLink1": "Materiales de Trabajo",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

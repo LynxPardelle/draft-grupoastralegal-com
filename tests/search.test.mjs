@@ -77,3 +77,34 @@ test('The questions in the search graph match reader-facing answers in every loc
     }
   }
 });
+
+test('Unapproved Spanish guides are reachable, localized and excluded from indexing', () => {
+  const review = pages.filter(route => read(route.pageId + '/page-config').metadata?.review === 'pending-legal-review');
+  const rootLinks = new Set();
+  const allPaths = new Set(site.routes.map(route => route.path));
+  const visit = id => {
+    if (rootLinks.has(id)) return;
+    rootLinks.add(id);
+    const components = read(id + '/components').components;
+    for (const {config:{href} = {}} of components) {
+      if (!href?.startsWith('/')) continue;
+      assert.ok(allPaths.has(href), id + ' -> ' + href);
+      visit(site.routes.find(r => r.path === href).pageId);
+    }
+  };
+  for (const route of pages.filter(r => !site.sitemap.excludePaths.includes(r.path))) visit(route.pageId);
+  for (const {path, pageId, language} of review) {
+    const cfg = read(pageId + '/page-config');
+    assert.equal(language, 'es');
+    assert.ok(site.sitemap.excludePaths.includes(path));
+    assert.match(cfg.seo.robots, /\bnoindex\b/);
+    assert.equal(cfg.metadata.status, 'local-draft');
+    assert.ok(rootLinks.has(pageId), path);
+    const header = read(pageId + '/components').components.find(v => v.id === 'headerActions');
+    assert.equal(header.config.components.includes('languageMenu'), false, path);
+    const copy = read(pageId + '/i18n/es').dictionary.page;
+    assert.ok(copy.notice && copy.byline && copy.direct);
+    assert.doesNotMatch(JSON.stringify(copy), /\[COMPLETAR|\bTODO\b/);
+  }
+  assert.equal(site.runtime.analytics.enabled, false);
+});

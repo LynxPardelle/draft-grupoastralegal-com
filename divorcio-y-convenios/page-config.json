@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "pageId": "divorcio-y-convenios",
+  "domain": "grupoastralegal.com",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "contentPage",
+    "siteFooter"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "local-draft",
+    "owner": "Astra Legal",
+    "review": "pending-legal-review",
+    "updatedAt": "2026-12-27"
+  },
+  "seo": {
+    "robots": "noindex,nofollow",
+    "canonical": {
+      "es": "https://grupoastralegal.com/divorcio-y-convenios"
+    },
+    "title": {
+      "es": "Divorcio y convenios familiares en México | Astra Legal"
+    },
+    "description": {
+      "es": "Prepara una consulta de divorcio en México. Revisa los temas de un convenio, los acuerdos sobre hijos y bienes y qué documentos reunir para tu cita."
+    },
+    "openGraph": {
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "url": {
+        "es": "https://grupoastralegal.com/divorcio-y-convenios"
+      },
+      "title": {
+        "es": "Divorcio y convenios familiares en México | Astra Legal"
+      },
+      "description": {
+        "es": "Prepara una consulta de divorcio en México. Revisa los temas de un convenio, los acuerdos sobre hijos y bienes y qué documentos reunir para tu cita."
+      }
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "title": {
+        "es": "Divorcio y convenios familiares en México | Astra Legal"
+      },
+      "description": {
+        "es": "Prepara una consulta de divorcio en México. Revisa los temas de un convenio, los acuerdos sobre hijos y bienes y qué documentos reunir para tu cita."
+      }
+    }
+  },
+  "analytics": {
+    "sectionIds": [
+      "main-content",
+      "site-footer"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/divorcio-y-convenios#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Divorcio y convenios familiares en México",
+                "item": "https://grupoastralegal.com/divorcio-y-convenios"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/divorcio-y-convenios#servicio",
+            "@type": "Service",
+            "name": "Divorcio y convenios familiares en México",
+            "description": "Prepara una consulta de divorcio en México. Revisa los temas de un convenio, los acuerdos sobre hijos y bienes y qué documentos reunir para tu cita.",
+            "url": "https://grupoastralegal.com/divorcio-y-convenios",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/divorcio-y-convenios#pagina",
+            "@type": "FAQPage",
+            "url": "https://grupoastralegal.com/divorcio-y-convenios",
+            "name": "Divorcio y convenios familiares en México",
+            "description": "Prepara una consulta de divorcio en México. Revisa los temas de un convenio, los acuerdos sobre hijos y bienes y qué documentos reunir para tu cita.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/divorcio-y-convenios#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/divorcio-y-convenios#servicio"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Puedo pedir orientación si aún no tenemos un acuerdo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Identifica los temas en desacuerdo y las decisiones urgentes. El despacho puede revisar las alternativas conforme a la legislación aplicable."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si no tenemos hijos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Conviene revisar si quedan bienes, deudas, vivienda u otras obligaciones por resolver. Prepara el acta de matrimonio y los acuerdos patrimoniales que existan."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo organizo los gastos de los hijos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Separa gastos habituales como alimentos y transporte de los extraordinarios como ciertos gastos médicos. Anota quién los cubre y qué comprobantes conservas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué hago si ya hay un convenio firmado?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lleva el texto completo, la resolución que lo aprobó si existe y los comprobantes de cumplimiento. Explica qué cambió y desde cuándo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo estimar tiempos y honorarios?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La entidad, los asuntos por resolver y la existencia de un procedimiento previo son datos clave. Pide un presupuesto por etapa e identifica qué sucede si se requiere una audiencia adicional."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "herencia-inmuebles-varios-estados",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Sucesiones y testamentos",
+      "title": "¿Dónde se tramita una herencia con inmuebles en varios estados?",
+      "summary": "Para saber dónde iniciar un juicio sucesorio, empieza por identificar el último domicilio de la persona fallecida. Ese es el primer criterio del artículo 89, fracción V, del Código Nacional de Procedimientos Civiles y Familiares cuando rige el caso. La inscripción de cada inmueble requiere una revisión aparte en el lugar donde se ubica.",
+      "sections": [
+        {
+          "heading": "Distingue el domicilio de la ubicación de los bienes",
+          "text": "Si el acta de defunción menciona un hospital de otra ciudad, verifica dónde vivía la persona. Busca documentos que permitan aclararlo. Si desconoces el domicilio o estaba en otro país, indícalo desde la primera consulta para revisar la competencia del juzgado y las normas aplicables."
+        },
+        {
+          "heading": "Haz una ficha por casa, departamento o terreno",
+          "text": "Anota entidad, municipio, tipo de propiedad, titular que aparece en la escritura, folio registral si lo conoces y datos de una posible hipoteca. Si hay copropietarios, identifica qué parte pertenecía a la persona fallecida. Marca como pendiente cualquier dato que no hayas confirmado."
+        },
+        {
+          "heading": "Si falta una escritura, aclara qué ocurrió",
+          "text": "Perder una copia y tener una compraventa que nunca se formalizó plantean problemas distintos. Busca datos de la notaría, inscripciones anteriores, contratos y comprobantes. Pregunta qué derecho puede acreditarse, qué documentos hacen falta y cuánto costaría formalizar e inscribir la adjudicación en cada entidad."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20herencias%20y%20testamentos.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Nacional de Procedimientos Civiles y Familiares · arts. 89, 684, 739, 777 y 808 (PDF)"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Sucesiones y testamentos",
+      "relatedLink1": "¿Puedo participar en una sucesión en México si vivo en otro país?",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

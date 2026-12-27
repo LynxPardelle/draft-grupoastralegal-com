@@ -101,7 +101,13 @@
       "contactTitle": "Need to choose a route?",
       "contactDescription": "A short initial assessment can help identify the documents and first decision.",
       "contactLabel": "Schedule assessment",
-      "directory": "Practice areas"
+      "directory": "Practice areas",
+      "extraTitle": "Legal guides in Spanish",
+      "extraLink0": "Sucesiones y testamentos · ES",
+      "extraLink1": "Litigio civil · ES",
+      "extraLink2": "Propiedad intelectual · ES",
+      "extraLink3": "Divorcio y convenios · ES",
+      "extraLink4": "Capitulaciones y protección patrimonial · ES"
     }
   }
 }

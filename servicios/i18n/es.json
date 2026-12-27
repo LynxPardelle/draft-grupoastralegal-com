@@ -101,7 +101,13 @@
       "contactTitle": "¿Necesitas elegir una ruta?",
       "contactDescription": "Una valoración inicial breve puede ayudar a identificar documentos y primera decisión.",
       "contactLabel": "Agendar valoración",
-      "directory": "Áreas de atención"
+      "directory": "Áreas de atención",
+      "extraTitle": "Guías legales en español",
+      "extraLink0": "Sucesiones y testamentos",
+      "extraLink1": "Litigio civil",
+      "extraLink2": "Propiedad intelectual",
+      "extraLink3": "Divorcio y convenios",
+      "extraLink4": "Capitulaciones y protección patrimonial"
     }
   }
 }

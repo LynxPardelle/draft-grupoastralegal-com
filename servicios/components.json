@@ -39,7 +39,7 @@
           "serviceIndexEyebrow",
           "serviceIndexTitle",
           "serviceIndexDescription",
-          "areasHeading"
+          "extraGroup"
         ]
       }
     },
@@ -223,13 +223,95 @@
       }
     },
     {
-      "id": "areasHeading",
+      "id": "extraGroup",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "extraHeading",
+          "extraList"
+        ]
+      }
+    },
+    {
+      "id": "extraHeading",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.directory",
+      "valueInstructions": "set:config.text,i18n,page.extraTitle",
       "config": {
         "tag": "h2",
         "text": "",
         "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "extraList",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "extraLink0",
+          "extraLink1",
+          "extraLink2",
+          "extraLink3",
+          "extraLink4"
+        ]
+      }
+    },
+    {
+      "id": "extraLink0",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.extraLink0",
+      "config": {
+        "text": "",
+        "href": "/sucesiones-y-testamentos",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "extraLink1",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.extraLink1",
+      "config": {
+        "text": "",
+        "href": "/litigio-civil",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "extraLink2",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.extraLink2",
+      "config": {
+        "text": "",
+        "href": "/propiedad-intelectual",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "extraLink3",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.extraLink3",
+      "config": {
+        "text": "",
+        "href": "/divorcio-y-convenios",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "extraLink4",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.extraLink4",
+      "config": {
+        "text": "",
+        "href": "/capitulaciones-y-proteccion-patrimonial",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
       }
     }
   ]

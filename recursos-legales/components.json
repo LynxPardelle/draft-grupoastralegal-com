@@ -38,7 +38,8 @@
         "components": [
           "detailEyebrow",
           "detailTitle",
-          "detailSummary"
+          "detailSummary",
+          "readGroup"
         ]
       }
     },
@@ -625,6 +626,122 @@
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction"
+      }
+    },
+    {
+      "id": "readGroup",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "readHeading",
+          "readList"
+        ]
+      }
+    },
+    {
+      "id": "readHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.readTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "readList",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "readLink0",
+          "readLink1",
+          "readLink2",
+          "readLink3",
+          "readLink4",
+          "readLink5",
+          "readLink6"
+        ]
+      }
+    },
+    {
+      "id": "readLink0",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.readLink0",
+      "config": {
+        "text": "",
+        "href": "/sucesiones-y-testamentos",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "readLink1",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.readLink1",
+      "config": {
+        "text": "",
+        "href": "/diferencia-albacea-heredero",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "readLink2",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.readLink2",
+      "config": {
+        "text": "",
+        "href": "/que-hacer-si-impugnan-un-testamento",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "readLink3",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.readLink3",
+      "config": {
+        "text": "",
+        "href": "/herencia-inmuebles-varios-estados",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "readLink4",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.readLink4",
+      "config": {
+        "text": "",
+        "href": "/herencia-mexico-desde-el-extranjero",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "readLink5",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.readLink5",
+      "config": {
+        "text": "",
+        "href": "/como-hacer-un-testamento",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "readLink6",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.readLink6",
+      "config": {
+        "text": "",
+        "href": "/como-saber-si-hay-testamento",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
       }
     }
   ]

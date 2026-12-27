@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "pageId": "propiedad-intelectual",
+  "domain": "grupoastralegal.com",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "contentPage",
+    "siteFooter"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "local-draft",
+    "owner": "Astra Legal",
+    "review": "pending-legal-review",
+    "updatedAt": "2026-12-27"
+  },
+  "seo": {
+    "robots": "noindex,nofollow",
+    "canonical": {
+      "es": "https://grupoastralegal.com/propiedad-intelectual"
+    },
+    "title": {
+      "es": "Propiedad intelectual, marcas y patentes | Astra Legal"
+    },
+    "description": {
+      "es": "Distingue entre una marca y una patente en México. Identifica qué protege cada figura y elige qué revisar antes de lanzar tu producto o divulgar una invención."
+    },
+    "openGraph": {
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "url": {
+        "es": "https://grupoastralegal.com/propiedad-intelectual"
+      },
+      "title": {
+        "es": "Propiedad intelectual, marcas y patentes | Astra Legal"
+      },
+      "description": {
+        "es": "Distingue entre una marca y una patente en México. Identifica qué protege cada figura y elige qué revisar antes de lanzar tu producto o divulgar una invención."
+      }
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "title": {
+        "es": "Propiedad intelectual, marcas y patentes | Astra Legal"
+      },
+      "description": {
+        "es": "Distingue entre una marca y una patente en México. Identifica qué protege cada figura y elige qué revisar antes de lanzar tu producto o divulgar una invención."
+      }
+    }
+  },
+  "analytics": {
+    "sectionIds": [
+      "main-content",
+      "site-footer"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/propiedad-intelectual#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Propiedad intelectual, marcas y patentes",
+                "item": "https://grupoastralegal.com/propiedad-intelectual"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/propiedad-intelectual#servicio",
+            "@type": "Service",
+            "name": "Propiedad intelectual, marcas y patentes",
+            "description": "Distingue entre una marca y una patente en México. Identifica qué protege cada figura y elige qué revisar antes de lanzar tu producto o divulgar una invención.",
+            "url": "https://grupoastralegal.com/propiedad-intelectual",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/propiedad-intelectual#pagina",
+            "@type": "FAQPage",
+            "url": "https://grupoastralegal.com/propiedad-intelectual",
+            "name": "Propiedad intelectual, marcas y patentes",
+            "description": "Distingue entre una marca y una patente en México. Identifica qué protege cada figura y elige qué revisar antes de lanzar tu producto o divulgar una invención.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/propiedad-intelectual#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/propiedad-intelectual#servicio"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿El nombre de la empresa protege por sí solo la marca?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La denominación de la sociedad y la marca cumplen funciones distintas. Revisa por separado el nombre que vas a usar frente a clientes y los productos o servicios que identifica."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo proteger el nombre y el logotipo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lleva las versiones que usas juntas y por separado. La estrategia de solicitud depende del signo, los antecedentes y el presupuesto."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si el producto ya se mostró en una feria?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Anota la fecha, el lugar, el material que se exhibió y quién pudo verlo. Consulta cuanto antes cómo afecta esa divulgación a las opciones disponibles."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Mi registro extranjero sirve en México?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Indica en qué país solicitaste protección, quién aparece como titular y la fecha de presentación. Hay que verificar si existe cobertura en México y qué trámite corresponde."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué debo incluir en el presupuesto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pide que se distingan búsqueda, preparación, tarifas oficiales, respuestas a requerimientos y seguimiento. Pregunta si el monto cambia por clase o por solicitud."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
