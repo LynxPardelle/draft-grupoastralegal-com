@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Servicios legales en México para tu caso | Astra Legal",
-      "en": "Services | Astra Legal",
-      "zh": "服务 | Astra Legal"
+      "en": "Explore legal services by practice area | Astra Legal",
+      "zh": "墨西哥律师服务目录｜国际企业落地、税务与行政争议、家庭财产及知识产权咨询 | Astra Legal"
     },
     "description": {
       "es": "Compara servicios fiscales, familiares, laborales y de propiedad intelectual en México. Consulta qué documentos reunir y cómo pedir una valoración legal.",
-      "en": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
-      "zh": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。"
+      "en": "Compare legal services in Mexico for tax disputes, divorce, employment issues, company formation and intellectual property. Find help for your situation.",
+      "zh": "根据您在墨西哥需要处理的事项选择法律服务。企业可查看公司设立、商标注册与专利申请，个人和家庭可了解购房税款核查、离婚协议及劳动争议处理。目录也涵盖税务局通知、行政诉讼及政府采购咨询。每项服务介绍相关流程、准备材料和常见问题，方便您判断需要哪类协助，再通过 WhatsApp 联系律师或预约初步评估。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/servicios",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Servicios legales en México para tu caso | Astra Legal",
-        "en": "Services | Astra Legal",
-        "zh": "服务 | Astra Legal"
+        "en": "Explore legal services by practice area | Astra Legal",
+        "zh": "墨西哥律师服务目录｜国际企业落地、税务与行政争议、家庭财产及知识产权咨询 | Astra Legal"
       },
       "description": {
         "es": "Compara servicios fiscales, familiares, laborales y de propiedad intelectual en México. Consulta qué documentos reunir y cómo pedir una valoración legal.",
-        "en": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
-        "zh": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。"
+        "en": "Compare legal services in Mexico for tax disputes, divorce, employment issues, company formation and intellectual property. Find help for your situation.",
+        "zh": "根据您在墨西哥需要处理的事项选择法律服务。企业可查看公司设立、商标注册与专利申请，个人和家庭可了解购房税款核查、离婚协议及劳动争议处理。目录也涵盖税务局通知、行政诉讼及政府采购咨询。每项服务介绍相关流程、准备材料和常见问题，方便您判断需要哪类协助，再通过 WhatsApp 联系律师或预约初步评估。"
       },
       "url": {
         "es": "https://grupoastralegal.com/servicios",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Servicios legales en México para tu caso | Astra Legal",
-        "en": "Services | Astra Legal",
-        "zh": "服务 | Astra Legal"
+        "en": "Explore legal services by practice area | Astra Legal",
+        "zh": "墨西哥律师服务目录｜国际企业落地、税务与行政争议、家庭财产及知识产权咨询 | Astra Legal"
       },
       "description": {
         "es": "Compara servicios fiscales, familiares, laborales y de propiedad intelectual en México. Consulta qué documentos reunir y cómo pedir una valoración legal.",
-        "en": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
-        "zh": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。"
+        "en": "Compare legal services in Mexico for tax disputes, divorce, employment issues, company formation and intellectual property. Find help for your situation.",
+        "zh": "根据您在墨西哥需要处理的事项选择法律服务。企业可查看公司设立、商标注册与专利申请，个人和家庭可了解购房税款核查、离婚协议及劳动争议处理。目录也涵盖税务局通知、行政诉讼及政府采购咨询。每项服务介绍相关流程、准备材料和常见问题，方便您判断需要哪类协助，再通过 WhatsApp 联系律师或预约初步评估。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -177,7 +177,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Services",
+                  "name": "Explore legal services by practice area",
                   "item": "https://grupoastralegal.com/servicios?lang=en"
                 }
               ]
@@ -186,8 +186,8 @@
               "@id": "https://grupoastralegal.com/servicios?lang=en#pagina",
               "@type": "CollectionPage",
               "url": "https://grupoastralegal.com/servicios?lang=en",
-              "name": "Services",
-              "description": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
+              "name": "Explore legal services by practice area",
+              "description": "Compare legal services in Mexico for tax disputes, divorce, employment issues, company formation and intellectual property. Find help for your situation.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -243,7 +243,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "服务",
+                  "name": "墨西哥律师服务目录｜国际企业落地、税务与行政争议、家庭财产及知识产权咨询",
                   "item": "https://grupoastralegal.com/servicios?lang=zh"
                 }
               ]
@@ -252,8 +252,8 @@
               "@id": "https://grupoastralegal.com/servicios?lang=zh#pagina",
               "@type": "CollectionPage",
               "url": "https://grupoastralegal.com/servicios?lang=zh",
-              "name": "服务",
-              "description": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。",
+              "name": "墨西哥律师服务目录｜国际企业落地、税务与行政争议、家庭财产及知识产权咨询",
+              "description": "根据您在墨西哥需要处理的事项选择法律服务。企业可查看公司设立、商标注册与专利申请，个人和家庭可了解购房税款核查、离婚协议及劳动争议处理。目录也涵盖税务局通知、行政诉讼及政府采购咨询。每项服务介绍相关流程、准备材料和常见问题，方便您判断需要哪类协助，再通过 WhatsApp 联系律师或预约初步评估。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

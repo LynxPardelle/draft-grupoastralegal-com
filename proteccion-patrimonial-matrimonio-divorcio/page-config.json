@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Divorcio y protección patrimonial en México | Astra Legal",
-      "en": "Asset protection, marriage, and divorce | Astra Legal",
-      "zh": "婚姻、离婚与资产保护 | Astra Legal"
+      "en": "Divorce and marital property in Mexico | Astra Legal",
+      "zh": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询 | Astra Legal"
     },
     "description": {
       "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
-      "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
-      "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
+      "en": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+      "zh": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Divorcio y protección patrimonial en México | Astra Legal",
-        "en": "Asset protection, marriage, and divorce | Astra Legal",
-        "zh": "婚姻、离婚与资产保护 | Astra Legal"
+        "en": "Divorce and marital property in Mexico | Astra Legal",
+        "zh": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询 | Astra Legal"
       },
       "description": {
         "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
-        "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
-        "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
+        "en": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+        "zh": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。"
       },
       "url": {
         "es": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Divorcio y protección patrimonial en México | Astra Legal",
-        "en": "Asset protection, marriage, and divorce | Astra Legal",
-        "zh": "婚姻、离婚与资产保护 | Astra Legal"
+        "en": "Divorce and marital property in Mexico | Astra Legal",
+        "zh": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询 | Astra Legal"
       },
       "description": {
         "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
-        "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
-        "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
+        "en": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+        "zh": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -253,7 +253,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "Asset protection, marriage, and divorce",
+                  "name": "Divorce and marital property in Mexico",
                   "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en"
                 }
               ]
@@ -261,8 +261,8 @@
             {
               "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#servicio",
               "@type": "Service",
-              "name": "Asset protection, marriage, and divorce",
-              "description": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
+              "name": "Divorce and marital property in Mexico",
+              "description": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
               "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -273,8 +273,8 @@
               "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
-              "name": "Asset protection, marriage, and divorce",
-              "description": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
+              "name": "Divorce and marital property in Mexico",
+              "description": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -389,7 +389,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "婚姻、离婚与资产保护",
+                  "name": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询",
                   "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh"
                 }
               ]
@@ -397,8 +397,8 @@
             {
               "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#servicio",
               "@type": "Service",
-              "name": "婚姻、离婚与资产保护",
-              "description": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。",
+              "name": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询",
+              "description": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。",
               "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -409,8 +409,8 @@
               "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh",
-              "name": "婚姻、离婚与资产保护",
-              "description": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。",
+              "name": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询",
+              "description": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

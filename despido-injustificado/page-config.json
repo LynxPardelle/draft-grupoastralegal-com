@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Despido injustificado y conciliación laboral | Astra Legal",
-      "en": "Wrongful dismissal and labor claims | Astra Legal",
-      "zh": "不当解雇与劳动索赔 | Astra Legal"
+      "en": "Wrongful dismissal and labor claims in Mexico | Astra Legal",
+      "zh": "在墨西哥遭遇无正当理由解雇怎么办？劳动调解、索赔期限与离职时所签文件核查 | Astra Legal"
     },
     "description": {
       "es": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
-      "en": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
-      "zh": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。"
+      "en": "Dismissed from a job in Mexico? Find out which records to keep and what to ask about unpaid wages, filing deadlines and the labor conciliation process.",
+      "zh": "在墨西哥被解雇后，请记录通知时间、方式和当时的在场人员，并保存工资单及工作消息。了解提出劳动索赔的期限、何时需要先申请调解，以及如何区分未付工资、福利和可能的赔偿。即使只是口头解雇、没有书面劳动合同或已签署离职文件，也可整理现有记录，请 Astra Legal 协助评估具体情况。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/despido-injustificado",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Despido injustificado y conciliación laboral | Astra Legal",
-        "en": "Wrongful dismissal and labor claims | Astra Legal",
-        "zh": "不当解雇与劳动索赔 | Astra Legal"
+        "en": "Wrongful dismissal and labor claims in Mexico | Astra Legal",
+        "zh": "在墨西哥遭遇无正当理由解雇怎么办？劳动调解、索赔期限与离职时所签文件核查 | Astra Legal"
       },
       "description": {
         "es": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
-        "en": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
-        "zh": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。"
+        "en": "Dismissed from a job in Mexico? Find out which records to keep and what to ask about unpaid wages, filing deadlines and the labor conciliation process.",
+        "zh": "在墨西哥被解雇后，请记录通知时间、方式和当时的在场人员，并保存工资单及工作消息。了解提出劳动索赔的期限、何时需要先申请调解，以及如何区分未付工资、福利和可能的赔偿。即使只是口头解雇、没有书面劳动合同或已签署离职文件，也可整理现有记录，请 Astra Legal 协助评估具体情况。"
       },
       "url": {
         "es": "https://grupoastralegal.com/despido-injustificado",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Despido injustificado y conciliación laboral | Astra Legal",
-        "en": "Wrongful dismissal and labor claims | Astra Legal",
-        "zh": "不当解雇与劳动索赔 | Astra Legal"
+        "en": "Wrongful dismissal and labor claims in Mexico | Astra Legal",
+        "zh": "在墨西哥遭遇无正当理由解雇怎么办？劳动调解、索赔期限与离职时所签文件核查 | Astra Legal"
       },
       "description": {
         "es": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
-        "en": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
-        "zh": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。"
+        "en": "Dismissed from a job in Mexico? Find out which records to keep and what to ask about unpaid wages, filing deadlines and the labor conciliation process.",
+        "zh": "在墨西哥被解雇后，请记录通知时间、方式和当时的在场人员，并保存工资单及工作消息。了解提出劳动索赔的期限、何时需要先申请调解，以及如何区分未付工资、福利和可能的赔偿。即使只是口头解雇、没有书面劳动合同或已签署离职文件，也可整理现有记录，请 Astra Legal 协助评估具体情况。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -253,7 +253,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "Wrongful dismissal and labor claims",
+                  "name": "Wrongful dismissal and labor claims in Mexico",
                   "item": "https://grupoastralegal.com/despido-injustificado?lang=en"
                 }
               ]
@@ -261,8 +261,8 @@
             {
               "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#servicio",
               "@type": "Service",
-              "name": "Wrongful dismissal and labor claims",
-              "description": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
+              "name": "Wrongful dismissal and labor claims in Mexico",
+              "description": "Dismissed from a job in Mexico? Find out which records to keep and what to ask about unpaid wages, filing deadlines and the labor conciliation process.",
               "url": "https://grupoastralegal.com/despido-injustificado?lang=en",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -273,8 +273,8 @@
               "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/despido-injustificado?lang=en",
-              "name": "Wrongful dismissal and labor claims",
-              "description": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
+              "name": "Wrongful dismissal and labor claims in Mexico",
+              "description": "Dismissed from a job in Mexico? Find out which records to keep and what to ask about unpaid wages, filing deadlines and the labor conciliation process.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -389,7 +389,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "不当解雇与劳动索赔",
+                  "name": "在墨西哥遭遇无正当理由解雇怎么办？劳动调解、索赔期限与离职时所签文件核查",
                   "item": "https://grupoastralegal.com/despido-injustificado?lang=zh"
                 }
               ]
@@ -397,8 +397,8 @@
             {
               "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#servicio",
               "@type": "Service",
-              "name": "不当解雇与劳动索赔",
-              "description": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
+              "name": "在墨西哥遭遇无正当理由解雇怎么办？劳动调解、索赔期限与离职时所签文件核查",
+              "description": "在墨西哥被解雇后，请记录通知时间、方式和当时的在场人员，并保存工资单及工作消息。了解提出劳动索赔的期限、何时需要先申请调解，以及如何区分未付工资、福利和可能的赔偿。即使只是口头解雇、没有书面劳动合同或已签署离职文件，也可整理现有记录，请 Astra Legal 协助评估具体情况。",
               "url": "https://grupoastralegal.com/despido-injustificado?lang=zh",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -409,8 +409,8 @@
               "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/despido-injustificado?lang=zh",
-              "name": "不当解雇与劳动索赔",
-              "description": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
+              "name": "在墨西哥遭遇无正当理由解雇怎么办？劳动调解、索赔期限与离职时所签文件核查",
+              "description": "在墨西哥被解雇后，请记录通知时间、方式和当时的在场人员，并保存工资单及工作消息。了解提出劳动索赔的期限、何时需要先申请调解，以及如何区分未付工资、福利和可能的赔偿。即使只是口头解雇、没有书面劳动合同或已签署离职文件，也可整理现有记录，请 Astra Legal 协助评估具体情况。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

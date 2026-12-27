@@ -403,6 +403,12 @@ test('QA-018 implements the explicit, uncapped Recupera ISAI calculator contract
   assert.equal(/700,000|\bISR\b|fixed 8%|8% fijo|net gain|ganancia neta|success fee|honorarios de éxito|litigation duration|duración del litigio/i.test(calculatorText), false);
 });
 
+const isaiPreviewDescriptions = {
+  es: 'Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.',
+  en: 'Bought a home in Mexico City, Los Cabos or Tulum? Estimate a possible ISAI refund and check which records a lawyer needs to review your acquisition tax.',
+  zh: '在墨西哥买房后，可以申请退还不动产购置税（ISAI）吗？选择购房城市、房价和年份，无需注册即可查看参考估算。了解墨西哥城 2024 年税率表的相关裁判，以及为何洛斯卡沃斯和图卢姆的交易需要分别核查当地规定。估算结果不代表一定能退税，还需结合缴款证明、公证费用明细及适用期限进行评估。',
+};
+
 test('QA-019 uses the approved calculator copy, validation, SEO, and destinations in all locales', () => {
   const expected = {
     es: {
@@ -449,7 +455,7 @@ test('QA-019 uses the approved calculator copy, validation, SEO, and destination
       propertyRequired: "Enter the property's purchase value.",
       propertyMinimum: 'Enter a value of at least $1,000,000 MXN.',
       yearRequired: 'Select the purchase year.',
-      seoTitle: 'ISAI recovery estimate | Astra Legal',
+      seoTitle: 'ISAI refunds on home purchases in Mexico | Astra Legal',
     },
     zh: {
       eyebrow: 'Recupera ISAI 计算器',
@@ -472,7 +478,7 @@ test('QA-019 uses the approved calculator copy, validation, SEO, and destination
       propertyRequired: '请输入房产购买价格。',
       propertyMinimum: '请输入至少 $1,000,000 MXN 的金额。',
       yearRequired: '请选择购买年份。',
-      seoTitle: 'ISAI 追回金额估算 | Astra Legal',
+      seoTitle: '墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查 | Astra Legal',
     },
   };
   const pageConfig = readJson('recuperacion-impuestos-inmobiliarios/page-config.json');
@@ -504,11 +510,11 @@ test('QA-019 uses the approved calculator copy, validation, SEO, and destination
     assert.equal(page.calculator.propertyPlaceholder, locale === 'es' ? 'Ej. 5,000,000' : locale === 'en' ? 'E.g. 5,000,000' : '例如 5,000,000', locale);
     assert.deepEqual(page.calculator.propertyValidation.map(({ message }) => message), [copy.propertyRequired, copy.propertyMinimum], `${locale} visible property errors`);
     assert.equal(page.calculator.yearValidation.every(({ message }) => message === copy.yearRequired), true, `${locale} visible year errors`);
-    assert.equal(pageConfig.seo.description[locale], copy.heroSummary, locale);
+    assert.equal(pageConfig.seo.description[locale], isaiPreviewDescriptions[locale], locale);
     assert.equal(pageConfig.seo.openGraph.title[locale], copy.seoTitle, locale);
-    assert.equal(pageConfig.seo.openGraph.description[locale], copy.heroSummary, locale);
+    assert.equal(pageConfig.seo.openGraph.description[locale], isaiPreviewDescriptions[locale], locale);
     assert.equal(pageConfig.seo.twitter.title[locale], copy.seoTitle, locale);
-    assert.equal(pageConfig.seo.twitter.description[locale], copy.heroSummary, locale);
+    assert.equal(pageConfig.seo.twitter.description[locale], isaiPreviewDescriptions[locale], locale);
   }
   assert.ok(pageConfig.structuredData.entries[0]['@graph'].some(node => node['@type'] === 'Service'));
   const sharedVariables = readJson('variables.json').variables;

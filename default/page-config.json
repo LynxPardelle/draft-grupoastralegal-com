@@ -18,12 +18,12 @@
     "title": {
       "es": "Abogados en México para familias y empresas | Astra Legal",
       "en": "Lawyers in Mexico for families and businesses | Astra Legal",
-      "zh": "墨西哥企业与个人法律服务 | Astra Legal"
+      "zh": "墨西哥个人、家庭与企业法律服务｜税务争议、婚姻财产、商标专利与公司设立咨询 | Astra Legal"
     },
     "description": {
       "es": "Asesoría en México para defensa ante el SAT, devolución de ISAI, divorcio, marcas y patentes. Identifica tu asunto y agenda una valoración con Astra Legal.",
-      "en": "Legal strategy for companies, governments, and individuals in Mexico, with service prepared in Spanish, English, and Chinese.",
-      "zh": "面向墨西哥企业、政府和个人的法律策略服务，支持西班牙语、英语和中文。"
+      "en": "Find a lawyer in Mexico for a tax dispute, divorce, business launch or trademark filing. Explore Astra Legal’s services and request an initial consultation.",
+      "zh": "在墨西哥遇到税务、婚姻财产或企业经营问题？Astra Legal 为个人、家庭和企业提供法律咨询。您可以按事项查看办理流程及所需材料，了解收到 墨西哥税务局（SAT） 通知后如何核查期限、离婚前怎样整理财产记录，或在申请商标前怎样排查冲突。首次联系时可说明希望使用西班牙语、英语或中文沟通。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/",
@@ -35,12 +35,12 @@
       "title": {
         "es": "Abogados en México para familias y empresas | Astra Legal",
         "en": "Lawyers in Mexico for families and businesses | Astra Legal",
-        "zh": "墨西哥企业与个人法律服务 | Astra Legal"
+        "zh": "墨西哥个人、家庭与企业法律服务｜税务争议、婚姻财产、商标专利与公司设立咨询 | Astra Legal"
       },
       "description": {
         "es": "Asesoría en México para defensa ante el SAT, devolución de ISAI, divorcio, marcas y patentes. Identifica tu asunto y agenda una valoración con Astra Legal.",
-        "en": "Legal strategy for companies, governments, and individuals in Mexico, with service prepared in Spanish, English, and Chinese.",
-        "zh": "面向墨西哥企业、政府和个人的法律策略服务，支持西班牙语、英语和中文。"
+        "en": "Find a lawyer in Mexico for a tax dispute, divorce, business launch or trademark filing. Explore Astra Legal’s services and request an initial consultation.",
+        "zh": "在墨西哥遇到税务、婚姻财产或企业经营问题？Astra Legal 为个人、家庭和企业提供法律咨询。您可以按事项查看办理流程及所需材料，了解收到 墨西哥税务局（SAT） 通知后如何核查期限、离婚前怎样整理财产记录，或在申请商标前怎样排查冲突。首次联系时可说明希望使用西班牙语、英语或中文沟通。"
       },
       "url": {
         "es": "https://grupoastralegal.com/",
@@ -54,12 +54,12 @@
       "title": {
         "es": "Abogados en México para familias y empresas | Astra Legal",
         "en": "Lawyers in Mexico for families and businesses | Astra Legal",
-        "zh": "墨西哥企业与个人法律服务 | Astra Legal"
+        "zh": "墨西哥个人、家庭与企业法律服务｜税务争议、婚姻财产、商标专利与公司设立咨询 | Astra Legal"
       },
       "description": {
         "es": "Asesoría en México para defensa ante el SAT, devolución de ISAI, divorcio, marcas y patentes. Identifica tu asunto y agenda una valoración con Astra Legal.",
-        "en": "Legal strategy for companies, governments, and individuals in Mexico, with service prepared in Spanish, English, and Chinese.",
-        "zh": "面向墨西哥企业、政府和个人的法律策略服务，支持西班牙语、英语和中文。"
+        "en": "Find a lawyer in Mexico for a tax dispute, divorce, business launch or trademark filing. Explore Astra Legal’s services and request an initial consultation.",
+        "zh": "在墨西哥遇到税务、婚姻财产或企业经营问题？Astra Legal 为个人、家庭和企业提供法律咨询。您可以按事项查看办理流程及所需材料，了解收到 墨西哥税务局（SAT） 通知后如何核查期限、离婚前怎样整理财产记录，或在申请商标前怎样排查冲突。首次联系时可说明希望使用西班牙语、英语或中文沟通。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -148,7 +148,7 @@
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/?lang=en",
               "name": "Lawyers in Mexico for families and businesses",
-              "description": "Legal strategy for companies, governments, and individuals in Mexico, with service prepared in Spanish, English, and Chinese.",
+              "description": "Find a lawyer in Mexico for a tax dispute, divorce, business launch or trademark filing. Explore Astra Legal’s services and request an initial consultation.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -192,8 +192,8 @@
               "@id": "https://grupoastralegal.com/?lang=zh#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/?lang=zh",
-              "name": "墨西哥企业与个人法律服务",
-              "description": "面向墨西哥企业、政府和个人的法律策略服务，支持西班牙语、英语和中文。",
+              "name": "墨西哥个人、家庭与企业法律服务｜税务争议、婚姻财产、商标专利与公司设立咨询",
+              "description": "在墨西哥遇到税务、婚姻财产或企业经营问题？Astra Legal 为个人、家庭和企业提供法律咨询。您可以按事项查看办理流程及所需材料，了解收到 墨西哥税务局（SAT） 通知后如何核查期限、离婚前怎样整理财产记录，或在申请商标前怎样排查冲突。首次联系时可说明希望使用西班牙语、英语或中文沟通。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

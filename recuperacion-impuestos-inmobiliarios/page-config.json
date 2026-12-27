@@ -22,13 +22,13 @@
   "seo": {
     "title": {
       "es": "Devolución de ISAI en CDMX, Los Cabos y Tulum | Astra Legal",
-      "en": "ISAI recovery estimate | Astra Legal",
-      "zh": "ISAI 追回金额估算 | Astra Legal"
+      "en": "ISAI refunds on home purchases in Mexico | Astra Legal",
+      "zh": "墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查 | Astra Legal"
     },
     "description": {
       "es": "Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.",
-      "en": "If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.",
-      "zh": "如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。"
+      "en": "Bought a home in Mexico City, Los Cabos or Tulum? Estimate a possible ISAI refund and check which records a lawyer needs to review your acquisition tax.",
+      "zh": "在墨西哥买房后，可以申请退还不动产购置税（ISAI）吗？选择购房城市、房价和年份，无需注册即可查看参考估算。了解墨西哥城 2024 年税率表的相关裁判，以及为何洛斯卡沃斯和图卢姆的交易需要分别核查当地规定。估算结果不代表一定能退税，还需结合缴款证明、公证费用明细及适用期限进行评估。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios",
@@ -39,13 +39,13 @@
     "openGraph": {
       "title": {
         "es": "Devolución de ISAI en CDMX, Los Cabos y Tulum | Astra Legal",
-        "en": "ISAI recovery estimate | Astra Legal",
-        "zh": "ISAI 追回金额估算 | Astra Legal"
+        "en": "ISAI refunds on home purchases in Mexico | Astra Legal",
+        "zh": "墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查 | Astra Legal"
       },
       "description": {
         "es": "Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.",
-        "en": "If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.",
-        "zh": "如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。"
+        "en": "Bought a home in Mexico City, Los Cabos or Tulum? Estimate a possible ISAI refund and check which records a lawyer needs to review your acquisition tax.",
+        "zh": "在墨西哥买房后，可以申请退还不动产购置税（ISAI）吗？选择购房城市、房价和年份，无需注册即可查看参考估算。了解墨西哥城 2024 年税率表的相关裁判，以及为何洛斯卡沃斯和图卢姆的交易需要分别核查当地规定。估算结果不代表一定能退税，还需结合缴款证明、公证费用明细及适用期限进行评估。"
       },
       "url": {
         "es": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios",
@@ -58,13 +58,13 @@
     "twitter": {
       "title": {
         "es": "Devolución de ISAI en CDMX, Los Cabos y Tulum | Astra Legal",
-        "en": "ISAI recovery estimate | Astra Legal",
-        "zh": "ISAI 追回金额估算 | Astra Legal"
+        "en": "ISAI refunds on home purchases in Mexico | Astra Legal",
+        "zh": "墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查 | Astra Legal"
       },
       "description": {
         "es": "Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.",
-        "en": "If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.",
-        "zh": "如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。"
+        "en": "Bought a home in Mexico City, Los Cabos or Tulum? Estimate a possible ISAI refund and check which records a lawyer needs to review your acquisition tax.",
+        "zh": "在墨西哥买房后，可以申请退还不动产购置税（ISAI）吗？选择购房城市、房价和年份，无需注册即可查看参考估算。了解墨西哥城 2024 年税率表的相关裁判，以及为何洛斯卡沃斯和图卢姆的交易需要分别核查当地规定。估算结果不代表一定能退税，还需结合缴款证明、公证费用明细及适用期限进行评估。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -271,7 +271,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "ISAI recovery estimate",
+                  "name": "ISAI refunds on home purchases in Mexico",
                   "item": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en"
                 }
               ]
@@ -279,8 +279,8 @@
             {
               "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en#servicio",
               "@type": "Service",
-              "name": "ISAI recovery estimate",
-              "description": "If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.",
+              "name": "ISAI refunds on home purchases in Mexico",
+              "description": "Bought a home in Mexico City, Los Cabos or Tulum? Estimate a possible ISAI refund and check which records a lawyer needs to review your acquisition tax.",
               "url": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -291,8 +291,8 @@
               "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en",
-              "name": "ISAI recovery estimate",
-              "description": "If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.",
+              "name": "ISAI refunds on home purchases in Mexico",
+              "description": "Bought a home in Mexico City, Los Cabos or Tulum? Estimate a possible ISAI refund and check which records a lawyer needs to review your acquisition tax.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -407,7 +407,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "ISAI 追回金额估算",
+                  "name": "墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查",
                   "item": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh"
                 }
               ]
@@ -415,8 +415,8 @@
             {
               "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh#servicio",
               "@type": "Service",
-              "name": "ISAI 追回金额估算",
-              "description": "如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。",
+              "name": "墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查",
+              "description": "在墨西哥买房后，可以申请退还不动产购置税（ISAI）吗？选择购房城市、房价和年份，无需注册即可查看参考估算。了解墨西哥城 2024 年税率表的相关裁判，以及为何洛斯卡沃斯和图卢姆的交易需要分别核查当地规定。估算结果不代表一定能退税，还需结合缴款证明、公证费用明细及适用期限进行评估。",
               "url": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -427,8 +427,8 @@
               "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh",
-              "name": "ISAI 追回金额估算",
-              "description": "如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。",
+              "name": "墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查",
+              "description": "在墨西哥买房后，可以申请退还不动产购置税（ISAI）吗？选择购房城市、房价和年份，无需注册即可查看参考估算。了解墨西哥城 2024 年税率表的相关裁判，以及为何洛斯卡沃斯和图卢姆的交易需要分别核查当地规定。估算结果不代表一定能退税，还需结合缴款证明、公证费用明细及适用期限进行评估。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

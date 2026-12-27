@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
-      "en": "Patent registration | Astra Legal",
-      "zh": "专利申请 | Astra Legal"
+      "en": "How to file a patent application in Mexico | Astra Legal",
+      "zh": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备 | Astra Legal"
     },
     "description": {
       "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
-      "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
-      "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
+      "en": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+      "zh": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/registro-de-patentes",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
-        "en": "Patent registration | Astra Legal",
-        "zh": "专利申请 | Astra Legal"
+        "en": "How to file a patent application in Mexico | Astra Legal",
+        "zh": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备 | Astra Legal"
       },
       "description": {
         "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
-        "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
-        "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
+        "en": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+        "zh": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。"
       },
       "url": {
         "es": "https://grupoastralegal.com/registro-de-patentes",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
-        "en": "Patent registration | Astra Legal",
-        "zh": "专利申请 | Astra Legal"
+        "en": "How to file a patent application in Mexico | Astra Legal",
+        "zh": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备 | Astra Legal"
       },
       "description": {
         "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
-        "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
-        "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
+        "en": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+        "zh": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -253,7 +253,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "Patent registration",
+                  "name": "How to file a patent application in Mexico",
                   "item": "https://grupoastralegal.com/registro-de-patentes?lang=en"
                 }
               ]
@@ -261,8 +261,8 @@
             {
               "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#servicio",
               "@type": "Service",
-              "name": "Patent registration",
-              "description": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
+              "name": "How to file a patent application in Mexico",
+              "description": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
               "url": "https://grupoastralegal.com/registro-de-patentes?lang=en",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -273,8 +273,8 @@
               "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/registro-de-patentes?lang=en",
-              "name": "Patent registration",
-              "description": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
+              "name": "How to file a patent application in Mexico",
+              "description": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -389,7 +389,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "专利申请",
+                  "name": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备",
                   "item": "https://grupoastralegal.com/registro-de-patentes?lang=zh"
                 }
               ]
@@ -397,8 +397,8 @@
             {
               "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#servicio",
               "@type": "Service",
-              "name": "专利申请",
-              "description": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。",
+              "name": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备",
+              "description": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。",
               "url": "https://grupoastralegal.com/registro-de-patentes?lang=zh",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -409,8 +409,8 @@
               "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/registro-de-patentes?lang=zh",
-              "name": "专利申请",
-              "description": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。",
+              "name": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备",
+              "description": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Privacidad y manejo de datos de contacto | Astra Legal",
-      "en": "Privacy | Astra Legal",
-      "zh": "隐私 | Astra Legal"
+      "en": "Privacy notice for legal inquiries in Mexico | Astra Legal",
+      "zh": "墨西哥法律咨询隐私说明｜邮件、WhatsApp 与预约渠道的联系信息处理 | Astra Legal"
     },
     "description": {
       "es": "Consulta la información de privacidad de Astra Legal sobre datos de contacto, uso de la información y canales para plantear dudas sobre tus datos personales.",
-      "en": "Preliminary information about contact-data handling on this informational site.",
-      "zh": "关于本信息网站处理联系数据的初步说明。"
+      "en": "Learn what information Astra Legal receives through email, WhatsApp and Calendly, how it is used and when to share sensitive documents with the firm.",
+      "zh": "通过邮件、WhatsApp 或 Calendly 联系 Astra Legal 时，您可能会提供姓名、联系方式及事项概况。了解这些信息如何用于回复咨询和初步评估，以及选择外部沟通渠道时应留意的问题。首次联系请尽量减少个人资料，待双方确认所需材料和接收方式后，再提供涉及隐私的文件或其他敏感信息。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/privacidad",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Privacidad y manejo de datos de contacto | Astra Legal",
-        "en": "Privacy | Astra Legal",
-        "zh": "隐私 | Astra Legal"
+        "en": "Privacy notice for legal inquiries in Mexico | Astra Legal",
+        "zh": "墨西哥法律咨询隐私说明｜邮件、WhatsApp 与预约渠道的联系信息处理 | Astra Legal"
       },
       "description": {
         "es": "Consulta la información de privacidad de Astra Legal sobre datos de contacto, uso de la información y canales para plantear dudas sobre tus datos personales.",
-        "en": "Preliminary information about contact-data handling on this informational site.",
-        "zh": "关于本信息网站处理联系数据的初步说明。"
+        "en": "Learn what information Astra Legal receives through email, WhatsApp and Calendly, how it is used and when to share sensitive documents with the firm.",
+        "zh": "通过邮件、WhatsApp 或 Calendly 联系 Astra Legal 时，您可能会提供姓名、联系方式及事项概况。了解这些信息如何用于回复咨询和初步评估，以及选择外部沟通渠道时应留意的问题。首次联系请尽量减少个人资料，待双方确认所需材料和接收方式后，再提供涉及隐私的文件或其他敏感信息。"
       },
       "url": {
         "es": "https://grupoastralegal.com/privacidad",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Privacidad y manejo de datos de contacto | Astra Legal",
-        "en": "Privacy | Astra Legal",
-        "zh": "隐私 | Astra Legal"
+        "en": "Privacy notice for legal inquiries in Mexico | Astra Legal",
+        "zh": "墨西哥法律咨询隐私说明｜邮件、WhatsApp 与预约渠道的联系信息处理 | Astra Legal"
       },
       "description": {
         "es": "Consulta la información de privacidad de Astra Legal sobre datos de contacto, uso de la información y canales para plantear dudas sobre tus datos personales.",
-        "en": "Preliminary information about contact-data handling on this informational site.",
-        "zh": "关于本信息网站处理联系数据的初步说明。"
+        "en": "Learn what information Astra Legal receives through email, WhatsApp and Calendly, how it is used and when to share sensitive documents with the firm.",
+        "zh": "通过邮件、WhatsApp 或 Calendly 联系 Astra Legal 时，您可能会提供姓名、联系方式及事项概况。了解这些信息如何用于回复咨询和初步评估，以及选择外部沟通渠道时应留意的问题。首次联系请尽量减少个人资料，待双方确认所需材料和接收方式后，再提供涉及隐私的文件或其他敏感信息。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -177,7 +177,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Privacy",
+                  "name": "Privacy notice for legal inquiries in Mexico",
                   "item": "https://grupoastralegal.com/privacidad?lang=en"
                 }
               ]
@@ -186,8 +186,8 @@
               "@id": "https://grupoastralegal.com/privacidad?lang=en#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/privacidad?lang=en",
-              "name": "Privacy",
-              "description": "Preliminary information about contact-data handling on this informational site.",
+              "name": "Privacy notice for legal inquiries in Mexico",
+              "description": "Learn what information Astra Legal receives through email, WhatsApp and Calendly, how it is used and when to share sensitive documents with the firm.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -243,7 +243,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "隐私",
+                  "name": "墨西哥法律咨询隐私说明｜邮件、WhatsApp 与预约渠道的联系信息处理",
                   "item": "https://grupoastralegal.com/privacidad?lang=zh"
                 }
               ]
@@ -252,8 +252,8 @@
               "@id": "https://grupoastralegal.com/privacidad?lang=zh#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/privacidad?lang=zh",
-              "name": "隐私",
-              "description": "关于本信息网站处理联系数据的初步说明。",
+              "name": "墨西哥法律咨询隐私说明｜邮件、WhatsApp 与预约渠道的联系信息处理",
+              "description": "通过邮件、WhatsApp 或 Calendly 联系 Astra Legal 时，您可能会提供姓名、联系方式及事项概况。了解这些信息如何用于回复咨询和初步评估，以及选择外部沟通渠道时应留意的问题。首次联系请尽量减少个人资料，待双方确认所需材料和接收方式后，再提供涉及隐私的文件或其他敏感信息。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

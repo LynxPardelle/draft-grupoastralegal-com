@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Materiales de Trabajo para tu consulta legal | Astra Legal",
-      "en": "Work Materials | Astra Legal",
-      "zh": "工作资料 | Astra Legal"
+      "en": "Work Materials for your legal consultation | Astra Legal",
+      "zh": "墨西哥法律咨询工作资料清单｜如何按时间整理合同、付款凭证、关键日期与待咨询问题 | Astra Legal"
     },
     "description": {
       "es": "Prepara tu consulta con una lista de documentos, fechas y preguntas. Encuentra guías para organizar la información y proteger tus datos desde el inicio.",
-      "en": "Brief guides to prepare a legal conversation with better information and less noise.",
-      "zh": "简短指南，帮助用更完整信息、更少噪音准备法律沟通。"
+      "en": "Gather contracts, receipts and key dates before speaking with a lawyer. Prepare questions about fees and risks, and learn how to handle sensitive records.",
+      "zh": "首次咨询律师之前，可以先按时间整理合同、工作往来消息、付款凭证和已经收到的决定书。记录涉及的金额、重要日期与希望解决的问题，标明哪些材料有原件、哪些只有副本。Astra Legal 的咨询准备清单还列出可以向律师询问的事项，包括所需证据、预计费用、处理时间、潜在风险及其他可选方案。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/recursos-legales",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Materiales de Trabajo para tu consulta legal | Astra Legal",
-        "en": "Work Materials | Astra Legal",
-        "zh": "工作资料 | Astra Legal"
+        "en": "Work Materials for your legal consultation | Astra Legal",
+        "zh": "墨西哥法律咨询工作资料清单｜如何按时间整理合同、付款凭证、关键日期与待咨询问题 | Astra Legal"
       },
       "description": {
         "es": "Prepara tu consulta con una lista de documentos, fechas y preguntas. Encuentra guías para organizar la información y proteger tus datos desde el inicio.",
-        "en": "Brief guides to prepare a legal conversation with better information and less noise.",
-        "zh": "简短指南，帮助用更完整信息、更少噪音准备法律沟通。"
+        "en": "Gather contracts, receipts and key dates before speaking with a lawyer. Prepare questions about fees and risks, and learn how to handle sensitive records.",
+        "zh": "首次咨询律师之前，可以先按时间整理合同、工作往来消息、付款凭证和已经收到的决定书。记录涉及的金额、重要日期与希望解决的问题，标明哪些材料有原件、哪些只有副本。Astra Legal 的咨询准备清单还列出可以向律师询问的事项，包括所需证据、预计费用、处理时间、潜在风险及其他可选方案。"
       },
       "url": {
         "es": "https://grupoastralegal.com/recursos-legales",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Materiales de Trabajo para tu consulta legal | Astra Legal",
-        "en": "Work Materials | Astra Legal",
-        "zh": "工作资料 | Astra Legal"
+        "en": "Work Materials for your legal consultation | Astra Legal",
+        "zh": "墨西哥法律咨询工作资料清单｜如何按时间整理合同、付款凭证、关键日期与待咨询问题 | Astra Legal"
       },
       "description": {
         "es": "Prepara tu consulta con una lista de documentos, fechas y preguntas. Encuentra guías para organizar la información y proteger tus datos desde el inicio.",
-        "en": "Brief guides to prepare a legal conversation with better information and less noise.",
-        "zh": "简短指南，帮助用更完整信息、更少噪音准备法律沟通。"
+        "en": "Gather contracts, receipts and key dates before speaking with a lawyer. Prepare questions about fees and risks, and learn how to handle sensitive records.",
+        "zh": "首次咨询律师之前，可以先按时间整理合同、工作往来消息、付款凭证和已经收到的决定书。记录涉及的金额、重要日期与希望解决的问题，标明哪些材料有原件、哪些只有副本。Astra Legal 的咨询准备清单还列出可以向律师询问的事项，包括所需证据、预计费用、处理时间、潜在风险及其他可选方案。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -177,7 +177,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Work Materials",
+                  "name": "Work Materials for your legal consultation",
                   "item": "https://grupoastralegal.com/recursos-legales?lang=en"
                 }
               ]
@@ -186,8 +186,8 @@
               "@id": "https://grupoastralegal.com/recursos-legales?lang=en#pagina",
               "@type": "CollectionPage",
               "url": "https://grupoastralegal.com/recursos-legales?lang=en",
-              "name": "Work Materials",
-              "description": "Brief guides to prepare a legal conversation with better information and less noise.",
+              "name": "Work Materials for your legal consultation",
+              "description": "Gather contracts, receipts and key dates before speaking with a lawyer. Prepare questions about fees and risks, and learn how to handle sensitive records.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -243,7 +243,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "工作资料",
+                  "name": "墨西哥法律咨询工作资料清单｜如何按时间整理合同、付款凭证、关键日期与待咨询问题",
                   "item": "https://grupoastralegal.com/recursos-legales?lang=zh"
                 }
               ]
@@ -252,8 +252,8 @@
               "@id": "https://grupoastralegal.com/recursos-legales?lang=zh#pagina",
               "@type": "CollectionPage",
               "url": "https://grupoastralegal.com/recursos-legales?lang=zh",
-              "name": "工作资料",
-              "description": "简短指南，帮助用更完整信息、更少噪音准备法律沟通。",
+              "name": "墨西哥法律咨询工作资料清单｜如何按时间整理合同、付款凭证、关键日期与待咨询问题",
+              "description": "首次咨询律师之前，可以先按时间整理合同、工作往来消息、付款凭证和已经收到的决定书。记录涉及的金额、重要日期与希望解决的问题，标明哪些材料有原件、哪些只有副本。Astra Legal 的咨询准备清单还列出可以向律师询问的事项，包括所需证据、预计费用、处理时间、潜在风险及其他可选方案。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

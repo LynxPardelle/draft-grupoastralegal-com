@@ -18,12 +18,12 @@
     "title": {
       "es": "Soft landing para empresas internacionales | Astra Legal",
       "en": "Soft landing for international companies | Astra Legal",
-      "zh": "国际企业在墨西哥落地 | Astra Legal"
+      "zh": "中国及国际企业在墨西哥落地｜外资持股、公司类型选择及设立、经营许可与选址审查 | Astra Legal"
     },
     "description": {
       "es": "Abre tu empresa en México con apoyo en constitución, registro fiscal y permisos. Consulta las etapas de entrada al país y prepara tu primera reunión.",
-      "en": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
-      "zh": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。"
+      "en": "Planning to launch a business in Mexico? Compare company structures, review foreign ownership rules and identify permits to check before you start operating.",
+      "zh": "计划在墨西哥销售产品、设立工厂或租用仓库？先明确业务、经营地点及股东构成，核查外资持股限制和当地许可要求。Astra Legal 协助分析并比较有限责任公司与股份公司的决策及股权转让规则，梳理公司成立到正式开业之间的手续。首次咨询可准备项目简介、股权结构和租赁、经销或供货合同草案。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/soft-landing-empresas-chinas",
@@ -35,12 +35,12 @@
       "title": {
         "es": "Soft landing para empresas internacionales | Astra Legal",
         "en": "Soft landing for international companies | Astra Legal",
-        "zh": "国际企业在墨西哥落地 | Astra Legal"
+        "zh": "中国及国际企业在墨西哥落地｜外资持股、公司类型选择及设立、经营许可与选址审查 | Astra Legal"
       },
       "description": {
         "es": "Abre tu empresa en México con apoyo en constitución, registro fiscal y permisos. Consulta las etapas de entrada al país y prepara tu primera reunión.",
-        "en": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
-        "zh": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。"
+        "en": "Planning to launch a business in Mexico? Compare company structures, review foreign ownership rules and identify permits to check before you start operating.",
+        "zh": "计划在墨西哥销售产品、设立工厂或租用仓库？先明确业务、经营地点及股东构成，核查外资持股限制和当地许可要求。Astra Legal 协助分析并比较有限责任公司与股份公司的决策及股权转让规则，梳理公司成立到正式开业之间的手续。首次咨询可准备项目简介、股权结构和租赁、经销或供货合同草案。"
       },
       "url": {
         "es": "https://grupoastralegal.com/soft-landing-empresas-chinas",
@@ -54,12 +54,12 @@
       "title": {
         "es": "Soft landing para empresas internacionales | Astra Legal",
         "en": "Soft landing for international companies | Astra Legal",
-        "zh": "国际企业在墨西哥落地 | Astra Legal"
+        "zh": "中国及国际企业在墨西哥落地｜外资持股、公司类型选择及设立、经营许可与选址审查 | Astra Legal"
       },
       "description": {
         "es": "Abre tu empresa en México con apoyo en constitución, registro fiscal y permisos. Consulta las etapas de entrada al país y prepara tu primera reunión.",
-        "en": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
-        "zh": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。"
+        "en": "Planning to launch a business in Mexico? Compare company structures, review foreign ownership rules and identify permits to check before you start operating.",
+        "zh": "计划在墨西哥销售产品、设立工厂或租用仓库？先明确业务、经营地点及股东构成，核查外资持股限制和当地许可要求。Astra Legal 协助分析并比较有限责任公司与股份公司的决策及股权转让规则，梳理公司成立到正式开业之间的手续。首次咨询可准备项目简介、股权结构和租赁、经销或供货合同草案。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -254,7 +254,7 @@
               "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=en#servicio",
               "@type": "Service",
               "name": "Soft landing for international companies",
-              "description": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
+              "description": "Planning to launch a business in Mexico? Compare company structures, review foreign ownership rules and identify permits to check before you start operating.",
               "url": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=en",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -266,7 +266,7 @@
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=en",
               "name": "Soft landing for international companies",
-              "description": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
+              "description": "Planning to launch a business in Mexico? Compare company structures, review foreign ownership rules and identify permits to check before you start operating.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -373,7 +373,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "国际企业在墨西哥落地",
+                  "name": "中国及国际企业在墨西哥落地｜外资持股、公司类型选择及设立、经营许可与选址审查",
                   "item": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh"
                 }
               ]
@@ -381,8 +381,8 @@
             {
               "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh#servicio",
               "@type": "Service",
-              "name": "国际企业在墨西哥落地",
-              "description": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。",
+              "name": "中国及国际企业在墨西哥落地｜外资持股、公司类型选择及设立、经营许可与选址审查",
+              "description": "计划在墨西哥销售产品、设立工厂或租用仓库？先明确业务、经营地点及股东构成，核查外资持股限制和当地许可要求。Astra Legal 协助分析并比较有限责任公司与股份公司的决策及股权转让规则，梳理公司成立到正式开业之间的手续。首次咨询可准备项目简介、股权结构和租赁、经销或供货合同草案。",
               "url": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -393,8 +393,8 @@
               "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh",
-              "name": "国际企业在墨西哥落地",
-              "description": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。",
+              "name": "中国及国际企业在墨西哥落地｜外资持股、公司类型选择及设立、经营许可与选址审查",
+              "description": "计划在墨西哥销售产品、设立工厂或租用仓库？先明确业务、经营地点及股东构成，核查外资持股限制和当地许可要求。Astra Legal 协助分析并比较有限责任公司与股份公司的决策及股权转让规则，梳理公司成立到正式开业之间的手续。首次咨询可准备项目简介、股权结构和租赁、经销或供货合同草案。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Equipo jurídico y abogado fundador en México | Astra Legal",
-      "en": "About us | Astra Legal",
-      "zh": "关于我们 | Astra Legal"
+      "en": "Meet the Astra Legal team and our approach in Mexico",
+      "zh": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务"
     },
     "description": {
       "es": "Conoce al abogado fundador de Astra Legal y cómo trabaja el despacho con personas, empresas y gobiernos en México. Consulta las formas de atención.",
-      "en": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
-      "zh": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。"
+      "en": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
+      "zh": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/quienes-somos",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Equipo jurídico y abogado fundador en México | Astra Legal",
-        "en": "About us | Astra Legal",
-        "zh": "关于我们 | Astra Legal"
+        "en": "Meet the Astra Legal team and our approach in Mexico",
+        "zh": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务"
       },
       "description": {
         "es": "Conoce al abogado fundador de Astra Legal y cómo trabaja el despacho con personas, empresas y gobiernos en México. Consulta las formas de atención.",
-        "en": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
-        "zh": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。"
+        "en": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
+        "zh": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。"
       },
       "url": {
         "es": "https://grupoastralegal.com/quienes-somos",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Equipo jurídico y abogado fundador en México | Astra Legal",
-        "en": "About us | Astra Legal",
-        "zh": "关于我们 | Astra Legal"
+        "en": "Meet the Astra Legal team and our approach in Mexico",
+        "zh": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务"
       },
       "description": {
         "es": "Conoce al abogado fundador de Astra Legal y cómo trabaja el despacho con personas, empresas y gobiernos en México. Consulta las formas de atención.",
-        "en": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
-        "zh": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。"
+        "en": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
+        "zh": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -180,7 +180,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "About us",
+                  "name": "Meet the Astra Legal team and our approach in Mexico",
                   "item": "https://grupoastralegal.com/quienes-somos?lang=en"
                 }
               ]
@@ -189,8 +189,8 @@
               "@id": "https://grupoastralegal.com/quienes-somos?lang=en#pagina",
               "@type": "AboutPage",
               "url": "https://grupoastralegal.com/quienes-somos?lang=en",
-              "name": "About us",
-              "description": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
+              "name": "Meet the Astra Legal team and our approach in Mexico",
+              "description": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -249,7 +249,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "关于我们",
+                  "name": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务",
                   "item": "https://grupoastralegal.com/quienes-somos?lang=zh"
                 }
               ]
@@ -258,8 +258,8 @@
               "@id": "https://grupoastralegal.com/quienes-somos?lang=zh#pagina",
               "@type": "AboutPage",
               "url": "https://grupoastralegal.com/quienes-somos?lang=zh",
-              "name": "关于我们",
-              "description": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。",
+              "name": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务",
+              "description": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Cómo trabajamos en tu primera consulta legal | Astra Legal",
-      "en": "The Astra method | Astra Legal",
-      "zh": "Astra 方法 | Astra Legal"
+      "en": "How we assess your legal options in Mexico | Astra Legal",
+      "zh": "墨西哥法律咨询工作流程｜从梳理事实和证据到比较方案、确定优先级与跟进执行 | Astra Legal"
     },
     "description": {
       "es": "Conoce cómo revisamos fechas, documentos y riesgos en la primera valoración, cómo se define el encargo y qué conviene preguntar antes de contratar.",
-      "en": "A working process that turns legal uncertainty into organized, actionable decisions.",
-      "zh": "把法律不确定性转化为有序、可执行决策的工作方法。"
+      "en": "See how Astra Legal reviews the facts, weighs costs and risks, and identifies the evidence needed before filing a claim or starting negotiations.",
+      "zh": "一次法律咨询从哪些问题开始？了解 Astra Legal 如何梳理事项背景、当事人、时间节点和现有文件，识别需要优先处理的风险。比较不同方案时，除了费用和所需时间，还要考虑可用证据以及各项决定可能产生的影响。您可以据此准备首次沟通，说明希望达成的目标，并了解后续行动如何安排与跟进。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/metodo",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Cómo trabajamos en tu primera consulta legal | Astra Legal",
-        "en": "The Astra method | Astra Legal",
-        "zh": "Astra 方法 | Astra Legal"
+        "en": "How we assess your legal options in Mexico | Astra Legal",
+        "zh": "墨西哥法律咨询工作流程｜从梳理事实和证据到比较方案、确定优先级与跟进执行 | Astra Legal"
       },
       "description": {
         "es": "Conoce cómo revisamos fechas, documentos y riesgos en la primera valoración, cómo se define el encargo y qué conviene preguntar antes de contratar.",
-        "en": "A working process that turns legal uncertainty into organized, actionable decisions.",
-        "zh": "把法律不确定性转化为有序、可执行决策的工作方法。"
+        "en": "See how Astra Legal reviews the facts, weighs costs and risks, and identifies the evidence needed before filing a claim or starting negotiations.",
+        "zh": "一次法律咨询从哪些问题开始？了解 Astra Legal 如何梳理事项背景、当事人、时间节点和现有文件，识别需要优先处理的风险。比较不同方案时，除了费用和所需时间，还要考虑可用证据以及各项决定可能产生的影响。您可以据此准备首次沟通，说明希望达成的目标，并了解后续行动如何安排与跟进。"
       },
       "url": {
         "es": "https://grupoastralegal.com/metodo",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Cómo trabajamos en tu primera consulta legal | Astra Legal",
-        "en": "The Astra method | Astra Legal",
-        "zh": "Astra 方法 | Astra Legal"
+        "en": "How we assess your legal options in Mexico | Astra Legal",
+        "zh": "墨西哥法律咨询工作流程｜从梳理事实和证据到比较方案、确定优先级与跟进执行 | Astra Legal"
       },
       "description": {
         "es": "Conoce cómo revisamos fechas, documentos y riesgos en la primera valoración, cómo se define el encargo y qué conviene preguntar antes de contratar.",
-        "en": "A working process that turns legal uncertainty into organized, actionable decisions.",
-        "zh": "把法律不确定性转化为有序、可执行决策的工作方法。"
+        "en": "See how Astra Legal reviews the facts, weighs costs and risks, and identifies the evidence needed before filing a claim or starting negotiations.",
+        "zh": "一次法律咨询从哪些问题开始？了解 Astra Legal 如何梳理事项背景、当事人、时间节点和现有文件，识别需要优先处理的风险。比较不同方案时，除了费用和所需时间，还要考虑可用证据以及各项决定可能产生的影响。您可以据此准备首次沟通，说明希望达成的目标，并了解后续行动如何安排与跟进。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -177,7 +177,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "The Astra method",
+                  "name": "How we assess your legal options in Mexico",
                   "item": "https://grupoastralegal.com/metodo?lang=en"
                 }
               ]
@@ -186,8 +186,8 @@
               "@id": "https://grupoastralegal.com/metodo?lang=en#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/metodo?lang=en",
-              "name": "The Astra method",
-              "description": "A working process that turns legal uncertainty into organized, actionable decisions.",
+              "name": "How we assess your legal options in Mexico",
+              "description": "See how Astra Legal reviews the facts, weighs costs and risks, and identifies the evidence needed before filing a claim or starting negotiations.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -243,7 +243,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Astra 方法",
+                  "name": "墨西哥法律咨询工作流程｜从梳理事实和证据到比较方案、确定优先级与跟进执行",
                   "item": "https://grupoastralegal.com/metodo?lang=zh"
                 }
               ]
@@ -252,8 +252,8 @@
               "@id": "https://grupoastralegal.com/metodo?lang=zh#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/metodo?lang=zh",
-              "name": "Astra 方法",
-              "description": "把法律不确定性转化为有序、可执行决策的工作方法。",
+              "name": "墨西哥法律咨询工作流程｜从梳理事实和证据到比较方案、确定优先级与跟进执行",
+              "description": "一次法律咨询从哪些问题开始？了解 Astra Legal 如何梳理事项背景、当事人、时间节点和现有文件，识别需要优先处理的风险。比较不同方案时，除了费用和所需时间，还要考虑可用证据以及各项决定可能产生的影响。您可以据此准备首次沟通，说明希望达成的目标，并了解后续行动如何安排与跟进。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

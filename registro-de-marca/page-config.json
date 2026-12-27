@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Registro de marca en México ante el IMPI | Astra Legal",
-      "en": "Trademark registration | Astra Legal",
-      "zh": "商标注册 | Astra Legal"
+      "en": "Trademark registration in Mexico with IMPI | Astra Legal",
+      "zh": "墨西哥商标注册申请｜IMPI 在先商标检索、商品与服务分类及在先申请优先权 | Astra Legal"
     },
     "description": {
       "es": "Revisa si tu nombre o logotipo tiene antecedentes, identifica la clase de productos o servicios y prepara tu solicitud de registro de marca ante el IMPI.",
-      "en": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
-      "zh": "为在墨西哥保护商业身份提供商标检索、申请和跟进。"
+      "en": "Learn how to check for similar trademarks, identify the goods or services your brand covers and prepare an application for Mexico’s trademark office, IMPI.",
+      "zh": "在墨西哥注册商标，先确定要保护的是文字、图形还是两者的组合，再按实际经营范围选择商品和服务类别。Astra Legal 可协助检索在先注册商标、准备申请并跟进墨西哥工业产权局（IMPI）的通知。了解常见驳回风险、申请时间和费用构成。已在其他国家提交申请的企业还可咨询如何核查优先权。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/registro-de-marca",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Registro de marca en México ante el IMPI | Astra Legal",
-        "en": "Trademark registration | Astra Legal",
-        "zh": "商标注册 | Astra Legal"
+        "en": "Trademark registration in Mexico with IMPI | Astra Legal",
+        "zh": "墨西哥商标注册申请｜IMPI 在先商标检索、商品与服务分类及在先申请优先权 | Astra Legal"
       },
       "description": {
         "es": "Revisa si tu nombre o logotipo tiene antecedentes, identifica la clase de productos o servicios y prepara tu solicitud de registro de marca ante el IMPI.",
-        "en": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
-        "zh": "为在墨西哥保护商业身份提供商标检索、申请和跟进。"
+        "en": "Learn how to check for similar trademarks, identify the goods or services your brand covers and prepare an application for Mexico’s trademark office, IMPI.",
+        "zh": "在墨西哥注册商标，先确定要保护的是文字、图形还是两者的组合，再按实际经营范围选择商品和服务类别。Astra Legal 可协助检索在先注册商标、准备申请并跟进墨西哥工业产权局（IMPI）的通知。了解常见驳回风险、申请时间和费用构成。已在其他国家提交申请的企业还可咨询如何核查优先权。"
       },
       "url": {
         "es": "https://grupoastralegal.com/registro-de-marca",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Registro de marca en México ante el IMPI | Astra Legal",
-        "en": "Trademark registration | Astra Legal",
-        "zh": "商标注册 | Astra Legal"
+        "en": "Trademark registration in Mexico with IMPI | Astra Legal",
+        "zh": "墨西哥商标注册申请｜IMPI 在先商标检索、商品与服务分类及在先申请优先权 | Astra Legal"
       },
       "description": {
         "es": "Revisa si tu nombre o logotipo tiene antecedentes, identifica la clase de productos o servicios y prepara tu solicitud de registro de marca ante el IMPI.",
-        "en": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
-        "zh": "为在墨西哥保护商业身份提供商标检索、申请和跟进。"
+        "en": "Learn how to check for similar trademarks, identify the goods or services your brand covers and prepare an application for Mexico’s trademark office, IMPI.",
+        "zh": "在墨西哥注册商标，先确定要保护的是文字、图形还是两者的组合，再按实际经营范围选择商品和服务类别。Astra Legal 可协助检索在先注册商标、准备申请并跟进墨西哥工业产权局（IMPI）的通知。了解常见驳回风险、申请时间和费用构成。已在其他国家提交申请的企业还可咨询如何核查优先权。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -253,7 +253,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "Trademark registration",
+                  "name": "Trademark registration in Mexico with IMPI",
                   "item": "https://grupoastralegal.com/registro-de-marca?lang=en"
                 }
               ]
@@ -261,8 +261,8 @@
             {
               "@id": "https://grupoastralegal.com/registro-de-marca?lang=en#servicio",
               "@type": "Service",
-              "name": "Trademark registration",
-              "description": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
+              "name": "Trademark registration in Mexico with IMPI",
+              "description": "Learn how to check for similar trademarks, identify the goods or services your brand covers and prepare an application for Mexico’s trademark office, IMPI.",
               "url": "https://grupoastralegal.com/registro-de-marca?lang=en",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -273,8 +273,8 @@
               "@id": "https://grupoastralegal.com/registro-de-marca?lang=en#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/registro-de-marca?lang=en",
-              "name": "Trademark registration",
-              "description": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
+              "name": "Trademark registration in Mexico with IMPI",
+              "description": "Learn how to check for similar trademarks, identify the goods or services your brand covers and prepare an application for Mexico’s trademark office, IMPI.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -389,7 +389,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "商标注册",
+                  "name": "墨西哥商标注册申请｜IMPI 在先商标检索、商品与服务分类及在先申请优先权",
                   "item": "https://grupoastralegal.com/registro-de-marca?lang=zh"
                 }
               ]
@@ -397,8 +397,8 @@
             {
               "@id": "https://grupoastralegal.com/registro-de-marca?lang=zh#servicio",
               "@type": "Service",
-              "name": "商标注册",
-              "description": "为在墨西哥保护商业身份提供商标检索、申请和跟进。",
+              "name": "墨西哥商标注册申请｜IMPI 在先商标检索、商品与服务分类及在先申请优先权",
+              "description": "在墨西哥注册商标，先确定要保护的是文字、图形还是两者的组合，再按实际经营范围选择商品和服务类别。Astra Legal 可协助检索在先注册商标、准备申请并跟进墨西哥工业产权局（IMPI）的通知。了解常见驳回风险、申请时间和费用构成。已在其他国家提交申请的企业还可咨询如何核查优先权。",
               "url": "https://grupoastralegal.com/registro-de-marca?lang=zh",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -409,8 +409,8 @@
               "@id": "https://grupoastralegal.com/registro-de-marca?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/registro-de-marca?lang=zh",
-              "name": "商标注册",
-              "description": "为在墨西哥保护商业身份提供商标检索、申请和跟进。",
+              "name": "墨西哥商标注册申请｜IMPI 在先商标检索、商品与服务分类及在先申请优先权",
+              "description": "在墨西哥注册商标，先确定要保护的是文字、图形还是两者的组合，再按实际经营范围选择商品和服务类别。Astra Legal 可协助检索在先注册商标、准备申请并跟进墨西哥工业产权局（IMPI）的通知。了解常见驳回风险、申请时间和费用构成。已在其他国家提交申请的企业还可咨询如何核查优先权。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

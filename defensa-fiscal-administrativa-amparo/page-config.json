@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Defensa fiscal y administrativa ante el SAT | Astra Legal",
-      "en": "Shield against SAT and government ministries | Astra Legal",
-      "zh": "应对 SAT 及政府部门的法律护盾 | Astra Legal"
+      "en": "SAT tax defense and administrative appeals | Astra Legal",
+      "zh": "墨西哥税务局（SAT）税务争议与行政诉讼｜收到罚款或补交资料通知后如何应对 | Astra Legal"
     },
     "description": {
       "es": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
-      "en": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
-      "zh": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。"
+      "en": "Received a fine, tax assessment or notice in Mexico? Learn what to keep, how deadlines affect your options and when to ask about an appeal or amparo.",
+      "zh": "收到墨西哥税务局（SAT）的公函，先核对主管机关、送达日期和具体办理要求。了解如何区分资料要求、欠税核定与罚款，以及行政复议、联邦行政撤销诉讼和宪法权利保护诉讼分别涉及哪些期限。Astra Legal 可结合完整文书和送达凭证评估可用的救济途径。首次联系请勿发送密码或电子签名文件。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Defensa fiscal y administrativa ante el SAT | Astra Legal",
-        "en": "Shield against SAT and government ministries | Astra Legal",
-        "zh": "应对 SAT 及政府部门的法律护盾 | Astra Legal"
+        "en": "SAT tax defense and administrative appeals | Astra Legal",
+        "zh": "墨西哥税务局（SAT）税务争议与行政诉讼｜收到罚款或补交资料通知后如何应对 | Astra Legal"
       },
       "description": {
         "es": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
-        "en": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
-        "zh": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。"
+        "en": "Received a fine, tax assessment or notice in Mexico? Learn what to keep, how deadlines affect your options and when to ask about an appeal or amparo.",
+        "zh": "收到墨西哥税务局（SAT）的公函，先核对主管机关、送达日期和具体办理要求。了解如何区分资料要求、欠税核定与罚款，以及行政复议、联邦行政撤销诉讼和宪法权利保护诉讼分别涉及哪些期限。Astra Legal 可结合完整文书和送达凭证评估可用的救济途径。首次联系请勿发送密码或电子签名文件。"
       },
       "url": {
         "es": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Defensa fiscal y administrativa ante el SAT | Astra Legal",
-        "en": "Shield against SAT and government ministries | Astra Legal",
-        "zh": "应对 SAT 及政府部门的法律护盾 | Astra Legal"
+        "en": "SAT tax defense and administrative appeals | Astra Legal",
+        "zh": "墨西哥税务局（SAT）税务争议与行政诉讼｜收到罚款或补交资料通知后如何应对 | Astra Legal"
       },
       "description": {
         "es": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
-        "en": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
-        "zh": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。"
+        "en": "Received a fine, tax assessment or notice in Mexico? Learn what to keep, how deadlines affect your options and when to ask about an appeal or amparo.",
+        "zh": "收到墨西哥税务局（SAT）的公函，先核对主管机关、送达日期和具体办理要求。了解如何区分资料要求、欠税核定与罚款，以及行政复议、联邦行政撤销诉讼和宪法权利保护诉讼分别涉及哪些期限。Astra Legal 可结合完整文书和送达凭证评估可用的救济途径。首次联系请勿发送密码或电子签名文件。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -253,7 +253,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "Shield against SAT and government ministries",
+                  "name": "SAT tax defense and administrative appeals",
                   "item": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en"
                 }
               ]
@@ -261,8 +261,8 @@
             {
               "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#servicio",
               "@type": "Service",
-              "name": "Shield against SAT and government ministries",
-              "description": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
+              "name": "SAT tax defense and administrative appeals",
+              "description": "Received a fine, tax assessment or notice in Mexico? Learn what to keep, how deadlines affect your options and when to ask about an appeal or amparo.",
               "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -273,8 +273,8 @@
               "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en",
-              "name": "Shield against SAT and government ministries",
-              "description": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
+              "name": "SAT tax defense and administrative appeals",
+              "description": "Received a fine, tax assessment or notice in Mexico? Learn what to keep, how deadlines affect your options and when to ask about an appeal or amparo.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -389,7 +389,7 @@
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "应对 SAT 及政府部门的法律护盾",
+                  "name": "墨西哥税务局（SAT）税务争议与行政诉讼｜收到罚款或补交资料通知后如何应对",
                   "item": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh"
                 }
               ]
@@ -397,8 +397,8 @@
             {
               "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#servicio",
               "@type": "Service",
-              "name": "应对 SAT 及政府部门的法律护盾",
-              "description": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
+              "name": "墨西哥税务局（SAT）税务争议与行政诉讼｜收到罚款或补交资料通知后如何应对",
+              "description": "收到墨西哥税务局（SAT）的公函，先核对主管机关、送达日期和具体办理要求。了解如何区分资料要求、欠税核定与罚款，以及行政复议、联邦行政撤销诉讼和宪法权利保护诉讼分别涉及哪些期限。Astra Legal 可结合完整文书和送达凭证评估可用的救济途径。首次联系请勿发送密码或电子签名文件。",
               "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh",
               "provider": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -409,8 +409,8 @@
               "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh",
-              "name": "应对 SAT 及政府部门的法律护盾",
-              "description": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
+              "name": "墨西哥税务局（SAT）税务争议与行政诉讼｜收到罚款或补交资料通知后如何应对",
+              "description": "收到墨西哥税务局（SAT）的公函，先核对主管机关、送达日期和具体办理要求。了解如何区分资料要求、欠税核定与罚款，以及行政复议、联邦行政撤销诉讼和宪法权利保护诉讼分别涉及哪些期限。Astra Legal 可结合完整文书和送达凭证评估可用的救济途径。首次联系请勿发送密码或电子签名文件。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

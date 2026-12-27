@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Preguntas frecuentes sobre la consulta legal | Astra Legal",
-      "en": "Frequently asked questions | Astra Legal",
-      "zh": "常见问题 | Astra Legal"
+      "en": "Legal consultation fees and booking FAQs | Astra Legal",
+      "zh": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系 | Astra Legal"
     },
     "description": {
       "es": "Resuelve dudas sobre el primer contacto con Astra Legal, los idiomas disponibles, el alcance de una valoración y cómo compartir información de forma segura.",
-      "en": "Clear answers about first contact, languages, scope, and reasonable expectations.",
-      "zh": "关于初次联系、语言、范围和合理预期的清晰回答。"
+      "en": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
+      "zh": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/preguntas-frecuentes",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Preguntas frecuentes sobre la consulta legal | Astra Legal",
-        "en": "Frequently asked questions | Astra Legal",
-        "zh": "常见问题 | Astra Legal"
+        "en": "Legal consultation fees and booking FAQs | Astra Legal",
+        "zh": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系 | Astra Legal"
       },
       "description": {
         "es": "Resuelve dudas sobre el primer contacto con Astra Legal, los idiomas disponibles, el alcance de una valoración y cómo compartir información de forma segura.",
-        "en": "Clear answers about first contact, languages, scope, and reasonable expectations.",
-        "zh": "关于初次联系、语言、范围和合理预期的清晰回答。"
+        "en": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
+        "zh": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。"
       },
       "url": {
         "es": "https://grupoastralegal.com/preguntas-frecuentes",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Preguntas frecuentes sobre la consulta legal | Astra Legal",
-        "en": "Frequently asked questions | Astra Legal",
-        "zh": "常见问题 | Astra Legal"
+        "en": "Legal consultation fees and booking FAQs | Astra Legal",
+        "zh": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系 | Astra Legal"
       },
       "description": {
         "es": "Resuelve dudas sobre el primer contacto con Astra Legal, los idiomas disponibles, el alcance de una valoración y cómo compartir información de forma segura.",
-        "en": "Clear answers about first contact, languages, scope, and reasonable expectations.",
-        "zh": "关于初次联系、语言、范围和合理预期的清晰回答。"
+        "en": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
+        "zh": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -219,7 +219,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Frequently asked questions",
+                  "name": "Legal consultation fees and booking FAQs",
                   "item": "https://grupoastralegal.com/preguntas-frecuentes?lang=en"
                 }
               ]
@@ -228,8 +228,8 @@
               "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=en#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/preguntas-frecuentes?lang=en",
-              "name": "Frequently asked questions",
-              "description": "Clear answers about first contact, languages, scope, and reasonable expectations.",
+              "name": "Legal consultation fees and booking FAQs",
+              "description": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -327,7 +327,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "常见问题",
+                  "name": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系",
                   "item": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh"
                 }
               ]
@@ -336,8 +336,8 @@
               "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh#pagina",
               "@type": "FAQPage",
               "url": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh",
-              "name": "常见问题",
-              "description": "关于初次联系、语言、范围和合理预期的清晰回答。",
+              "name": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系",
+              "description": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

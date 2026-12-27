@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Contacto para agendar una valoración legal | Astra Legal",
-      "en": "Contact | Astra Legal",
-      "zh": "联系 | Astra Legal"
+      "en": "Book a legal consultation in Mexico with Astra Legal",
+      "zh": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间 | Astra Legal"
     },
     "description": {
       "es": "Agenda una llamada con Astra Legal o escribe por WhatsApp o correo. Indica el tipo de asunto, tu ciudad y si recibiste una notificación con fecha límite.",
-      "en": "Schedule an initial assessment or send a message with the essential context of your matter.",
-      "zh": "预约初步评估，或发送包含事项核心背景的信息。"
+      "en": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
+      "zh": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/contacto",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Contacto para agendar una valoración legal | Astra Legal",
-        "en": "Contact | Astra Legal",
-        "zh": "联系 | Astra Legal"
+        "en": "Book a legal consultation in Mexico with Astra Legal",
+        "zh": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间 | Astra Legal"
       },
       "description": {
         "es": "Agenda una llamada con Astra Legal o escribe por WhatsApp o correo. Indica el tipo de asunto, tu ciudad y si recibiste una notificación con fecha límite.",
-        "en": "Schedule an initial assessment or send a message with the essential context of your matter.",
-        "zh": "预约初步评估，或发送包含事项核心背景的信息。"
+        "en": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
+        "zh": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。"
       },
       "url": {
         "es": "https://grupoastralegal.com/contacto",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Contacto para agendar una valoración legal | Astra Legal",
-        "en": "Contact | Astra Legal",
-        "zh": "联系 | Astra Legal"
+        "en": "Book a legal consultation in Mexico with Astra Legal",
+        "zh": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间 | Astra Legal"
       },
       "description": {
         "es": "Agenda una llamada con Astra Legal o escribe por WhatsApp o correo. Indica el tipo de asunto, tu ciudad y si recibiste una notificación con fecha límite.",
-        "en": "Schedule an initial assessment or send a message with the essential context of your matter.",
-        "zh": "预约初步评估，或发送包含事项核心背景的信息。"
+        "en": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
+        "zh": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -177,7 +177,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Contact",
+                  "name": "Book a legal consultation in Mexico with Astra Legal",
                   "item": "https://grupoastralegal.com/contacto?lang=en"
                 }
               ]
@@ -186,8 +186,8 @@
               "@id": "https://grupoastralegal.com/contacto?lang=en#pagina",
               "@type": "ContactPage",
               "url": "https://grupoastralegal.com/contacto?lang=en",
-              "name": "Contact",
-              "description": "Schedule an initial assessment or send a message with the essential context of your matter.",
+              "name": "Book a legal consultation in Mexico with Astra Legal",
+              "description": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -243,7 +243,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "联系",
+                  "name": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间",
                   "item": "https://grupoastralegal.com/contacto?lang=zh"
                 }
               ]
@@ -252,8 +252,8 @@
               "@id": "https://grupoastralegal.com/contacto?lang=zh#pagina",
               "@type": "ContactPage",
               "url": "https://grupoastralegal.com/contacto?lang=zh",
-              "name": "联系",
-              "description": "预约初步评估，或发送包含事项核心背景的信息。",
+              "name": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间",
+              "description": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

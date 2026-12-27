@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Cuándo consultar a un abogado en México | Astra Legal",
-      "en": "Use cases | Astra Legal",
-      "zh": "使用场景 | Astra Legal"
+      "en": "When to speak with a lawyer in Mexico | Astra Legal",
+      "zh": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形 | Astra Legal"
     },
     "description": {
       "es": "Identifica situaciones familiares, empresariales y fiscales en las que conviene una revisión legal. Encuentra el servicio y prepara tu primera consulta.",
-      "en": "Situations where Astra Legal can organize strategy before the problem escalates.",
-      "zh": "Astra Legal 可在问题升级前整理策略的典型场景。"
+      "en": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
+      "zh": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/casos-de-uso",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Cuándo consultar a un abogado en México | Astra Legal",
-        "en": "Use cases | Astra Legal",
-        "zh": "使用场景 | Astra Legal"
+        "en": "When to speak with a lawyer in Mexico | Astra Legal",
+        "zh": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形 | Astra Legal"
       },
       "description": {
         "es": "Identifica situaciones familiares, empresariales y fiscales en las que conviene una revisión legal. Encuentra el servicio y prepara tu primera consulta.",
-        "en": "Situations where Astra Legal can organize strategy before the problem escalates.",
-        "zh": "Astra Legal 可在问题升级前整理策略的典型场景。"
+        "en": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
+        "zh": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。"
       },
       "url": {
         "es": "https://grupoastralegal.com/casos-de-uso",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Cuándo consultar a un abogado en México | Astra Legal",
-        "en": "Use cases | Astra Legal",
-        "zh": "使用场景 | Astra Legal"
+        "en": "When to speak with a lawyer in Mexico | Astra Legal",
+        "zh": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形 | Astra Legal"
       },
       "description": {
         "es": "Identifica situaciones familiares, empresariales y fiscales en las que conviene una revisión legal. Encuentra el servicio y prepara tu primera consulta.",
-        "en": "Situations where Astra Legal can organize strategy before the problem escalates.",
-        "zh": "Astra Legal 可在问题升级前整理策略的典型场景。"
+        "en": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
+        "zh": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -177,7 +177,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Use cases",
+                  "name": "When to speak with a lawyer in Mexico",
                   "item": "https://grupoastralegal.com/casos-de-uso?lang=en"
                 }
               ]
@@ -186,8 +186,8 @@
               "@id": "https://grupoastralegal.com/casos-de-uso?lang=en#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/casos-de-uso?lang=en",
-              "name": "Use cases",
-              "description": "Situations where Astra Legal can organize strategy before the problem escalates.",
+              "name": "When to speak with a lawyer in Mexico",
+              "description": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -243,7 +243,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "使用场景",
+                  "name": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形",
                   "item": "https://grupoastralegal.com/casos-de-uso?lang=zh"
                 }
               ]
@@ -252,8 +252,8 @@
               "@id": "https://grupoastralegal.com/casos-de-uso?lang=zh#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/casos-de-uso?lang=zh",
-              "name": "使用场景",
-              "description": "Astra Legal 可在问题升级前整理策略的典型场景。",
+              "name": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形",
+              "description": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

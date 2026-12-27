@@ -17,13 +17,13 @@
   "seo": {
     "title": {
       "es": "Términos de uso del sitio y la información | Astra Legal",
-      "en": "Terms of use | Astra Legal",
-      "zh": "使用条款 | Astra Legal"
+      "en": "Website terms of use and legal information | Astra Legal",
+      "zh": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立"
     },
     "description": {
       "es": "Consulta las condiciones de uso del sitio de Astra Legal, el alcance de los materiales informativos y cómo se formaliza una relación de asesoría legal.",
-      "en": "Basic terms for viewing this informational Astra Legal site.",
-      "zh": "浏览 Astra Legal 信息网站的基本条款。"
+      "en": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
+      "zh": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。"
     },
     "canonical": {
       "es": "https://grupoastralegal.com/terminos",
@@ -34,13 +34,13 @@
     "openGraph": {
       "title": {
         "es": "Términos de uso del sitio y la información | Astra Legal",
-        "en": "Terms of use | Astra Legal",
-        "zh": "使用条款 | Astra Legal"
+        "en": "Website terms of use and legal information | Astra Legal",
+        "zh": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立"
       },
       "description": {
         "es": "Consulta las condiciones de uso del sitio de Astra Legal, el alcance de los materiales informativos y cómo se formaliza una relación de asesoría legal.",
-        "en": "Basic terms for viewing this informational Astra Legal site.",
-        "zh": "浏览 Astra Legal 信息网站的基本条款。"
+        "en": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
+        "zh": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。"
       },
       "url": {
         "es": "https://grupoastralegal.com/terminos",
@@ -53,13 +53,13 @@
     "twitter": {
       "title": {
         "es": "Términos de uso del sitio y la información | Astra Legal",
-        "en": "Terms of use | Astra Legal",
-        "zh": "使用条款 | Astra Legal"
+        "en": "Website terms of use and legal information | Astra Legal",
+        "zh": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立"
       },
       "description": {
         "es": "Consulta las condiciones de uso del sitio de Astra Legal, el alcance de los materiales informativos y cómo se formaliza una relación de asesoría legal.",
-        "en": "Basic terms for viewing this informational Astra Legal site.",
-        "zh": "浏览 Astra Legal 信息网站的基本条款。"
+        "en": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
+        "zh": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -177,7 +177,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Terms of use",
+                  "name": "Website terms of use and legal information",
                   "item": "https://grupoastralegal.com/terminos?lang=en"
                 }
               ]
@@ -186,8 +186,8 @@
               "@id": "https://grupoastralegal.com/terminos?lang=en#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/terminos?lang=en",
-              "name": "Terms of use",
-              "description": "Basic terms for viewing this informational Astra Legal site.",
+              "name": "Website terms of use and legal information",
+              "description": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
               "inLanguage": "en",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"
@@ -243,7 +243,7 @@
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "使用条款",
+                  "name": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立",
                   "item": "https://grupoastralegal.com/terminos?lang=zh"
                 }
               ]
@@ -252,8 +252,8 @@
               "@id": "https://grupoastralegal.com/terminos?lang=zh#pagina",
               "@type": "WebPage",
               "url": "https://grupoastralegal.com/terminos?lang=zh",
-              "name": "使用条款",
-              "description": "浏览 Astra Legal 信息网站的基本条款。",
+              "name": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立",
+              "description": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。",
               "inLanguage": "zh",
               "publisher": {
                 "@id": "https://grupoastralegal.com/#firma"

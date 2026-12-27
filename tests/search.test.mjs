@@ -7,21 +7,29 @@ const site = read('site-config');
 const origin = site.site.seo.canonicalOrigin;
 const pages = site.routes.filter(route => route.pageId !== site.notFoundPageId);
 
+test('Language switcher name starts with the visible language code', () => {
+  for (const lang of ['es', 'en', 'zh']) {
+    assert.ok(read('i18n/' + lang).dictionary.ui.selectLanguage.startsWith(lang + ' '));
+  }
+});
+
 test('Every landing has unique search and social metadata and a clean canonical', () => {
   assert.equal(site.site.seo.keywords, undefined);
   const titles = new Set();
   const descriptions = new Set();
-  for (const {pageId, path, language = 'es'} of pages) {
+  for (const {pageId, path, language} of pages) {
     const {seo} = read(pageId + '/page-config');
-    const title = seo.title[language];
-    const description = seo.description[language];
-    assert.ok(title.length >= 50 && title.length <= 60, title);
-    assert.ok(description.length >= 140 && description.length <= 160, description);
-    assert.ok(!titles.has(title) && !descriptions.has(description), path);
-    titles.add(title);
-    descriptions.add(description);
+    for (const lang of language ? [language] : ['es', 'en', 'zh']) {
+      const title = seo.title[lang];
+      const description = seo.description[lang];
+      assert.ok(title.length >= 50 && title.length <= 60, title);
+      assert.ok(description.length >= 140 && description.length <= 160, description);
+      assert.ok(!titles.has(title) && !descriptions.has(description), path + ' ' + lang);
+      titles.add(title);
+      descriptions.add(description);
+    }
     assert.equal(seo.keywords, undefined);
-    assert.equal(seo.canonical[language], origin + path);
+    assert.equal(seo.canonical[language ?? 'es'], origin + path);
     assert.deepEqual(seo.openGraph.url, seo.canonical);
     for (const preview of [seo.openGraph, seo.twitter]) {
       assert.deepEqual(preview.title, seo.title);

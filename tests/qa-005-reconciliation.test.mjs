@@ -10,6 +10,12 @@ const titles = {
   zh: '应对 SAT 及政府部门的法律护盾',
 };
 
+const previewTitles = {
+  es: 'Defensa fiscal y administrativa ante el SAT | Astra Legal',
+  en: 'SAT tax defense and administrative appeals | Astra Legal',
+  zh: '墨西哥税务局（SAT）税务争议与行政诉讼｜收到罚款或补交资料通知后如何应对 | Astra Legal',
+};
+
 for (const [locale, title] of Object.entries(titles)) {
   test(`QA-005 retains the approved shield name throughout ${locale}`, () => {
     const menus = Object.values(read('variables.json').variables.navMenus).flat().filter((item) => item.href === route);
@@ -24,7 +30,7 @@ for (const [locale, title] of Object.entries(titles)) {
     assert.equal(read(`defensa-fiscal-administrativa-amparo/i18n/${locale}.json`).dictionary.page.title, title);
     const { seo } = read('defensa-fiscal-administrativa-amparo/page-config.json');
     for (const metadata of [seo, seo.openGraph, seo.twitter]) {
-      assert.equal(metadata.title[locale], locale === 'es' ? 'Defensa fiscal y administrativa ante el SAT | Astra Legal' : `${title} | Astra Legal`);
+      assert.equal(metadata.title[locale], previewTitles[locale], locale);
     }
   });
 }
