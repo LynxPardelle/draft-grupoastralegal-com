@@ -39,7 +39,7 @@ for (const [locale, { title, summary }] of Object.entries(approved)) {
     const { seo } = read('soft-landing-empresas-chinas/page-config.json');
     for (const metadata of [seo, seo.openGraph, seo.twitter]) {
       assert.equal(metadata.title[locale], `${title} | Astra Legal`);
-      assert.equal(metadata.description[locale], summary);
+      assert.equal(metadata.description[locale], locale === 'es' ? 'Abre tu empresa en México con apoyo en constitución, registro fiscal y permisos. Consulta las etapas de entrada al país y prepara tu primera reunión.' : summary);
     }
   });
 }

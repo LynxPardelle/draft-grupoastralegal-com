@@ -16,63 +16,48 @@
   },
   "seo": {
     "title": {
-      "es": "Registro de patentes | Astra Legal",
+      "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
       "en": "Patent registration | Astra Legal",
       "zh": "专利申请 | Astra Legal"
     },
     "description": {
-      "es": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
+      "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
       "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
       "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
     },
-    "canonical": "https://grupoastralegal.com/registro-de-patentes",
-    "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
+    "canonical": {
+      "es": "https://grupoastralegal.com/registro-de-patentes",
+      "en": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+      "zh": "https://grupoastralegal.com/registro-de-patentes?lang=zh"
     },
+    "robots": "index,follow,max-image-preview:large",
     "openGraph": {
       "title": {
-        "es": "Registro de patentes | Astra Legal",
+        "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
         "en": "Patent registration | Astra Legal",
         "zh": "专利申请 | Astra Legal"
       },
       "description": {
-        "es": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
+        "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
         "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
         "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
       },
-      "url": "https://grupoastralegal.com/registro-de-patentes",
+      "url": {
+        "es": "https://grupoastralegal.com/registro-de-patentes",
+        "en": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+        "zh": "https://grupoastralegal.com/registro-de-patentes?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Registro de patentes | Astra Legal",
+        "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
         "en": "Patent registration | Astra Legal",
         "zh": "专利申请 | Astra Legal"
       },
       "description": {
-        "es": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
+        "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
         "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
         "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
       },
@@ -84,30 +69,263 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Registro de patentes | Astra Legal",
-        "description": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
-        "url": "https://grupoastralegal.com/registro-de-patentes",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/registro-de-patentes#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Solicitud de patentes en México ante el IMPI",
+                "item": "https://grupoastralegal.com/registro-de-patentes"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/registro-de-patentes#servicio",
+            "@type": "Service",
+            "name": "Solicitud de patentes en México ante el IMPI",
+            "description": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
+            "url": "https://grupoastralegal.com/registro-de-patentes",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/registro-de-patentes#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/registro-de-patentes",
+            "name": "Solicitud de patentes en México ante el IMPI",
+            "description": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/registro-de-patentes#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/registro-de-patentes#servicio"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Patent registration",
+                  "item": "https://grupoastralegal.com/registro-de-patentes?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#servicio",
+              "@type": "Service",
+              "name": "Patent registration",
+              "description": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+              "name": "Patent registration",
+              "description": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#servicio"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "法律服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "专利申请",
+                  "item": "https://grupoastralegal.com/registro-de-patentes?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#servicio",
+              "@type": "Service",
+              "name": "专利申请",
+              "description": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=zh",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=zh",
+              "name": "专利申请",
+              "description": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#servicio"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

@@ -24,7 +24,7 @@ for (const [locale, title] of Object.entries(titles)) {
     assert.equal(read(`defensa-fiscal-administrativa-amparo/i18n/${locale}.json`).dictionary.page.title, title);
     const { seo } = read('defensa-fiscal-administrativa-amparo/page-config.json');
     for (const metadata of [seo, seo.openGraph, seo.twitter]) {
-      assert.equal(metadata.title[locale], `${title} | Astra Legal`);
+      assert.equal(metadata.title[locale], locale === 'es' ? 'Defensa fiscal y administrativa ante el SAT | Astra Legal' : `${title} | Astra Legal`);
     }
   });
 }

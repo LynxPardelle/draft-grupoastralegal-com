@@ -16,63 +16,48 @@
   },
   "seo": {
     "title": {
-      "es": "Servicios | Astra Legal",
+      "es": "Servicios legales en México para tu caso | Astra Legal",
       "en": "Services | Astra Legal",
       "zh": "服务 | Astra Legal"
     },
     "description": {
-      "es": "Soluciones de Astra Legal para empresas, gobiernos y personas que necesitan estrategia jurídica.",
+      "es": "Compara servicios fiscales, familiares, laborales y de propiedad intelectual en México. Consulta qué documentos reunir y cómo pedir una valoración legal.",
       "en": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
       "zh": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。"
     },
-    "canonical": "https://grupoastralegal.com/servicios",
-    "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
+    "canonical": {
+      "es": "https://grupoastralegal.com/servicios",
+      "en": "https://grupoastralegal.com/servicios?lang=en",
+      "zh": "https://grupoastralegal.com/servicios?lang=zh"
     },
+    "robots": "index,follow,max-image-preview:large",
     "openGraph": {
       "title": {
-        "es": "Servicios | Astra Legal",
+        "es": "Servicios legales en México para tu caso | Astra Legal",
         "en": "Services | Astra Legal",
         "zh": "服务 | Astra Legal"
       },
       "description": {
-        "es": "Soluciones de Astra Legal para empresas, gobiernos y personas que necesitan estrategia jurídica.",
+        "es": "Compara servicios fiscales, familiares, laborales y de propiedad intelectual en México. Consulta qué documentos reunir y cómo pedir una valoración legal.",
         "en": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
         "zh": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。"
       },
-      "url": "https://grupoastralegal.com/servicios",
+      "url": {
+        "es": "https://grupoastralegal.com/servicios",
+        "en": "https://grupoastralegal.com/servicios?lang=en",
+        "zh": "https://grupoastralegal.com/servicios?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Servicios | Astra Legal",
+        "es": "Servicios legales en México para tu caso | Astra Legal",
         "en": "Services | Astra Legal",
         "zh": "服务 | Astra Legal"
       },
       "description": {
-        "es": "Soluciones de Astra Legal para empresas, gobiernos y personas que necesitan estrategia jurídica.",
+        "es": "Compara servicios fiscales, familiares, laborales y de propiedad intelectual en México. Consulta qué documentos reunir y cómo pedir una valoración legal.",
         "en": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
         "zh": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。"
       },
@@ -84,30 +69,203 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": "Servicios | Astra Legal",
-        "description": "Soluciones de Astra Legal para empresas, gobiernos y personas que necesitan estrategia jurídica.",
-        "url": "https://grupoastralegal.com/servicios",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/servicios#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios legales en México para tu caso",
+                "item": "https://grupoastralegal.com/servicios"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/servicios#pagina",
+            "@type": "CollectionPage",
+            "url": "https://grupoastralegal.com/servicios",
+            "name": "Servicios legales en México para tu caso",
+            "description": "Compara servicios fiscales, familiares, laborales y de propiedad intelectual en México. Consulta qué documentos reunir y cómo pedir una valoración legal.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/servicios#ruta"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/servicios?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/servicios?lang=en#pagina",
+              "@type": "CollectionPage",
+              "url": "https://grupoastralegal.com/servicios?lang=en",
+              "name": "Services",
+              "description": "Astra Legal solutions for companies, governments, and people who need legal strategy.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/servicios?lang=en#ruta"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/servicios?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/servicios?lang=zh#pagina",
+              "@type": "CollectionPage",
+              "url": "https://grupoastralegal.com/servicios?lang=zh",
+              "name": "服务",
+              "description": "Astra Legal 面向需要法律策略的企业、政府和个人的解决方案。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/servicios?lang=zh#ruta"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

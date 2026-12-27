@@ -16,63 +16,48 @@
   },
   "seo": {
     "title": {
-      "es": "Escudo vs SAT y Secretarías de Gobierno | Astra Legal",
+      "es": "Defensa fiscal y administrativa ante el SAT | Astra Legal",
       "en": "Shield against SAT and government ministries | Astra Legal",
       "zh": "应对 SAT 及政府部门的法律护盾 | Astra Legal"
     },
     "description": {
-      "es": "Si el SAT o cualquier otra Secretaría de gobierno quieren frenarte o multarte a ti o a tu empresa cuentas con nuestro escudo para protegerte.",
+      "es": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
       "en": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
       "zh": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。"
     },
-    "canonical": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
-    "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
+    "canonical": {
+      "es": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
+      "en": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en",
+      "zh": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh"
     },
+    "robots": "index,follow,max-image-preview:large",
     "openGraph": {
       "title": {
-        "es": "Escudo vs SAT y Secretarías de Gobierno | Astra Legal",
+        "es": "Defensa fiscal y administrativa ante el SAT | Astra Legal",
         "en": "Shield against SAT and government ministries | Astra Legal",
         "zh": "应对 SAT 及政府部门的法律护盾 | Astra Legal"
       },
       "description": {
-        "es": "Si el SAT o cualquier otra Secretaría de gobierno quieren frenarte o multarte a ti o a tu empresa cuentas con nuestro escudo para protegerte.",
+        "es": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
         "en": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
         "zh": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。"
       },
-      "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
+      "url": {
+        "es": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
+        "en": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en",
+        "zh": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Escudo vs SAT y Secretarías de Gobierno | Astra Legal",
+        "es": "Defensa fiscal y administrativa ante el SAT | Astra Legal",
         "en": "Shield against SAT and government ministries | Astra Legal",
         "zh": "应对 SAT 及政府部门的法律护盾 | Astra Legal"
       },
       "description": {
-        "es": "Si el SAT o cualquier otra Secretaría de gobierno quieren frenarte o multarte a ti o a tu empresa cuentas con nuestro escudo para protegerte.",
+        "es": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
         "en": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
         "zh": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。"
       },
@@ -84,30 +69,263 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Escudo vs SAT y Secretarías de Gobierno | Astra Legal",
-        "description": "Si el SAT o cualquier otra Secretaría de gobierno quieren frenarte o multarte a ti o a tu empresa cuentas con nuestro escudo para protegerte.",
-        "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Defensa fiscal y administrativa ante el SAT",
+                "item": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo#servicio",
+            "@type": "Service",
+            "name": "Defensa fiscal y administrativa ante el SAT",
+            "description": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
+            "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
+            "name": "Defensa fiscal y administrativa ante el SAT",
+            "description": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo#servicio"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Shield against SAT and government ministries",
+                  "item": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#servicio",
+              "@type": "Service",
+              "name": "Shield against SAT and government ministries",
+              "description": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
+              "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en",
+              "name": "Shield against SAT and government ministries",
+              "description": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#servicio"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "法律服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "应对 SAT 及政府部门的法律护盾",
+                  "item": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#servicio",
+              "@type": "Service",
+              "name": "应对 SAT 及政府部门的法律护盾",
+              "description": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
+              "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh",
+              "name": "应对 SAT 及政府部门的法律护盾",
+              "description": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#servicio"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

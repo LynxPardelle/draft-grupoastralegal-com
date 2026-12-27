@@ -18,7 +18,7 @@ for (const [locale, description] of Object.entries(descriptions)) {
     assert.equal(read(`defensa-fiscal-administrativa-amparo/i18n/${locale}.json`).dictionary.page.summary, description);
     const { seo } = read('defensa-fiscal-administrativa-amparo/page-config.json');
     for (const metadata of [seo, seo.openGraph, seo.twitter]) {
-      assert.equal(metadata.description[locale], description);
+      assert.equal(metadata.description[locale], locale === 'es' ? '¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.' : description);
     }
   });
 }

@@ -16,63 +16,48 @@
   },
   "seo": {
     "title": {
-      "es": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
+      "es": "Divorcio y protección patrimonial en México | Astra Legal",
       "en": "Asset protection, marriage, and divorce | Astra Legal",
       "zh": "婚姻、离婚与资产保护 | Astra Legal"
     },
     "description": {
-      "es": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
+      "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
       "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
       "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
     },
-    "canonical": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
-    "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
+    "canonical": {
+      "es": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+      "en": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+      "zh": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh"
     },
+    "robots": "index,follow,max-image-preview:large",
     "openGraph": {
       "title": {
-        "es": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
+        "es": "Divorcio y protección patrimonial en México | Astra Legal",
         "en": "Asset protection, marriage, and divorce | Astra Legal",
         "zh": "婚姻、离婚与资产保护 | Astra Legal"
       },
       "description": {
-        "es": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
+        "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
         "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
         "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
       },
-      "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+      "url": {
+        "es": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+        "en": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+        "zh": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
+        "es": "Divorcio y protección patrimonial en México | Astra Legal",
         "en": "Asset protection, marriage, and divorce | Astra Legal",
         "zh": "婚姻、离婚与资产保护 | Astra Legal"
       },
       "description": {
-        "es": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
+        "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
         "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
         "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
       },
@@ -84,30 +69,263 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
-        "description": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
-        "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Divorcio y protección patrimonial en México",
+                "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#servicio",
+            "@type": "Service",
+            "name": "Divorcio y protección patrimonial en México",
+            "description": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
+            "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+            "name": "Divorcio y protección patrimonial en México",
+            "description": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#servicio"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Asset protection, marriage, and divorce",
+                  "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#servicio",
+              "@type": "Service",
+              "name": "Asset protection, marriage, and divorce",
+              "description": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+              "name": "Asset protection, marriage, and divorce",
+              "description": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#servicio"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "法律服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "婚姻、离婚与资产保护",
+                  "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#servicio",
+              "@type": "Service",
+              "name": "婚姻、离婚与资产保护",
+              "description": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh",
+              "name": "婚姻、离婚与资产保护",
+              "description": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#servicio"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

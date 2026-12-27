@@ -16,63 +16,48 @@
   },
   "seo": {
     "title": {
-      "es": "Método Astra | Astra Legal",
+      "es": "Cómo trabajamos en tu primera consulta legal | Astra Legal",
       "en": "The Astra method | Astra Legal",
       "zh": "Astra 方法 | Astra Legal"
     },
     "description": {
-      "es": "Un proceso de trabajo para pasar de incertidumbre legal a decisiones ordenadas y accionables.",
+      "es": "Conoce cómo revisamos fechas, documentos y riesgos en la primera valoración, cómo se define el encargo y qué conviene preguntar antes de contratar.",
       "en": "A working process that turns legal uncertainty into organized, actionable decisions.",
       "zh": "把法律不确定性转化为有序、可执行决策的工作方法。"
     },
-    "canonical": "https://grupoastralegal.com/metodo",
-    "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
+    "canonical": {
+      "es": "https://grupoastralegal.com/metodo",
+      "en": "https://grupoastralegal.com/metodo?lang=en",
+      "zh": "https://grupoastralegal.com/metodo?lang=zh"
     },
+    "robots": "index,follow,max-image-preview:large",
     "openGraph": {
       "title": {
-        "es": "Método Astra | Astra Legal",
+        "es": "Cómo trabajamos en tu primera consulta legal | Astra Legal",
         "en": "The Astra method | Astra Legal",
         "zh": "Astra 方法 | Astra Legal"
       },
       "description": {
-        "es": "Un proceso de trabajo para pasar de incertidumbre legal a decisiones ordenadas y accionables.",
+        "es": "Conoce cómo revisamos fechas, documentos y riesgos en la primera valoración, cómo se define el encargo y qué conviene preguntar antes de contratar.",
         "en": "A working process that turns legal uncertainty into organized, actionable decisions.",
         "zh": "把法律不确定性转化为有序、可执行决策的工作方法。"
       },
-      "url": "https://grupoastralegal.com/metodo",
+      "url": {
+        "es": "https://grupoastralegal.com/metodo",
+        "en": "https://grupoastralegal.com/metodo?lang=en",
+        "zh": "https://grupoastralegal.com/metodo?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Método Astra | Astra Legal",
+        "es": "Cómo trabajamos en tu primera consulta legal | Astra Legal",
         "en": "The Astra method | Astra Legal",
         "zh": "Astra 方法 | Astra Legal"
       },
       "description": {
-        "es": "Un proceso de trabajo para pasar de incertidumbre legal a decisiones ordenadas y accionables.",
+        "es": "Conoce cómo revisamos fechas, documentos y riesgos en la primera valoración, cómo se define el encargo y qué conviene preguntar antes de contratar.",
         "en": "A working process that turns legal uncertainty into organized, actionable decisions.",
         "zh": "把法律不确定性转化为有序、可执行决策的工作方法。"
       },
@@ -84,30 +69,203 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Método Astra | Astra Legal",
-        "description": "Un proceso de trabajo para pasar de incertidumbre legal a decisiones ordenadas y accionables.",
-        "url": "https://grupoastralegal.com/metodo",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/metodo#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Cómo trabajamos en tu primera consulta legal",
+                "item": "https://grupoastralegal.com/metodo"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/metodo#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/metodo",
+            "name": "Cómo trabajamos en tu primera consulta legal",
+            "description": "Conoce cómo revisamos fechas, documentos y riesgos en la primera valoración, cómo se define el encargo y qué conviene preguntar antes de contratar.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/metodo#ruta"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/metodo?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "The Astra method",
+                  "item": "https://grupoastralegal.com/metodo?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/metodo?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/metodo?lang=en",
+              "name": "The Astra method",
+              "description": "A working process that turns legal uncertainty into organized, actionable decisions.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/metodo?lang=en#ruta"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/metodo?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Astra 方法",
+                  "item": "https://grupoastralegal.com/metodo?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/metodo?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/metodo?lang=zh",
+              "name": "Astra 方法",
+              "description": "把法律不确定性转化为有序、可执行决策的工作方法。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/metodo?lang=zh#ruta"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

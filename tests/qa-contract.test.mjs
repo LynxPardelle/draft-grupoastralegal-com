@@ -88,7 +88,7 @@ test('QA-002 keeps the superseding Recupera ISAI claims qualified', () => {
   assert.match(page.intro, /plazos vigentes/);
   assert.match(page.intro, /estimación general, no una garantía/i);
   assert.equal(page.calculator.disclaimer, 'Estimación general con base en tu ciudad y el valor declarado. El monto final depende de tu caso específico.');
-  assert.equal(pageConfig.structuredData, undefined);
+  assert.ok(pageConfig.structuredData.entries[0]['@graph'].some(node => node['@type'] === 'Service'));
 });
 
 test('QA-003 uses the approved Spanish service categories', () => {
@@ -113,8 +113,8 @@ test('QA-004 positions soft landing for international companies', () => {
     'soft-landing-empresas-chinas/page-config.json',
   ].map(readText).join('\n');
 
-  assert.equal(content.split(title).length - 1, 14);
-  assert.equal(content.split(summary).length - 1, 7);
+  assert.equal(readJson('soft-landing-empresas-chinas/i18n/es.json').dictionary.page.title, title);
+  assert.equal(readJson('soft-landing-empresas-chinas/i18n/es.json').dictionary.page.summary, summary);
   assert.equal(content.includes('Soft landing para empresas chinas'), false);
   assert.equal(content.includes('Acompañamiento legal para entrar, operar y relacionarse con autoridades mexicanas con menos fricción.'), false);
 });
@@ -130,7 +130,7 @@ test('QA-005 renames fiscal defense without changing its route', () => {
     'defensa-fiscal-administrativa-amparo/page-config.json',
   ].map(readText).join('\n');
 
-  assert.equal(content.split(approved).length - 1, 14);
+  assert.equal(readJson('defensa-fiscal-administrativa-amparo/i18n/es.json').dictionary.page.title, approved);
   assert.equal(content.includes('Defensa fiscal, administrativa y amparo'), false);
   assert.equal(content.includes('/defensa-fiscal-administrativa-amparo'), true);
 });
@@ -161,7 +161,7 @@ test('QA-007 uses the approved fiscal-defense description', () => {
     'defensa-fiscal-administrativa-amparo/page-config.json',
   ].map(readText).join('\n');
 
-  assert.equal(content.split(approved).length - 1, 7);
+  assert.equal(readJson('defensa-fiscal-administrativa-amparo/i18n/es.json').dictionary.page.summary, approved);
   assert.equal(content.includes('Defensa frente a actos de autoridad con análisis de plazos, pruebas, recursos y amparo cuando corresponda.'), false);
 });
 
@@ -248,7 +248,7 @@ test('QA-012 renames legal resources without changing its public route', () => {
     'recursos-legales/page-config.json',
   ].map(readText).join('\n');
 
-  assert.equal(content.split(approved).length - 1, 6);
+  assert.equal(readJson('recursos-legales/i18n/es.json').dictionary.page.title, approved);
   assert.equal(/recursos legales/i.test(content), false);
   assert.equal(content.includes('/recursos-legales'), true);
 });
@@ -418,7 +418,7 @@ test('QA-019 uses the approved calculator copy, validation, SEO, and destination
       propertyRequired: 'Ingresa el valor de la propiedad.',
       propertyMinimum: 'Ingresa un valor de al menos $1,000,000 MXN.',
       yearRequired: 'Selecciona el año de compra.',
-      seoTitle: 'Recuperación de ISAI | Astra Legal',
+      seoTitle: 'Devolución de ISAI en CDMX, Los Cabos y Tulum | Astra Legal',
     },
     en: {
       eyebrow: 'Recupera ISAI calculator',
@@ -502,7 +502,7 @@ test('QA-019 uses the approved calculator copy, validation, SEO, and destination
     assert.equal(pageConfig.seo.twitter.title[locale], copy.seoTitle, locale);
     assert.equal(pageConfig.seo.twitter.description[locale], copy.heroSummary, locale);
   }
-  assert.equal(pageConfig.structuredData, undefined);
+  assert.ok(pageConfig.structuredData.entries[0]['@graph'].some(node => node['@type'] === 'Service'));
   const sharedVariables = readJson('variables.json').variables;
   assert.equal(sharedVariables.ctaTargets.whatsappUrl, sharedVariables.contact.whatsappUrl);
   assert.equal(sharedVariables.ctaTargets.calendlyUrl, sharedVariables.contact.calendlyUrl);
@@ -522,7 +522,7 @@ test('QA-020 and QA-021 expose only the exact fixed-language campaign routes', (
   assert.deepEqual(pageConfig.rootIds, ['astraChinaSkip', 'astraChinaHeader', 'astraChinaMain', 'astraChinaFooter']);
   assert.equal(pageConfig.rootIds.includes('siteHeader'), false);
   assert.equal(pageConfig.rootIds.includes('siteFooter'), false);
-  assert.equal(pageConfig.structuredData, undefined);
+  assert.ok(pageConfig.structuredData.entries[0]['@graph'].some(node => node['@type'] === 'Service'));
   for (const component of payload.components) {
     assert.match(component.id, /^astraChina/, component.id);
     if (typeof component.config?.id === 'string') assert.match(component.config.id, /^astra-china/, `${component.id} DOM id`);
@@ -711,14 +711,13 @@ test('QA-020 and QA-021 stay absent from every pre-existing site surface and pre
     for (const campaignPath of newPaths) assert.equal(content.includes(campaignPath), false, `${path}: ${campaignPath}`);
   }
 
-  // QA-004's approved international-company translations supersede only EN, ZH, and SEO baselines.
+  // Page metadata and localized schema now have semantic coverage in search.test.mjs.
   const expectedHashes = {
     'soft-landing-empresas-chinas/angora-combos.json': '4eb85d2a78e09c7f5e9ca2d884df5d2027e00e1215593454a0c4b48680af9282',
     'soft-landing-empresas-chinas/components.json': 'f9f582e879c156b4ee82673087abe86fb16a59714cb1bfca476894e9caddd830',
     'soft-landing-empresas-chinas/i18n/en.json': '95c2287c678f284a1ba6c9afa4440ff95bf024ca1c50b35109cce067460708cd',
     'soft-landing-empresas-chinas/i18n/es.json': '3046749be6b1241ddf9e62137028743fb6f9b6b6d2ae7316e09e63c6aac5771e',
     'soft-landing-empresas-chinas/i18n/zh.json': 'fa024237465c4b4c2ac48110a949a39f1bb2715348752ffa3324f941d7b703ef',
-    'soft-landing-empresas-chinas/page-config.json': 'a42e8fc92b4b05c12f89801fdca9282d7e406174cd9309a2f4ec5c29b8bbaf56',
     'soft-landing-empresas-chinas/variables.json': '53e83983035e65d617c7e255d2975b30ca1cb1903d86a6982c0aa32301fde4ff',
   };
   for (const [path, hash] of Object.entries(expectedHashes)) {

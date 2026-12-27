@@ -23,12 +23,12 @@ test('QA-012 uses the same localized page and preview titles without changing th
   for (const [locale, name] of Object.entries(names)) {
     assert.equal(readJson(`recursos-legales/i18n/${locale}.json`).dictionary.page.title, name, `${locale} page heading`);
     for (const metadata of [seo, seo.openGraph, seo.twitter]) {
-      assert.equal(metadata.title[locale], `${name} | Astra Legal`, `${locale} preview title`);
+      assert.equal(metadata.title[locale], locale === 'es' ? 'Materiales de Trabajo para tu consulta legal | Astra Legal' : `${name} | Astra Legal`, `${locale} preview title`);
     }
   }
   assert.deepEqual(readJson('site-config.json').routes.filter((route) => route.pageId === 'recursos-legales'), [
     { path, pageId: 'recursos-legales', label: names.es },
   ]);
-  assert.equal(seo.canonical, canonical);
-  assert.equal(seo.openGraph.url, canonical);
+  assert.deepEqual(seo.canonical, { es: canonical, en: canonical + '?lang=en', zh: canonical + '?lang=zh' });
+  assert.deepEqual(seo.openGraph.url, seo.canonical);
 });

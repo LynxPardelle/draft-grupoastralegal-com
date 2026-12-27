@@ -16,63 +16,48 @@
   },
   "seo": {
     "title": {
-      "es": "Despido injustificado y reclamaciones laborales | Astra Legal",
+      "es": "Despido injustificado y conciliación laboral | Astra Legal",
       "en": "Wrongful dismissal and labor claims | Astra Legal",
       "zh": "不当解雇与劳动索赔 | Astra Legal"
     },
     "description": {
-      "es": "Acompañamiento para valorar derechos laborales, pruebas y ruta de reclamación cuando exista despido injustificado.",
+      "es": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
       "en": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
       "zh": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。"
     },
-    "canonical": "https://grupoastralegal.com/despido-injustificado",
-    "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
+    "canonical": {
+      "es": "https://grupoastralegal.com/despido-injustificado",
+      "en": "https://grupoastralegal.com/despido-injustificado?lang=en",
+      "zh": "https://grupoastralegal.com/despido-injustificado?lang=zh"
     },
+    "robots": "index,follow,max-image-preview:large",
     "openGraph": {
       "title": {
-        "es": "Despido injustificado y reclamaciones laborales | Astra Legal",
+        "es": "Despido injustificado y conciliación laboral | Astra Legal",
         "en": "Wrongful dismissal and labor claims | Astra Legal",
         "zh": "不当解雇与劳动索赔 | Astra Legal"
       },
       "description": {
-        "es": "Acompañamiento para valorar derechos laborales, pruebas y ruta de reclamación cuando exista despido injustificado.",
+        "es": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
         "en": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
         "zh": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。"
       },
-      "url": "https://grupoastralegal.com/despido-injustificado",
+      "url": {
+        "es": "https://grupoastralegal.com/despido-injustificado",
+        "en": "https://grupoastralegal.com/despido-injustificado?lang=en",
+        "zh": "https://grupoastralegal.com/despido-injustificado?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Despido injustificado y reclamaciones laborales | Astra Legal",
+        "es": "Despido injustificado y conciliación laboral | Astra Legal",
         "en": "Wrongful dismissal and labor claims | Astra Legal",
         "zh": "不当解雇与劳动索赔 | Astra Legal"
       },
       "description": {
-        "es": "Acompañamiento para valorar derechos laborales, pruebas y ruta de reclamación cuando exista despido injustificado.",
+        "es": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
         "en": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
         "zh": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。"
       },
@@ -84,30 +69,263 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Despido injustificado y reclamaciones laborales | Astra Legal",
-        "description": "Acompañamiento para valorar derechos laborales, pruebas y ruta de reclamación cuando exista despido injustificado.",
-        "url": "https://grupoastralegal.com/despido-injustificado",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/despido-injustificado#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Despido injustificado y conciliación laboral",
+                "item": "https://grupoastralegal.com/despido-injustificado"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/despido-injustificado#servicio",
+            "@type": "Service",
+            "name": "Despido injustificado y conciliación laboral",
+            "description": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
+            "url": "https://grupoastralegal.com/despido-injustificado",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/despido-injustificado#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/despido-injustificado",
+            "name": "Despido injustificado y conciliación laboral",
+            "description": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/despido-injustificado#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/despido-injustificado#servicio"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Wrongful dismissal and labor claims",
+                  "item": "https://grupoastralegal.com/despido-injustificado?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#servicio",
+              "@type": "Service",
+              "name": "Wrongful dismissal and labor claims",
+              "description": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
+              "url": "https://grupoastralegal.com/despido-injustificado?lang=en",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/despido-injustificado?lang=en",
+              "name": "Wrongful dismissal and labor claims",
+              "description": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#servicio"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "法律服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "不当解雇与劳动索赔",
+                  "item": "https://grupoastralegal.com/despido-injustificado?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#servicio",
+              "@type": "Service",
+              "name": "不当解雇与劳动索赔",
+              "description": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
+              "url": "https://grupoastralegal.com/despido-injustificado?lang=zh",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/despido-injustificado?lang=zh",
+              "name": "不当解雇与劳动索赔",
+              "description": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#servicio"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [
