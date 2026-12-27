@@ -651,8 +651,8 @@
         "tag": "image",
         "src": "",
         "alt": "",
-        "width": 200,
-        "height": 250,
+        "width": 852,
+        "height": 1280,
         "loading": "eager",
         "decoding": "async",
         "styles": {

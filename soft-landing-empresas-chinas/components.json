@@ -39,7 +39,13 @@
         "components": [
           "detailHeroCopy",
           "detailHeroImage"
-        ]
+        ],
+        "styles": {
+          "display": "grid",
+          "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 430px), 1fr))",
+          "alignItems": "center",
+          "gap": "32px"
+        }
       }
     },
     {
