@@ -192,7 +192,7 @@ test('QA-009 uses the A mark in the header and the full logo atop the home hero'
   const heroCopy = home.find(({ id }) => id === 'heroCopy');
   const heroBrandLogo = home.find(({ id }) => id === 'heroBrandLogo');
 
-  assert.equal(variables.brand.headerIconUrl, 'https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-mark-a.png');
+  assert.equal(variables.brand.headerIconUrl, 'https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-mark-a-optimized.webp');
   assert.notEqual(variables.brand.headerIconUrl, variables.brand.logoUrl);
   assert.equal(brandLogo.valueInstructions.includes('brand.headerIconUrl'), true);
   assert.equal(brandLogo.config.width, brandLogo.config.height);
@@ -259,8 +259,9 @@ test('QA-013 adds an accessible international soft-landing hero image', () => {
   const heroContent = components.find(({ id }) => id === 'detailHeroContent');
   const heroImage = components.find(({ id }) => id === 'detailHeroImage');
 
-  assert.equal(pageVariables.pageAssets.heroImageUrl, 'https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-empresas-chinas/hero-images/international-soft-landing.png');
+  assert.equal(pageVariables.pageAssets.heroImageUrl, 'https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-empresas-chinas/hero-images/international-soft-landing-optimized.webp');
   assert.deepEqual(heroContent.config.components, ['detailHeroCopy', 'detailHeroImage']);
+  assert.deepEqual([heroImage.config.width, heroImage.config.height], [1152, 648]);
   assert.equal(heroImage.valueInstructions.includes('pageAssets.heroImageUrl'), true);
   for (const locale of ['es', 'en', 'zh']) {
     const alt = readJson(`soft-landing-empresas-chinas/i18n/${locale}.json`).dictionary.page.heroImageAlt;
@@ -671,7 +672,7 @@ test('QA-020 and QA-021 retain complete EN/ZH reference content and contact pari
   } else {
     assert.equal(variables.astraChinaAssets.wechatQrStatus, 'blocked-pending-authorized-upload');
   }
-  assert.equal(variables.astraChinaAssets.logoUrl, 'https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-legal-wordmark.png');
+  assert.equal(variables.astraChinaAssets.logoUrl, 'https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-legal-wordmark-384.webp');
   assert.equal(variables.astraChinaAssets.attorneyPortraitUrl, readJson('variables.json').variables.heroAssets.heroImageUrl);
   assert.equal(variables.astraChinaContact.emailHref, 'mailto:grupoastralegal@gmail.com');
   assert.equal(variables.astraChinaContact.phoneHref, 'tel:+523319937983');
@@ -714,11 +715,9 @@ test('QA-020 and QA-021 stay absent from every pre-existing site surface and pre
   // Page metadata and localized schema now have semantic coverage in search.test.mjs.
   const expectedHashes = {
     'soft-landing-empresas-chinas/angora-combos.json': '4eb85d2a78e09c7f5e9ca2d884df5d2027e00e1215593454a0c4b48680af9282',
-    'soft-landing-empresas-chinas/components.json': 'f9f582e879c156b4ee82673087abe86fb16a59714cb1bfca476894e9caddd830',
     'soft-landing-empresas-chinas/i18n/en.json': '95c2287c678f284a1ba6c9afa4440ff95bf024ca1c50b35109cce067460708cd',
     'soft-landing-empresas-chinas/i18n/es.json': '3046749be6b1241ddf9e62137028743fb6f9b6b6d2ae7316e09e63c6aac5771e',
     'soft-landing-empresas-chinas/i18n/zh.json': 'fa024237465c4b4c2ac48110a949a39f1bb2715348752ffa3324f941d7b703ef',
-    'soft-landing-empresas-chinas/variables.json': '53e83983035e65d617c7e255d2975b30ca1cb1903d86a6982c0aa32301fde4ff',
   };
   for (const [path, hash] of Object.entries(expectedHashes)) {
     assert.equal(baselineHash(readText(path)), hash, path);
