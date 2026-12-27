@@ -5,15 +5,15 @@
   "lang": "en",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Services",
       "title": "Trademark registration",
       "summary": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
       "intro": "A trademark protects more than a name. We review availability, classes, opposition risk, and commercial use before filing.",
-      "asideTitle": "Useful when the matter involves",
+      "asideTitle": "Documents for your consultation",
       "asideItems": [
-        "Phonetic and conceptual search",
-        "Classes and use strategy",
-        "Application follow-up"
+        "Exact name and logo file, if applicable.",
+        "List of goods and services with examples of use.",
+        "Proposed owner’s details and any prior use or filings."
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Practical trust",
-      "trustTitle": "Before acting, the matter is organized.",
-      "trustDescription": "Each service starts with context, scope, and a responsible route. Sensitive information is requested only when the channel and objective are clear.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Clear method",
-          "description": "Facts, documents, deadlines, and risks are separated before recommending an action.",
-          "benefits": [
-            "Verifiable judgment"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Information care",
-          "description": "The first contact stays general until scope and channel are confirmed.",
-          "benefits": [
-            "No unnecessary attachments"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Multilingual attention",
-          "description": "The first approach can be prepared in Spanish, English, or Chinese depending on the matter.",
-          "benefits": [
-            "National and international context"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Trademark module",
-      "moduleTitle": "Commercial protection before going to market.",
-      "moduleDescription": "The trademark is prepared as an asset: availability, classes, real use, and authority follow-up.",
-      "moduleItems": [
-        {
-          "icon": "search",
-          "title": "Name risk",
-          "description": "Phonetic, conceptual, and visual matches are reviewed before filing.",
-          "benefits": [
-            "Prior search",
-            "Opposition risk"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "filter_alt",
-          "title": "Protection classes",
-          "description": "Coverage is aligned with goods, services, and expected growth.",
-          "benefits": [
-            "Current use",
-            "Future expansion"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "star",
-          "title": "Monitored asset",
-          "description": "The file is followed with timely responses and clear status reading.",
-          "benefits": [
-            "Office actions and deadlines",
-            "Use decision"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Share the context before deciding the route.",
-      "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
+      "ctaTitle": "Ready to discuss your case?",
+      "ctaDescription": "Ask about scope and fees when booking. If you received a notice, mention its date when you first contact us.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "searchTitle": "Trademark registration in Mexico with the IMPI",
+      "answer": "To register a trademark, identify the name or design you want to protect and the goods or services it will distinguish. Astra Legal checks for potential conflicts, prepares your application and follows up on notices from the Instituto Mexicano de la Propiedad Industrial (IMPI).",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Choose the version of the name or logo you will use.</li><li>List the goods and services that will carry the mark.</li><li>Check prior marks and relevant classes before filing.</li></ol>",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20trademark%20registration.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Frequently asked questions",
+      "answers": [
+        {
+          "q": "How does registering a name differ from registering a logo?",
+          "a": "You may seek protection for words, a design or a combination. If your logo changes often, consider which elements consistently identify your business."
+        },
+        {
+          "q": "What is a trademark class?",
+          "a": "A class groups goods or services. Selling packaged coffee and running a café are distinct activities. Describing both helps identify the classes to review."
+        },
+        {
+          "q": "Why might the IMPI refuse registration?",
+          "a": "A name that merely describes a product or could be confused with an earlier mark for similar goods may face objections. A preliminary search helps assess that risk."
+        },
+        {
+          "q": "What if I’ve already applied in another country?",
+          "a": "Provide the country, filing date and goods covered. We will check whether you can claim priority in Mexico based on that first application."
+        },
+        {
+          "q": "How long does trademark registration take?",
+          "a": "For a new application without official requests or opposition, Article 229 Bis allows the IMPI up to five months from filing to decide. It may grant or refuse registration. If an objection arises, review the case timeline."
+        },
+        {
+          "q": "What costs should a quote include?",
+          "a": "Ask for IMPI fees and professional charges for searching, filing and follow-up to be itemized separately. Check the additional cost of responding to opposition or an official request."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Ley Federal de Protección a la Propiedad Industrial, Articles 170 to 173 and 214 to 230"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Patent registration",
+      "moreLink1": "Soft landing for international companies",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

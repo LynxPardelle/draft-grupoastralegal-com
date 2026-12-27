@@ -134,7 +134,7 @@
           },
           {
             "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo#pagina",
-            "@type": "WebPage",
+            "@type": "FAQPage",
             "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo",
             "name": "Defensa fiscal y administrativa ante el SAT",
             "description": "¿Recibiste una multa o un requerimiento del SAT? Reúne el oficio y la fecha de notificación para revisar los plazos y las alternativas de defensa fiscal.",
@@ -147,7 +147,57 @@
             },
             "about": {
               "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo#servicio"
-            }
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Un requerimiento del SAT significa que ya tengo una multa?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Un requerimiento puede pedir información o documentos. Revisa si el oficio además impone una sanción o determina un adeudo. La actuación necesaria cambia según lo que ordene."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuándo procede el recurso de revocación?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Permite impugnar ciertos actos fiscales federales ante la autoridad administrativa. El artículo 121 del Código Fiscal de la Federación prevé, en general, 30 días desde el día siguiente a aquel en que surte efectos la notificación. Hay excepciones."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿En qué consiste el juicio de nulidad federal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El Tribunal Federal de Justicia Administrativa revisa la legalidad de la resolución. Para impugnar una resolución definitiva, el artículo 13 de la Ley Federal de Procedimiento Contencioso Administrativo prevé, en general, 30 días desde el día siguiente a aquel en que surte efectos la notificación."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo acudir directamente al amparo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Depende del acto, de los derechos afectados y de si antes debes agotar otra defensa. La Ley de Amparo establece un plazo general de 15 días, con excepciones y distintas reglas de inicio. Solicita que revisen tu notificación de inmediato."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Estos plazos aplican a una multa municipal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Una multa local puede tener reglas y plazos distintos. Identifica el estado, el municipio y la autoridad que firmó el acto para revisar la ley que corresponde."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué comparto en el primer contacto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Indica la autoridad, el tipo de acto y la fecha de notificación. Conserva el expediente para un canal acordado y nunca compartas contraseñas ni archivos de tu e.firma."
+                }
+              }
+            ]
           }
         ]
       }
@@ -221,7 +271,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en",
               "name": "Shield against SAT and government ministries",
               "description": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
@@ -234,7 +284,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=en#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Does a request from the SAT mean I’ve been fined?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It may simply request information or documents. Check whether the notice also imposes a penalty or determines an amount due. Its terms guide your response."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "When can I file a recurso de revocación?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "This administrative appeal challenges certain federal tax actions. Article 121 of the Código Fiscal de la Federación generally allows 30 days beginning the day after notice takes legal effect. Exceptions apply."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is a federal juicio de nulidad?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The Tribunal Federal de Justicia Administrativa reviews whether a decision is lawful. For final decisions, Article 13 of the Ley Federal de Procedimiento Contencioso Administrativo generally allows 30 days beginning the day after notice takes legal effect."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I seek amparo directly?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It depends on the act, the rights affected and whether you must first exhaust another remedy. The Ley de Amparo generally allows 15 days, with exceptions and different starting dates. Have the notice reviewed immediately."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do these deadlines apply to a municipal fine?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Local fines may follow different rules and deadlines. Identify the state, municipality and issuing authority to determine the applicable law."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I share when I first contact you?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "State the authority, type of action and date of notice. Use an agreed channel for case files. Never share passwords or e.firma files."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -307,7 +407,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh",
               "name": "应对 SAT 及政府部门的法律护盾",
               "description": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
@@ -320,7 +420,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/defensa-fiscal-administrativa-amparo?lang=zh#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "收到 SAT 的要求通知就意味着已被罚款吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "通知可能只是要求提供信息或文件。请核对文书是否同时作出了处罚或核定了欠款，再决定如何处理。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "何时可以提起行政复议（recurso de revocación）？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "对于特定的联邦税务行为，可通过此程序向行政机关提出异议。根据《Código Fiscal de la Federación》第 121 条，一般期限为 30 天，自通知发生法律效力的次日起算，另有例外。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "什么是联邦行政撤销诉讼（juicio de nulidad）？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Tribunal Federal de Justicia Administrativa 审查行政决定的合法性。根据《Ley Federal de Procedimiento Contencioso Administrativo》第 13 条，对最终决定提起诉讼的期限通常为 30 天，自通知发生法律效力的次日起算。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "可以直接提起宪法权利保护诉讼（amparo）吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "取决于相关行为、受影响的权利及是否需要先用尽其他救济途径。《Ley de Amparo》规定的一般期限为 15 天，存在例外，起算规则也可能不同。请立即核查通知。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "这些期限也适用于市政府的罚款吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "地方罚款的规则和期限可能不同。请确认所在州、市及作出决定的机关，以便核查适用法律。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "首次联系时需要提供什么？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请说明主管机关、行为类型和通知日期。案卷请通过双方约定的渠道传送。切勿分享密码或 e.firma 文件。"
+                  }
+                }
+              ]
             }
           ]
         }

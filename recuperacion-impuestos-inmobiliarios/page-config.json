@@ -152,7 +152,7 @@
           },
           {
             "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios#pagina",
-            "@type": "WebPage",
+            "@type": "FAQPage",
             "url": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios",
             "name": "Devolución de ISAI en CDMX, Los Cabos y Tulum",
             "description": "Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.",
@@ -165,7 +165,57 @@
             },
             "about": {
               "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios#servicio"
-            }
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿El ISAI es lo mismo que el predial?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Son conceptos distintos. Para esta revisión interesa el impuesto por adquirir el inmueble. Si solo tienes el total de gastos de escrituración, solicita a la notaría el desglose y la constancia de pago."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué resolvió la Suprema Corte sobre el ISAI en CDMX?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "En el registro 2032742, la Corte concluyó que la tarifa del artículo 113 del Código Fiscal capitalino vigente en 2024 vulneró la proporcionalidad tributaria. Ese criterio por sí solo no genera una devolución automática."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Aplica el mismo criterio en Los Cabos o Tulum?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El criterio citado analiza la tarifa de Ciudad de México para 2024. En Los Cabos y Tulum se debe revisar la regulación local del año correspondiente y el cálculo que se aplicó a la compra."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánto tiempo tengo para solicitar una revisión?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Consulta cuanto antes. El lugar, la fecha de pago, las notificaciones y la vía disponible determinan qué plazo se debe revisar. Elegir un año en la calculadora no confirma que siga abierto."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se revisa una compra en CDMX de 2024?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ejemplo hipotético. Una persona compró un departamento en 2024 y solo conoce el total pagado a la notaría. Primero habría que identificar el importe del ISAI y después comparar la base, la tarifa y el recibo para valorar si existe una vía vigente."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué hago si mi año de compra o el importe no aparece?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pide una valoración directa con la ciudad y el año de compra. Los límites de la calculadora solo delimitan la estimación. Evita elegir un año distinto o modificar el precio para obtener un resultado."
+                }
+              }
+            ]
           }
         ]
       }
@@ -239,7 +289,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en",
               "name": "ISAI recovery estimate",
               "description": "If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.",
@@ -252,7 +302,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=en#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Is ISAI the same as predial?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "They are different taxes. This review concerns the tax on acquiring property. If you only know the total closing costs, ask the notary for a breakdown and proof of payment."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What did Mexico’s Supreme Court decide about ISAI in CDMX?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "In record 2032742, the Court held that the rate schedule in Article 113 of the Código Fiscal capitalino in force in 2024 violated the principle of tax proportionality. This ruling alone does not trigger an automatic refund."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does the same ruling apply in Los Cabos or Tulum?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The ruling concerns the 2024 rate schedule for Ciudad de México. For Los Cabos and Tulum, check the local rules for the relevant year and the calculation used for your purchase."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much time do I have to request a review?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Seek advice promptly. Location, payment date, notices and available remedies affect the deadline. Selecting a year in the calculator does not confirm that you still have time."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How would you review a 2024 purchase in CDMX?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Suppose someone bought an apartment in 2024 and only knows the total paid to the notary. First identify the ISAI amount, then compare the tax base, rate schedule and receipt to assess whether a remedy is still available."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if my purchase year or amount is missing?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Request an individual review with the city and year of purchase. The calculator only estimates figures within its range. Avoid changing the price or year to get a result."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -325,7 +425,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh",
               "name": "ISAI 追回金额估算",
               "description": "如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。",
@@ -338,7 +438,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/recuperacion-impuestos-inmobiliarios?lang=zh#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "ISAI 和房产税（predial）一样吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "二者不同。此次核查针对取得房产时缴纳的税款。如果您只知道办理产权文书的总费用，请向公证处索取明细和缴款证明。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "墨西哥最高法院如何裁定墨西哥城（CDMX）的 ISAI 问题？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "在登记号为 2032742 的裁判要旨中，最高法院认定，墨西哥城《Código Fiscal capitalino》第 113 条在 2024 年适用的税率表违反了税收比例原则。仅凭这一裁判要旨不会自动获得退税。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Los Cabos 或 Tulum 也适用同一裁判标准吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "上述裁判针对墨西哥城（Ciudad de México）2024 年的税率表。对于 Los Cabos 和 Tulum 的购房交易，需要核查当地相应年度的规定及实际计税方式。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "我还有多长时间可以申请核查？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请尽早咨询。具体期限取决于地点、缴税日期、收到的通知及可用的救济途径。计算器可选某个年份，并不代表您仍在期限内。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "如何核查 2024 年在墨西哥城（CDMX）购房的情况？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "假设购房人在 2024 年买了一套公寓，只知道支付给公证处的总金额。应先查清 ISAI 金额，再核对计税依据、税率表和收据，评估是否仍有可行的救济途径。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "计算器没有我的购房年份或金额怎么办？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请提供购房城市和年份，申请单独评估。计算器的范围仅用于估算，请勿为了得到结果而更改购房年份或价格。"
+                  }
+                }
+              ]
             }
           ]
         }

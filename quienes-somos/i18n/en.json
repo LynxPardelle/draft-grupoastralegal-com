@@ -6,7 +6,7 @@
   "dictionary": {
     "page": {
       "eyebrow": "Astra Legal",
-      "title": "About us",
+      "title": "Meet Astra Legal",
       "summary": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
       "intro": "Astra Legal exists to support legal decisions that require more than filing work: context reading, document order, strategy, and professional responsibility.",
       "asideTitle": "Useful when the matter involves",
@@ -104,7 +104,14 @@
       "ctaTitle": "Share the context before deciding the route.",
       "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "profile": {
+        "name": "Lic. José Luis Ortega Ochoa",
+        "title": "Founding Attorney, Astra Legal",
+        "description": "Mexican attorney with experience representing Chinese investors in Mexico, from initial planning and incorporation to ongoing compliance.",
+        "alt": "Lic. José Luis Ortega Ochoa, founding attorney at Astra Legal"
+      },
+      "explore": "Explore market entry services"
     }
   }
 }

@@ -6,8 +6,8 @@
   "dictionary": {
     "page": {
       "eyebrow": "Astra Legal",
-      "title": "联系",
-      "summary": "预约初步评估，或发送包含事项核心背景的信息。",
+      "title": "预约法律咨询",
+      "summary": "您可以预约电话咨询或通过 WhatsApp 联系我们。如已收到通知，请说明日期。",
       "intro": "为保护信息，初次消息请仅提供一般背景、重要日期和后续偏好。敏感文件在确认范围后再提供。",
       "asideTitle": "适用于涉及以下事项",
       "asideItems": [
@@ -104,7 +104,12 @@
       "ctaTitle": "在决定路径前先分享背景。",
       "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "隐私声明",
+      "policy": "隐私声明",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%20Astra%20Legal%2C%20quiero%20solicitar%20una%20valoraci%C3%B3n%20inicial.",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。"
     }
   }
 }

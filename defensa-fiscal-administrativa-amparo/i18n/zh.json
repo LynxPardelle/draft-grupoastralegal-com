@@ -5,15 +5,15 @@
   "lang": "zh",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "应对 SAT 及政府部门的法律护盾",
       "title": "应对 SAT 及政府部门的法律护盾",
       "summary": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
       "intro": "每项行政行为都有时间节点和后果。我们整理档案、确定路径，并确保策略由证据支撑。",
-      "asideTitle": "适用于涉及以下事项",
+      "asideTitle": "咨询前准备的材料",
       "asideItems": [
-        "罚款、税务债权与决定",
-        "行政救济",
-        "诉讼与宪法保护"
+        "完整的公函或决定书及附件。",
+        "电子回执或送达凭证。",
+        "相关申报表、缴款记录和以往的回复。"
       ],
       "cards": [
         {
@@ -56,95 +56,57 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "实用信任",
-      "trustTitle": "行动前先整理事项。",
-      "trustDescription": "每项服务都从背景、范围和负责任路径开始。只有在渠道和目标明确后才请求敏感信息。",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "清晰方法",
-          "description": "在建议行动前区分事实、文件、期限和风险。",
-          "benefits": [
-            "可验证判断"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "信息保护",
-          "description": "在确认范围和渠道前，初次联系保持一般信息。",
-          "benefits": [
-            "避免不必要附件"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "多语言支持",
-          "description": "初步沟通可根据事项以西班牙语、英语或中文准备。",
-          "benefits": [
-            "本地与国际背景"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "防御模块",
-      "moduleTitle": "回应前先明确期限、证据和路径。",
-      "moduleDescription": "面对主管机关的防御需要快速判断行为、后果和可支撑策略的证据。",
-      "moduleItems": [
-        {
-          "icon": "schedule",
-          "title": "程序时钟",
-          "description": "确定关键日期，避免延迟回应或错失路径。",
-          "benefits": [
-            "防御日历",
-            "紧急提醒"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "证据矩阵",
-          "description": "每项论点与事实、文件和适用标准相连。",
-          "benefits": [
-            "可验证事实",
-            "文件支持"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "gavel",
-          "title": "路径选择",
-          "description": "根据事项比较行政救济、诉讼、宪法保护或机构沟通。",
-          "benefits": [
-            "成本与后果",
-            "文件化执行"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "在决定路径前先分享背景。",
-      "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
+      "ctaTitle": "需要咨询您的情况吗？",
+      "ctaDescription": "预约时请询问咨询范围和费用。如收到通知，请在首次联系时说明日期。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "前往联系",
+      "searchTitle": "墨西哥税务局（SAT）税务争议应对与行政诉讼",
+      "answer": "收到罚款、税款核定或提交资料的通知后，请保留文书及送达凭证。Astra Legal 通过 Escudo vs SAT y Secretarías de Gobierno 服务，协助核查主管机关的要求、截止日期及可用的救济途径。",
+      "stepsLabel": "如何准备咨询",
+      "stepList": "<ol><li>确认发文机关、文书类型及具体要求。</li><li>记录收到通知的方式和时间。</li><li>决定如何回应前，先核查期限。</li></ol>",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=%E6%82%A8%E5%A5%BD%EF%BC%8CAstra%20Legal%E3%80%82%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%EF%BC%8C%E4%B8%BB%E9%A2%98%E6%98%AF%E7%A8%8E%E5%8A%A1%E6%88%96%E8%A1%8C%E6%94%BF%E4%BA%89%E8%AE%AE%E3%80%82",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。",
+      "questionLabel": "常见问题",
+      "answers": [
+        {
+          "q": "收到 SAT 的要求通知就意味着已被罚款吗？",
+          "a": "通知可能只是要求提供信息或文件。请核对文书是否同时作出了处罚或核定了欠款，再决定如何处理。"
+        },
+        {
+          "q": "何时可以提起行政复议（recurso de revocación）？",
+          "a": "对于特定的联邦税务行为，可通过此程序向行政机关提出异议。根据《Código Fiscal de la Federación》第 121 条，一般期限为 30 天，自通知发生法律效力的次日起算，另有例外。"
+        },
+        {
+          "q": "什么是联邦行政撤销诉讼（juicio de nulidad）？",
+          "a": "Tribunal Federal de Justicia Administrativa 审查行政决定的合法性。根据《Ley Federal de Procedimiento Contencioso Administrativo》第 13 条，对最终决定提起诉讼的期限通常为 30 天，自通知发生法律效力的次日起算。"
+        },
+        {
+          "q": "可以直接提起宪法权利保护诉讼（amparo）吗？",
+          "a": "取决于相关行为、受影响的权利及是否需要先用尽其他救济途径。《Ley de Amparo》规定的一般期限为 15 天，存在例外，起算规则也可能不同。请立即核查通知。"
+        },
+        {
+          "q": "这些期限也适用于市政府的罚款吗？",
+          "a": "地方罚款的规则和期限可能不同。请确认所在州、市及作出决定的机关，以便核查适用法律。"
+        },
+        {
+          "q": "首次联系时需要提供什么？",
+          "a": "请说明主管机关、行为类型和通知日期。案卷请通过双方约定的渠道传送。切勿分享密码或 e.firma 文件。"
+        }
+      ],
+      "references": "参考资料",
+      "sourceList": [
+        "《Código Fiscal de la Federación》第 116 至 121 条及第 127 条",
+        "《Ley Federal de Procedimiento Contencioso Administrativo》第 2 和 13 条",
+        "《Ley de Amparo》第 17、18 和 61 条"
+      ],
+      "moreTitle": "相关服务和指南",
+      "moreLink0": "了解您是否可以追回多缴的 ISAI",
+      "moreLink1": "政府法律咨询",
+      "byline": "Astra Legal · 更新于 2026 年 12 月 27 日",
+      "attorneyLink": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
+      "notice": "本文仅供参考，不构成法律意见或结果保证。具体途径与期限取决于个案。"
     }
   }
 }

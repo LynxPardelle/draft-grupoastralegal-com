@@ -5,15 +5,15 @@
   "lang": "zh",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · 法律服务",
       "title": "商标注册",
       "summary": "为在墨西哥保护商业身份提供商标检索、申请和跟进。",
       "intro": "商标保护的不只是名称。申请前审查可用性、类别、异议风险和商业使用。",
-      "asideTitle": "适用于涉及以下事项",
+      "asideTitle": "咨询前准备的材料",
       "asideItems": [
-        "音似与概念检索",
-        "类别与使用策略",
-        "申请跟进"
+        "准确的商标名称及标志文件（如适用）。",
+        "商品和服务清单及使用示例。",
+        "拟申请人资料以及以往使用或申请记录。"
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "实用信任",
-      "trustTitle": "行动前先整理事项。",
-      "trustDescription": "每项服务都从背景、范围和负责任路径开始。只有在渠道和目标明确后才请求敏感信息。",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "清晰方法",
-          "description": "在建议行动前区分事实、文件、期限和风险。",
-          "benefits": [
-            "可验证判断"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "信息保护",
-          "description": "在确认范围和渠道前，初次联系保持一般信息。",
-          "benefits": [
-            "避免不必要附件"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "多语言支持",
-          "description": "初步沟通可根据事项以西班牙语、英语或中文准备。",
-          "benefits": [
-            "本地与国际背景"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "商标模块",
-      "moduleTitle": "上市前先保护商业身份。",
-      "moduleDescription": "商标作为资产准备：可用性、类别、实际使用和主管机关跟进。",
-      "moduleItems": [
-        {
-          "icon": "search",
-          "title": "名称风险",
-          "description": "申请前审查音似、概念和视觉冲突。",
-          "benefits": [
-            "预检索",
-            "异议风险"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "filter_alt",
-          "title": "保护类别",
-          "description": "保护范围与商品、服务和预期增长一致。",
-          "benefits": [
-            "当前使用",
-            "未来扩展"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "star",
-          "title": "受监控资产",
-          "description": "通过及时答复和清晰状态解读跟进档案。",
-          "benefits": [
-            "通知与期限",
-            "使用决策"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "在决定路径前先分享背景。",
-      "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
+      "ctaTitle": "需要咨询您的情况吗？",
+      "ctaDescription": "预约时请询问咨询范围和费用。如收到通知，请在首次联系时说明日期。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "前往联系",
+      "searchTitle": "向墨西哥工业产权局（IMPI）申请商标注册",
+      "answer": "注册商标前，请确定要保护的名称或图案及其对应的商品或服务。Astra Legal 可协助排查潜在冲突、准备申请，并跟进墨西哥工业产权局（Instituto Mexicano de la Propiedad Industrial，简称 IMPI）的官方通知。",
+      "stepsLabel": "如何准备咨询",
+      "stepList": "<ol><li>选定将使用的名称或标志版本。</li><li>列明使用该商标的商品和服务。</li><li>提交申请前检索在先商标并核查类别。</li></ol>",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=%E6%82%A8%E5%A5%BD%EF%BC%8CAstra%20Legal%E3%80%82%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%EF%BC%8C%E4%B8%BB%E9%A2%98%E6%98%AF%E5%95%86%E6%A0%87%E6%B3%A8%E5%86%8C%E3%80%82",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。",
+      "questionLabel": "常见问题",
+      "answers": [
+        {
+          "q": "注册名称和注册标志有何区别？",
+          "a": "可以申请保护文字、图形或二者的组合。如果图案经常更改，建议单独评估哪些元素能长期代表您的业务。"
+        },
+        {
+          "q": "什么是商标类别？",
+          "a": "商标类别用于对商品或服务进行分类。销售包装咖啡和经营咖啡馆属于不同业务，分别描述有助于确定要核查的类别。"
+        },
+        {
+          "q": "IMPI 为什么可能驳回商标申请？",
+          "a": "名称仅描述商品，或容易与类似商品的在先商标混淆，都可能引发审查意见。申请前检索有助于预判风险。"
+        },
+        {
+          "q": "已在其他国家申请商标怎么办？",
+          "a": "请告知申请国家、提交日期及涵盖的商品。我们会核查能否在墨西哥主张首次申请的优先权。"
+        },
+        {
+          "q": "注册商标需要多久？",
+          "a": "根据第 229 Bis 条，未收到补正等要求且无人提出异议的新申请，IMPI 应在提交之日起最长五个月内作出决定，可能核准也可能驳回。如出现异议，请核查具体进度和期限。"
+        },
+        {
+          "q": "申请费用包括什么？",
+          "a": "请索取分项报价，区分 IMPI 规费和检索、申请、跟进的专业服务费。另请确认处理异议或官方要求是否额外收费。"
+        }
+      ],
+      "references": "参考资料",
+      "sourceList": [
+        "《Ley Federal de Protección a la Propiedad Industrial》第 170 至 173 条及第 214 至 230 条"
+      ],
+      "moreTitle": "相关服务和指南",
+      "moreLink0": "专利申请",
+      "moreLink1": "国际企业在墨西哥落地",
+      "byline": "Astra Legal · 更新于 2026 年 12 月 27 日",
+      "attorneyLink": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
+      "notice": "本文仅供参考，不构成法律意见或结果保证。具体途径与期限取决于个案。"
     }
   }
 }

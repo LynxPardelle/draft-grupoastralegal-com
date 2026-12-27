@@ -5,15 +5,15 @@
   "lang": "en",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Services",
       "title": "Patent registration",
       "summary": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
       "intro": "Patent registration needs technical and legal coordination. We help organize evidence, define scope, and prepare the protection route.",
-      "asideTitle": "Useful when the matter involves",
+      "asideTitle": "Documents for your consultation",
       "asideItems": [
-        "Inventions and utility models",
-        "Technical documentation",
-        "Protection strategy"
+        "Technical description, drawings and available test results.",
+        "Timeline of development and previous disclosures.",
+        "List of inventors and agreements governing ownership."
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Practical trust",
-      "trustTitle": "Before acting, the matter is organized.",
-      "trustDescription": "Each service starts with context, scope, and a responsible route. Sensitive information is requested only when the channel and objective are clear.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Clear method",
-          "description": "Facts, documents, deadlines, and risks are separated before recommending an action.",
-          "benefits": [
-            "Verifiable judgment"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Information care",
-          "description": "The first contact stays general until scope and channel are confirmed.",
-          "benefits": [
-            "No unnecessary attachments"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Multilingual attention",
-          "description": "The first approach can be prepared in Spanish, English, or Chinese depending on the matter.",
-          "benefits": [
-            "National and international context"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Technical-legal module",
-      "moduleTitle": "Turn an invention into a protectable file.",
-      "moduleDescription": "A patent requires translating technical information into a legal route with scope, evidence, and follow-up.",
-      "moduleItems": [
-        {
-          "icon": "auto_awesome",
-          "title": "Novelty read",
-          "description": "We review whether the invention appears to have differentiable and applicable elements.",
-          "benefits": [
-            "Preliminary viability",
-            "Protection type"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "assignment",
-          "title": "Technical documentation",
-          "description": "Information is organized for description, claims, exhibits, and support.",
-          "benefits": [
-            "Version control",
-            "Defensible scope"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "autorenew",
-          "title": "Authority follow-up",
-          "description": "Requirements are addressed with coordination between technical and legal teams.",
-          "benefits": [
-            "Prepared responses",
-            "Filing status"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Share the context before deciding the route.",
-      "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
+      "ctaTitle": "Ready to discuss your case?",
+      "ctaDescription": "Ask about scope and fees when booking. If you received a notice, mention its date when you first contact us.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "searchTitle": "Filing a patent application in Mexico with the IMPI",
+      "answer": "To assess patentability, identify what is new, how your invention solves a technical problem and whether it has industrial applications. Astra Legal reviews prior art and helps prepare your application before filing with the Instituto Mexicano de la Propiedad Industrial (IMPI).",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Describe the problem your invention solves without disclosing sensitive details.</li><li>List previous demonstrations, sales or publications.</li><li>Agree on a confidential channel to review designs and tests.</li></ol>",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20a%20patent%20application.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Frequently asked questions",
+      "answers": [
+        {
+          "q": "Can I patent an idea?",
+          "a": "A general idea alone is insufficient. Patentability requires a concrete technical solution that is new, involves an inventive step and has industrial applicability."
+        },
+        {
+          "q": "Can I patent something I’ve shown at a trade fair?",
+          "a": "Prior disclosure may affect novelty, although exceptions exist. Note the date, what you displayed and who had access. Seek a review before disclosing more."
+        },
+        {
+          "q": "How does a utility model differ from a patent?",
+          "a": "A utility model may suit a modified object or tool with a different function or practical advantage. Compare the improvement with existing solutions before choosing a filing route."
+        },
+        {
+          "q": "What mistakes can affect my application?",
+          "a": "An incomplete description may make the invention hard to understand. Check that the description supports the claims defining the protection you seek."
+        },
+        {
+          "q": "How long does it take to obtain a patent in Mexico?",
+          "a": "For new applications, Article 111 Bis allows up to one year for a decision from the start of substantive examination. Preparation, formal examination and publication come earlier, so the total time can be longer."
+        },
+        {
+          "q": "What costs should I consider?",
+          "a": "Ask about prior art searches, drafting, drawings and IMPI fees. Check whether the quote includes responses to official notices, translations and subsequent payments."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Ley Federal de Protección a la Propiedad Industrial, Articles 48 to 52, 58 to 60, 94 and 110 to 112"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Trademark registration",
+      "moreLink1": "Soft landing for international companies",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

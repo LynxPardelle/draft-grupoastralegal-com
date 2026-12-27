@@ -6,15 +6,15 @@
   "dictionary": {
     "page": {
       "eyebrow": "服务",
-      "title": "为需要结构化判断的法律决策提供解决方案。",
-      "description": "Astra Legal 的菜单按真实使用场景组织：企业进入、行政防御、知识产权、劳动索赔、政府咨询和资产保护。",
+      "title": "墨西哥法律服务",
+      "description": "选择咨询主题，了解服务流程、相关文件及常见问题。",
       "services": [
         {
-            "icon": "flight_land",
+          "icon": "flight_land",
           "title": "国际企业在墨西哥落地",
           "description": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。",
           "href": "/soft-landing-empresas-chinas",
-          "linkLabel": "查看服务",
+          "linkLabel": "国际企业在墨西哥落地",
           "benefits": [
             "进入墨西哥市场",
             "政府协调"
@@ -25,18 +25,18 @@
           "title": "婚姻、离婚与资产保护",
           "description": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。",
           "href": "/proteccion-patrimonial-matrimonio-divorcio",
-          "linkLabel": "查看服务",
+          "linkLabel": "婚姻、离婚与资产保护",
           "benefits": [
             "家庭协议",
             "离婚与资产保护"
           ]
         },
         {
-            "icon": "account_balance_wallet",
+          "icon": "account_balance_wallet",
           "title": "不动产税费追回",
           "description": "如果您在墨西哥城、图卢姆或洛斯卡沃斯购买了住宅，我们会审查是否有法律依据且仍在适用期限内，以申请退还不动产购置税。如果您的情况符合条件，我们会全程协助办理。",
           "href": "/recuperacion-impuestos-inmobiliarios",
-          "linkLabel": "查看服务",
+          "linkLabel": "不动产税费追回",
           "benefits": [
             "付款与税费",
             "行政机关行为"
@@ -47,51 +47,51 @@
           "title": "应对 SAT 及政府部门的法律护盾",
           "description": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
           "href": "/defensa-fiscal-administrativa-amparo",
-          "linkLabel": "查看服务",
+          "linkLabel": "应对 SAT 及政府部门的法律护盾",
           "benefits": [
             "罚款、税务债权与决定",
             "行政救济"
           ]
         },
         {
-            "icon": "verified",
+          "icon": "verified",
           "title": "商标注册",
           "description": "为在墨西哥保护商业身份提供商标检索、申请和跟进。",
           "href": "/registro-de-marca",
-          "linkLabel": "查看服务",
+          "linkLabel": "商标注册",
           "benefits": [
             "音似与概念检索",
             "类别与使用策略"
           ]
         },
         {
-            "icon": "lightbulb",
+          "icon": "lightbulb",
           "title": "专利申请",
           "description": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。",
           "href": "/registro-de-patentes",
-          "linkLabel": "查看服务",
+          "linkLabel": "专利申请",
           "benefits": [
             "发明与实用新型",
             "技术文件"
           ]
         },
         {
-            "icon": "work_off",
+          "icon": "work_off",
           "title": "不当解雇与劳动索赔",
           "description": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
           "href": "/despido-injustificado",
-          "linkLabel": "查看服务",
+          "linkLabel": "不当解雇与劳动索赔",
           "benefits": [
             "通知、付款与合同",
             "劳动调解"
           ]
         },
         {
-            "icon": "account_balance",
-            "title": "政府法律咨询",
+          "icon": "account_balance",
+          "title": "政府法律咨询",
           "description": "为公共项目、程序、采购和机构风险预防提供法律支持。",
           "href": "/consultoria-legal-gobiernos",
-          "linkLabel": "查看服务",
+          "linkLabel": "政府法律咨询",
           "benefits": [
             "行政程序",
             "采购与项目"
@@ -100,7 +100,8 @@
       ],
       "contactTitle": "需要选择路径？",
       "contactDescription": "简短初步评估可以帮助识别所需文件和第一项决策。",
-      "contactLabel": "预约评估"
+      "contactLabel": "预约评估",
+      "directory": "服务领域"
     }
   }
 }

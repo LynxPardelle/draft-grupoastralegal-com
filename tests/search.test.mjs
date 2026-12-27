@@ -45,3 +45,35 @@ test('Search graphs preserve the firm, language, and breadcrumb destination', ()
     }
   }
 });
+
+test('The questions in the search graph match reader-facing answers in every locale', () => {
+  for (const {pageId, language} of pages) {
+    const cfg = read(pageId + '/page-config');
+    for (const lang of language ? [language] : ['es', 'en', 'zh']) {
+      const page = read(pageId + '/i18n/' + lang).dictionary.page;
+      const graph = (cfg.structuredData.entriesByLanguage?.[lang] ?? cfg.structuredData.entries)[0]['@graph'];
+      const faq = graph.find(o => o['@type'] === 'FAQPage');
+      if (pageId === 'consultoria-legal-gobiernos') {
+        assert.equal(faq, undefined);
+        assert.ok(page.answers.length >= 5);
+        continue;
+      }
+      const items = page.answers ?? page.faq?.items?.map(i => ({q: i.title, a: i.content}))
+        ?? (pageId === 'preguntas-frecuentes' ? page.cards.map(i => ({q:i.title, a:i.description})) : null);
+      if (!items) {
+        assert.ok(!graph.find(o => o['@type'] === 'Service'), pageId);
+        continue;
+      }
+      assert.ok(items.length >= 5 && items.length <= 10, pageId);
+      assert.deepEqual(faq.mainEntity.map(i => ({q: i.name, a: i.acceptedAnswer.text})), items);
+      if (page.answers) {
+        const components = read(pageId + '/components').components;
+        items.forEach((_, i) => {
+          for (const field of ['q', 'a']) {
+            assert.ok(components.some(c => c.valueInstructions === 'set:config.text,i18n,page.answers.' + i + '.' + field));
+          }
+        });
+      }
+    }
+  }
+});

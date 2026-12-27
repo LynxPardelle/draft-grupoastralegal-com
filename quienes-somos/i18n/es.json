@@ -6,8 +6,8 @@
   "dictionary": {
     "page": {
       "eyebrow": "Astra Legal",
-      "title": "Quiénes somos",
-      "summary": "Un equipo de estrategia legal enfocado en resolver problemas complejos con criterio, método y comunicación clara.",
+      "title": "Quiénes somos en Astra Legal",
+      "summary": "En Astra Legal asesoramos a personas, empresas e instituciones en México. La primera valoración sirve para identificar el problema y acordar qué puede hacer el despacho.",
       "intro": "Astra Legal nace para acompañar decisiones legales que requieren más que trámite: lectura de contexto, orden documental, estrategia y responsabilidad profesional.",
       "asideTitle": "Útil cuando el asunto involucra",
       "asideItems": [
@@ -104,7 +104,14 @@
       "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
       "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "profile": {
+        "name": "Lic. José Luis Ortega Ochoa",
+        "title": "Abogado fundador, Astra Legal",
+        "description": "Abogado mexicano con experiencia en la representación de inversionistas chinos en México. Acompaña la entrada de empresas al país, desde el análisis inicial hasta la constitución y el cumplimiento de obligaciones.",
+        "alt": "Lic. José Luis Ortega Ochoa, abogado fundador de Astra Legal"
+      },
+      "explore": "Conocer el servicio de entrada a México"
     }
   }
 }

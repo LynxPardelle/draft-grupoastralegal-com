@@ -5,15 +5,15 @@
   "lang": "es",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Servicios",
       "title": "Protección patrimonial, matrimonio y divorcio",
       "summary": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
       "intro": "La protección patrimonial exige orden, sensibilidad y documentos bien pensados. Trabajamos la parte preventiva y contenciosa para que cada decisión tenga un marco legal claro.",
-      "asideTitle": "Útil cuando el asunto involucra",
+      "asideTitle": "Documentos para la valoración",
       "asideItems": [
-        "Convenios y acuerdos familiares",
-        "Divorcio y protección patrimonial",
-        "Prevención de conflictos futuros"
+        "Acta de matrimonio y capitulaciones, si existen.",
+        "Escrituras, contratos de crédito y comprobantes de pago.",
+        "Propuestas de convenio y resoluciones previas, si las hay."
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Confianza práctica",
-      "trustTitle": "Antes de actuar, el caso se ordena.",
-      "trustDescription": "Cada servicio inicia con contexto, alcance y una ruta responsable. La información sensible se pide solo cuando el canal y el objetivo están claros.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Método claro",
-          "description": "Hechos, documentos, plazos y riesgos se separan antes de recomendar una acción.",
-          "benefits": [
-            "Criterio verificable"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Cuidado de información",
-          "description": "El primer contacto se mantiene general hasta confirmar alcance y canal adecuado.",
-          "benefits": [
-            "Sin adjuntos innecesarios"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Atención multilingüe",
-          "description": "El primer acercamiento puede prepararse en español, inglés o chino según el asunto.",
-          "benefits": [
-            "Contexto nacional e internacional"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Módulo patrimonial",
-      "moduleTitle": "Orden antes de decidir, negociar o litigar.",
-      "moduleDescription": "La estrategia patrimonial combina inventario, documentos, escenarios familiares y efectos legales para reducir incertidumbre.",
-      "moduleItems": [
-        {
-          "icon": "home",
-          "title": "Mapa de bienes y obligaciones",
-          "description": "Se separan bienes, deudas, acuerdos, riesgos y documentos que sostienen cada decisión.",
-          "benefits": [
-            "Inventario jurídico",
-            "Puntos de tensión"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "groups",
-          "title": "Escenario familiar",
-          "description": "La ruta considera personas involucradas, acuerdos posibles y límites razonables de negociación.",
-          "benefits": [
-            "Convenios claros",
-            "Lenguaje cuidadoso"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "Ruta formal",
-          "description": "Cuando no basta negociar, el expediente se prepara para una defensa ordenada.",
-          "benefits": [
-            "Pruebas disponibles",
-            "Siguiente paso verificable"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
-      "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
+      "ctaTitle": "¿Quieres revisar tu caso?",
+      "ctaDescription": "Al agendar, pregunta por el alcance y el costo de la valoración. Si recibiste un aviso, menciona la fecha desde el primer contacto.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "searchTitle": "Abogados de divorcio y protección patrimonial",
+      "answer": "Si planeas casarte, las capitulaciones ayudan a definir cómo se administrarán los bienes. Si estás por divorciarte, Astra Legal revisa el régimen matrimonial, las deudas y los acuerdos que necesitas incluir en un convenio.",
+      "stepsLabel": "Cómo preparar tu consulta",
+      "stepList": "<ol><li>Ubica el estado donde se celebró el matrimonio y dónde viven ahora.</li><li>Ordena los bienes y las deudas por fecha de adquisición.</li><li>Separa los acuerdos alcanzados de los temas en discusión.</li></ol>",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20matrimonio%20y%20patrimonio.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Qué son las capitulaciones matrimoniales?",
+          "a": "Son acuerdos sobre los bienes y su administración durante el matrimonio. Para prepararlas conviene distinguir lo que cada persona ya tiene de lo que esperan adquirir en conjunto."
+        },
+        {
+          "q": "¿Qué pasa si desconozco mi régimen matrimonial?",
+          "a": "Empieza por consultar el acta de matrimonio y ubicar si firmaron capitulaciones. Son el punto de partida para revisar las reglas del estado que corresponda."
+        },
+        {
+          "q": "¿La casa se divide a la mitad en el divorcio?",
+          "a": "Para estimar qué corresponde a cada persona hay que revisar el régimen, la fecha y forma de adquisición, los pagos y la ley aplicable. El nombre en la escritura es solo uno de esos datos."
+        },
+        {
+          "q": "¿Qué pasa si aún debemos la hipoteca?",
+          "a": "Conviene distinguir la propiedad de la obligación de pago. Identifica quién firmó el crédito, el saldo pendiente y qué exige el contrato si alguien quiere asumir la deuda."
+        },
+        {
+          "q": "¿Qué debe aclarar una propuesta de convenio?",
+          "a": "Describe quién usará la vivienda, cómo se pagarán los gastos y qué se propone para los bienes. Si hay hijos, incluye sus necesidades de cuidado, convivencia y alimentos."
+        },
+        {
+          "q": "¿Qué hago si ya recibí una demanda?",
+          "a": "Anota la fecha de notificación y conserva las hojas y anexos. Solicita una revisión pronta del plazo de respuesta en la entidad correspondiente, aunque sigan negociando."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Civil Federal, artículos 178 a 189. Referencia general sujeta a la legislación local"
+      ],
+      "moreTitle": "Servicios y guías relacionados",
+      "moreLink0": "Materiales de Trabajo",
+      "moreLink1": "Soluciones para decisiones legales que necesitan estructura.",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
     }
   }
 }

@@ -5,15 +5,15 @@
   "lang": "en",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Services",
       "title": "Asset protection, marriage, and divorce",
       "summary": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
       "intro": "Asset protection requires order, sensitivity, and carefully designed documents. We support preventive and disputed matters so each decision has a clear legal frame.",
-      "asideTitle": "Useful when the matter involves",
+      "asideTitle": "Documents for your consultation",
       "asideItems": [
-        "Family agreements",
-        "Divorce and asset protection",
-        "Future conflict prevention"
+        "Marriage certificate and any marital property agreement.",
+        "Deeds, loan agreements and proof of payment.",
+        "Draft settlements and any prior court orders."
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Practical trust",
-      "trustTitle": "Before acting, the matter is organized.",
-      "trustDescription": "Each service starts with context, scope, and a responsible route. Sensitive information is requested only when the channel and objective are clear.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Clear method",
-          "description": "Facts, documents, deadlines, and risks are separated before recommending an action.",
-          "benefits": [
-            "Verifiable judgment"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Information care",
-          "description": "The first contact stays general until scope and channel are confirmed.",
-          "benefits": [
-            "No unnecessary attachments"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Multilingual attention",
-          "description": "The first approach can be prepared in Spanish, English, or Chinese depending on the matter.",
-          "benefits": [
-            "National and international context"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Asset module",
-      "moduleTitle": "Order before deciding, negotiating, or litigating.",
-      "moduleDescription": "Asset strategy combines inventory, documents, family scenarios, and legal effects to reduce uncertainty.",
-      "moduleItems": [
-        {
-          "icon": "home",
-          "title": "Assets and obligations map",
-          "description": "Assets, debts, agreements, risks, and documents supporting each decision are separated.",
-          "benefits": [
-            "Legal inventory",
-            "Tension points"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "groups",
-          "title": "Family scenario",
-          "description": "The route considers involved people, possible agreements, and reasonable negotiation limits.",
-          "benefits": [
-            "Clear agreements",
-            "谨慎表达"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "Formal route",
-          "description": "When negotiation is not enough, the file is prepared for an orderly defense.",
-          "benefits": [
-            "Available evidence",
-            "Verifiable next step"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Share the context before deciding the route.",
-      "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
+      "ctaTitle": "Ready to discuss your case?",
+      "ctaDescription": "Ask about scope and fees when booking. If you received a notice, mention its date when you first contact us.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "searchTitle": "Divorce and asset protection lawyers",
+      "answer": "If you plan to marry, a marital property agreement can establish how you will manage your assets. If you are considering divorce, Astra Legal reviews your marital property regime, debts and proposed settlement terms.",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Identify the state where you married and where you both live now.</li><li>List assets and debts by the date you acquired or incurred them.</li><li>Separate agreed terms from unresolved issues.</li></ol>",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20family%20and%20property.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Frequently asked questions",
+      "answers": [
+        {
+          "q": "What are capitulaciones matrimoniales?",
+          "a": "These agreements govern assets and their management during marriage. Start by listing what each person already owns and what you plan to acquire together."
+        },
+        {
+          "q": "What if I don’t know which marital property regime applies?",
+          "a": "Check your marriage certificate and whether you signed a marital property agreement. These documents help identify the relevant state rules."
+        },
+        {
+          "q": "Will we split our home equally in a divorce?",
+          "a": "The answer depends on your property regime, how and when you acquired the home, payments and applicable law. The name on the deed is one factor."
+        },
+        {
+          "q": "What if we still owe money on the mortgage?",
+          "a": "Consider ownership and debt separately. Check who signed the loan, the balance due and what the agreement requires for one person to take over the debt."
+        },
+        {
+          "q": "What should a proposed settlement cover?",
+          "a": "Explain who will live in the home, how you will cover expenses and how you propose to divide assets. Address children’s care, parenting time and support where applicable."
+        },
+        {
+          "q": "What should I do if I’ve been served with a lawsuit?",
+          "a": "Note the date of service and keep every page and attachment. Have the response deadline checked promptly under the relevant state rules, even if negotiations continue."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Código Civil Federal, Articles 178 to 189. General reference subject to local law"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Work Materials",
+      "moreLink1": "Solutions for legal decisions that need structure.",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

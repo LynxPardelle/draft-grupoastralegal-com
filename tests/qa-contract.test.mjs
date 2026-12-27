@@ -340,7 +340,14 @@ test('QA-018 implements the explicit, uncapped Recupera ISAI calculator contract
   assert.equal(result.config.id, 'isai-calculator-result');
   assert.match(resetButton.eventInstructions, /resetScope/);
   assert.match(resetButton.eventInstructions, /focusElementById:propertyValue/);
-  assert.match(whatsapp.valueInstructions, /ctaTargets\.whatsappUrl/);
+  assert.match(whatsapp.valueInstructions, /i18n,page\.writeTo/);
+  const destination = new URL(readJson('variables.json').variables.ctaTargets.whatsappUrl);
+  for (const lang of ['es', 'en', 'zh']) {
+    const target = new URL(readJson(`recuperacion-impuestos-inmobiliarios/i18n/${lang}.json`).dictionary.page.writeTo);
+    assert.equal(target.origin + target.pathname, destination.origin + destination.pathname);
+    assert.deepEqual([...target.searchParams.keys()], ['text']);
+    assert.doesNotMatch(target.searchParams.get('text'), /[0-9]|propertyValue|purchaseYear/);
+  }
 
   const definitions = Object.fromEntries(scope.config.computations.map((item) => [item.resultId, item]));
   const assertFormula = (cityRateCode, propertyValue, recoveryMin, recoveryMax) => {
@@ -693,7 +700,7 @@ test('landing baselines ignore platform line endings but still detect content ch
   assert.notEqual(baselineHash('first\nsecond\n'), baselineHash('first\nchanged\n'));
 });
 
-test('QA-020 and QA-021 stay absent from every pre-existing site surface and preserve the old landing bytes', () => {
+test('QA-020 and QA-021 are linked only from the international service, with fixed language and original artwork', () => {
   const newPaths = ['/soft-landing-china/eng', '/soft-landing-china/zh'];
   const existingSurfaceFiles = [
     'components.json',
@@ -709,15 +716,20 @@ test('QA-020 and QA-021 stay absent from every pre-existing site surface and pre
   ];
   for (const path of existingSurfaceFiles) {
     const content = readText(path);
-    for (const campaignPath of newPaths) assert.equal(content.includes(campaignPath), false, `${path}: ${campaignPath}`);
+    for (const campaignPath of newPaths) {
+      const allow = path === 'soft-landing-empresas-chinas/components.json';
+      assert.equal(content.includes(campaignPath), allow, path);
+      if (allow) {
+        const links = readJson(path).components.filter(c => c.config.href === campaignPath);
+        assert.equal(links.length, 1);
+        assert.equal(links[0].config.preserveLanguageQueryParam, false);
+      }
+    }
   }
 
   // Page metadata and localized schema now have semantic coverage in search.test.mjs.
   const expectedHashes = {
     'soft-landing-empresas-chinas/angora-combos.json': '4eb85d2a78e09c7f5e9ca2d884df5d2027e00e1215593454a0c4b48680af9282',
-    'soft-landing-empresas-chinas/i18n/en.json': '95c2287c678f284a1ba6c9afa4440ff95bf024ca1c50b35109cce067460708cd',
-    'soft-landing-empresas-chinas/i18n/es.json': '3046749be6b1241ddf9e62137028743fb6f9b6b6d2ae7316e09e63c6aac5771e',
-    'soft-landing-empresas-chinas/i18n/zh.json': 'fa024237465c4b4c2ac48110a949a39f1bb2715348752ffa3324f941d7b703ef',
   };
   for (const [path, hash] of Object.entries(expectedHashes)) {
     assert.equal(baselineHash(readText(path)), hash, path);

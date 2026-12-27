@@ -6,20 +6,21 @@
   "dictionary": {
     "page": {
       "hero": {
-        "eyebrow": "Estrategia jurídica con alcance internacional",
+        "eyebrow": "Claridad legal para mejorar tu vida",
         "title": "Astra Legal",
         "subtitle": "Claridad legal para mejorar tu vida",
-        "description": "Astra Legal acompaña a empresas, gobiernos y personas en estrategia preventiva, defensa, propiedad intelectual, soft landing y protección patrimonial en México.",
+        "description": "¿Tienes una notificación del SAT, una duda sobre una herencia o una marca por registrar? En Astra Legal revisamos tus opciones y los documentos que conviene reunir.",
         "quote": "Los problemas son para resolverse. Lo imposible solo toma un poco más de tiempo.",
         "primary": "Agendar valoración",
-        "secondary": "Explorar servicios",
-        "portraitTitle": "Dirección legal",
-        "portraitDescription": "Una puerta de entrada profesional para asuntos que necesitan método, discreción y ejecución precisa.",
-        "portraitAlt": "Retrato profesional de Astra Legal"
+        "secondary": "Ver servicios",
+        "portraitTitle": "Lic. José Luis Ortega Ochoa",
+        "portraitDescription": "Abogado fundador, Astra Legal",
+        "portraitAlt": "Lic. José Luis Ortega Ochoa, abogado fundador de Astra Legal",
+        "searchTitle": "Abogados en México para familias y empresas"
       },
       "services": {
         "eyebrow": "Soluciones",
-        "title": "Trabajo legal organizado por la decisión que necesitas tomar.",
+        "title": "¿Qué necesitas resolver?",
         "description": "Cada página de servicio explica alcance, documentos útiles y tipo de acompañamiento que puede aportar Astra Legal.",
         "cards": [
           {
@@ -27,7 +28,7 @@
             "title": "Soft landing para empresas internacionales",
             "description": "Te ayudamos a traer tu empresa a México. Nosotros nos encargamos de la creación, permisos y establecimiento desde 0 para que tú solo te enfoques en la operación y crecimiento.",
             "href": "/soft-landing-empresas-chinas",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Abrir una empresa en México",
             "benefits": [
               "Entrada al mercado mexicano",
               "Relación con autoridades"
@@ -38,7 +39,7 @@
             "title": "Protección patrimonial, matrimonio y divorcio",
             "description": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
             "href": "/proteccion-patrimonial-matrimonio-divorcio",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Revisar acuerdos familiares",
             "benefits": [
               "Convenios y acuerdos familiares",
               "Divorcio y protección patrimonial"
@@ -49,7 +50,7 @@
             "title": "Recuperación de impuestos inmobiliarios",
             "description": "Si compraste una casa en Ciudad de México, Tulum o Los Cabos, revisamos si existe base legal y plazo vigente para solicitar la devolución del Impuesto sobre Adquisición de Inmuebles. Si el caso procede, te acompañamos durante el trámite.",
             "href": "/recuperacion-impuestos-inmobiliarios",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Calcular el ISAI",
             "benefits": [
               "Pagos y contribuciones",
               "Actos de autoridad"
@@ -60,7 +61,7 @@
             "title": "Escudo vs SAT y Secretarías de Gobierno",
             "description": "Si el SAT o cualquier otra Secretaría de gobierno quieren frenarte o multarte a ti o a tu empresa cuentas con nuestro escudo para protegerte.",
             "href": "/defensa-fiscal-administrativa-amparo",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Revisar una notificación del SAT",
             "benefits": [
               "Multas, créditos y resoluciones",
               "Recursos administrativos"
@@ -71,7 +72,7 @@
             "title": "Registro de marca",
             "description": "Búsqueda, presentación y seguimiento de marcas para proteger identidad comercial en México.",
             "href": "/registro-de-marca",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Registrar una marca",
             "benefits": [
               "Búsqueda fonética y conceptual",
               "Clases y estrategia de uso"
@@ -82,7 +83,7 @@
             "title": "Registro de patentes",
             "description": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
             "href": "/registro-de-patentes",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Consultar una patente",
             "benefits": [
               "Invenciones y modelos de utilidad",
               "Documentación técnica"
@@ -93,7 +94,7 @@
             "title": "Despido injustificado y reclamaciones laborales",
             "description": "Acompañamiento para valorar derechos laborales, pruebas y ruta de reclamación cuando exista despido injustificado.",
             "href": "/despido-injustificado",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Revisar un despido",
             "benefits": [
               "Cartas, pagos y contratos",
               "Conciliación laboral"
@@ -104,7 +105,7 @@
             "title": "Consultoría legal para gobiernos",
             "description": "Apoyo jurídico para proyectos públicos, procedimientos, contratación y prevención de riesgos institucionales.",
             "href": "/consultoria-legal-gobiernos",
-            "linkLabel": "Ver servicio",
+            "linkLabel": "Ver casos institucionales",
             "benefits": [
               "Procedimientos administrativos",
               "Contratación y proyectos"
@@ -114,8 +115,8 @@
       },
       "about": {
         "eyebrow": "Confianza y método",
-        "title": "Astra Legal está pensado para problemas con contexto jurídico, comercial y humano.",
-        "description": "Astra Legal combina criterio jurídico, comunicación clara y atención multilingüe para que empresas, gobiernos y personas entiendan sus opciones antes de actuar.",
+        "title": "Conoce al abogado fundador",
+        "description": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
         "linkLabel": "Conocer Astra Legal"
       },
       "method": {
@@ -147,7 +148,10 @@
         "calendly": "Agendar llamada de 30 minutos",
         "whatsapp": "Enviar WhatsApp",
         "email": "Enviar correo"
-      }
+      },
+      "shortcut": "Calcular una posible devolución de ISAI",
+      "fast": "Escribir por WhatsApp",
+      "safe": "Para empezar, cuéntanos el tema y tu ciudad. Evita enviar expedientes por mensaje."
     }
   }
 }

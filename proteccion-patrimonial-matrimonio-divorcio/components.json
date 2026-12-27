@@ -14,6 +14,7 @@
         "components": [
           "detailHero",
           "detailBody",
+          "readerArea",
           "detailCta"
         ]
       }
@@ -23,7 +24,7 @@
       "type": "container",
       "config": {
         "tag": "section",
-        "classes": "sectionBase",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
         "components": [
           "detailHeroContent"
         ]
@@ -38,7 +39,9 @@
         "components": [
           "detailEyebrow",
           "detailTitle",
-          "detailSummary"
+          "detailSummary",
+          "firstActions",
+          "safeStart"
         ]
       }
     },
@@ -55,165 +58,21 @@
     {
       "id": "detailTitle",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.title",
+      "valueInstructions": "set:config.text,i18n,page.searchTitle",
       "config": {
         "tag": "h1",
         "text": "",
-        "classes": "sectionTitle ank-maxWidth-18ch"
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-900 ank-lineHeight-1_1 ank-fontSize-2rem ank-fontSize-md-3rem ank-maxWidth-26ch ank-overflowWrap-anywhere"
       }
     },
     {
       "id": "detailSummary",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.summary",
+      "valueInstructions": "set:config.text,i18n,page.answer",
       "config": {
         "tag": "p",
         "text": "",
         "classes": "sectionSubtitle"
-      }
-    },
-    {
-      "id": "detailTrust",
-      "type": "container",
-      "config": {
-        "tag": "section",
-        "classes": "sectionBase ank-paddingBlock-30px ank-paddingBlock-md-46px",
-        "components": [
-          "detailTrustContent"
-        ]
-      }
-    },
-    {
-      "id": "detailTrustContent",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "sectionContent",
-        "components": [
-          "detailTrustHeader",
-          "detailTrustGrid"
-        ]
-      }
-    },
-    {
-      "id": "detailTrustHeader",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-10px",
-        "components": [
-          "detailTrustEyebrow",
-          "detailTrustTitle",
-          "detailTrustDescription"
-        ]
-      }
-    },
-    {
-      "id": "detailTrustEyebrow",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.trustEyebrow",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "sectionEyebrow"
-      }
-    },
-    {
-      "id": "detailTrustTitle",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.trustTitle",
-      "config": {
-        "tag": "h2",
-        "text": "",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_35rem ank-fontSize-md-1_8rem ank-fontWeight-900 ank-lineHeight-1_12 ank-maxWidth-22ch"
-      }
-    },
-    {
-      "id": "detailTrustDescription",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.trustDescription",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "sectionSubtitle ank-maxWidth-62rem"
-      }
-    },
-    {
-      "id": "detailTrustGrid",
-      "type": "container",
-      "loopConfig": {
-        "source": "i18n",
-        "path": "page.trustItems",
-        "templateId": "detailTrustCardTemplate",
-        "idPrefix": "detailTrustCard",
-        "bindings": [
-          {
-            "to": "config.icon",
-            "sources": [
-              "icon"
-            ]
-          },
-          {
-            "to": "config.title",
-            "sources": [
-              "title"
-            ]
-          },
-          {
-            "to": "config.description",
-            "sources": [
-              "description"
-            ]
-          },
-          {
-            "to": "config.benefits",
-            "sources": [
-              "benefits"
-            ]
-          },
-          {
-            "to": "config.href",
-            "sources": [
-              "href"
-            ]
-          },
-          {
-            "to": "config.linkLabel",
-            "sources": [
-              "linkLabel"
-            ]
-          }
-        ]
-      },
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-grid ank-gridTemplateColumns-1fr ank-gridTemplateColumns-md-repeatSD3COM1frED ank-gap-14px",
-        "components": []
-      }
-    },
-    {
-      "id": "detailTrustCardTemplate",
-      "type": "generic-card",
-      "config": {
-        "variant": "feature",
-        "icon": "",
-        "title": "",
-        "description": "",
-        "benefits": [],
-        "href": "",
-        "linkLabel": "",
-        "target": "_self",
-        "rel": "",
-        "classes": "mutedPanel ank-display-flex ank-flexDirection-column ank-gap-10px",
-        "featureIconContainerClasses": "ank-display-flex",
-        "featureIconClasses": "ank-fontSize-1_45rem ank-width-1_45rem ank-height-1_45rem ank-color-linkColor",
-        "featureTitleClasses": "cardTitle",
-        "featureDescriptionClasses": "cardDescription",
-        "benefitsListClasses": "benefitList",
-        "benefitItemClasses": "benefitItem",
-        "benefitIconClasses": "ank-fontSize-1rem ank-color-accentColor ank-marginTop-2px",
-        "benefitTextClasses": "ank-color-secondaryTitleColor",
-        "linkClasses": "cardLink"
       }
     },
     {
@@ -248,7 +107,9 @@
         "components": [
           "detailIntro",
           "detailAsideTitle",
-          "detailAsideList"
+          "detailAsideList",
+          "stepsTitle",
+          "steps"
         ]
       }
     },
@@ -395,161 +256,6 @@
       }
     },
     {
-      "id": "detailServiceModule",
-      "type": "container",
-      "config": {
-        "tag": "section",
-        "classes": "sectionBase ank-paddingBlock-46px ank-paddingBlock-md-78px",
-        "components": [
-          "detailServiceModuleContent"
-        ]
-      }
-    },
-    {
-      "id": "detailServiceModuleContent",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-width-100per ank-maxWidth-1180px ank-display-grid ank-gridTemplateColumns-1fr ank-gridTemplateColumns-md-0_9fr__1_1fr ank-gap-20px ank-alignItems-start",
-        "components": [
-          "detailServiceModuleIntro",
-          "detailServiceModuleGrid"
-        ]
-      }
-    },
-    {
-      "id": "detailServiceModuleIntro",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "panel ank-display-flex ank-flexDirection-column ank-gap-12px ank-position-md-sticky ank-top-md-96px",
-        "components": [
-          "detailServiceModuleEyebrow",
-          "detailServiceModuleTitle",
-          "detailServiceModuleDescription",
-          "detailServiceModuleLink"
-        ]
-      }
-    },
-    {
-      "id": "detailServiceModuleEyebrow",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.moduleEyebrow",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "sectionEyebrow"
-      }
-    },
-    {
-      "id": "detailServiceModuleTitle",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.moduleTitle",
-      "config": {
-        "tag": "h2",
-        "text": "",
-        "classes": "sectionTitle ank-fontSize-md-2_35rem"
-      }
-    },
-    {
-      "id": "detailServiceModuleDescription",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.moduleDescription",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "sectionSubtitle"
-      }
-    },
-    {
-      "id": "detailServiceModuleLink",
-      "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.primaryLabel",
-      "config": {
-        "href": "/contacto",
-        "text": "",
-        "classes": "secondaryAction ank-width-fitContent"
-      }
-    },
-    {
-      "id": "detailServiceModuleGrid",
-      "type": "container",
-      "loopConfig": {
-        "source": "i18n",
-        "path": "page.moduleItems",
-        "templateId": "detailServiceModuleCardTemplate",
-        "idPrefix": "detailServiceModuleCard",
-        "bindings": [
-          {
-            "to": "config.icon",
-            "sources": [
-              "icon"
-            ]
-          },
-          {
-            "to": "config.title",
-            "sources": [
-              "title"
-            ]
-          },
-          {
-            "to": "config.description",
-            "sources": [
-              "description"
-            ]
-          },
-          {
-            "to": "config.benefits",
-            "sources": [
-              "benefits"
-            ]
-          },
-          {
-            "to": "config.href",
-            "sources": [
-              "href"
-            ]
-          },
-          {
-            "to": "config.linkLabel",
-            "sources": [
-              "linkLabel"
-            ]
-          }
-        ]
-      },
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-grid ank-gridTemplateColumns-1fr ank-gap-14px",
-        "components": []
-      }
-    },
-    {
-      "id": "detailServiceModuleCardTemplate",
-      "type": "generic-card",
-      "config": {
-        "variant": "feature",
-        "icon": "",
-        "title": "",
-        "description": "",
-        "benefits": [],
-        "href": "",
-        "linkLabel": "",
-        "target": "_self",
-        "rel": "",
-        "classes": "panel ank-display-flex ank-flexDirection-column ank-gap-10px",
-        "featureIconContainerClasses": "ank-display-flex",
-        "featureIconClasses": "ank-fontSize-1_45rem ank-width-1_45rem ank-height-1_45rem ank-color-linkColor",
-        "featureTitleClasses": "cardTitle",
-        "featureDescriptionClasses": "cardDescription",
-        "benefitsListClasses": "benefitList",
-        "benefitItemClasses": "benefitItem",
-        "benefitIconClasses": "ank-fontSize-1rem ank-color-accentColor ank-marginTop-2px",
-        "benefitTextClasses": "ank-color-secondaryTitleColor",
-        "linkClasses": "cardLink"
-      }
-    },
-    {
       "id": "detailCta",
       "type": "container",
       "config": {
@@ -615,7 +321,8 @@
         "target": "_blank",
         "rel": "noopener noreferrer",
         "classes": "primaryAction ank-color-bgColor"
-      }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,proteccion_patrimonial_matrimonio_divorcio_agenda,location,detail_end"
     },
     {
       "id": "detailCtaSecondary",
@@ -625,6 +332,454 @@
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction"
+      }
+    },
+    {
+      "id": "firstActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "quickWhatsapp",
+          "quickBook"
+        ]
+      }
+    },
+    {
+      "id": "quickWhatsapp",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,proteccion_patrimonial_matrimonio_divorcio_whatsapp,location,quickWhatsapp",
+      "valueInstructions": "set:config.text,i18n,page.whats;set:config.href,i18n,page.writeTo",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "primaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "quickBook",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,proteccion_patrimonial_matrimonio_divorcio_agenda,location,quickBook",
+      "valueInstructions": "set:config.text,i18n,page.book;set:config.href,var,ctaTargets.calendlyUrl",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "secondaryAction ank-color-titleColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "safeStart",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.discretion",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "stepsTitle",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.stepsLabel",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "steps",
+      "type": "text",
+      "valueInstructions": "set:config.html,i18n,page.stepList",
+      "config": {
+        "tag": "div",
+        "html": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "readerArea",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
+        "components": [
+          "readerContent"
+        ]
+      }
+    },
+    {
+      "id": "readerContent",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "readerAnswers",
+          "references",
+          "moreGroup",
+          "attribution"
+        ],
+        "styles": {
+          "maxWidth": "920px",
+          "width": "100%",
+          "gap": "38px"
+        }
+      }
+    },
+    {
+      "id": "answersHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.questionLabel",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "answer0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
+        "components": [
+          "answer0Question",
+          "answer0Body"
+        ]
+      }
+    },
+    {
+      "id": "answer0Question",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.0.q",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "answer0Body",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.0.a",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "answer1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
+        "components": [
+          "answer1Question",
+          "answer1Body"
+        ]
+      }
+    },
+    {
+      "id": "answer1Question",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.1.q",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "answer1Body",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.1.a",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "answer2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
+        "components": [
+          "answer2Question",
+          "answer2Body"
+        ]
+      }
+    },
+    {
+      "id": "answer2Question",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.2.q",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "answer2Body",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.2.a",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "answer3",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
+        "components": [
+          "answer3Question",
+          "answer3Body"
+        ]
+      }
+    },
+    {
+      "id": "answer3Question",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.3.q",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "answer3Body",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.3.a",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "answer4",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
+        "components": [
+          "answer4Question",
+          "answer4Body"
+        ]
+      }
+    },
+    {
+      "id": "answer4Question",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.4.q",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "answer4Body",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.4.a",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "answer5",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
+        "components": [
+          "answer5Question",
+          "answer5Body"
+        ]
+      }
+    },
+    {
+      "id": "answer5Question",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.5.q",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "answer5Body",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.answers.5.a",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "readerAnswers",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "answersHeading",
+          "answer0",
+          "answer1",
+          "answer2",
+          "answer3",
+          "answer4",
+          "answer5"
+        ]
+      }
+    },
+    {
+      "id": "references",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "sourceHeading",
+          "reference0"
+        ]
+      }
+    },
+    {
+      "id": "sourceHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.references",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "reference0",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.sourceList.0",
+      "config": {
+        "text": "",
+        "href": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "moreGroup",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "moreHeading",
+          "moreList"
+        ]
+      }
+    },
+    {
+      "id": "moreHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.moreTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "moreList",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "moreLink0",
+          "moreLink1"
+        ]
+      }
+    },
+    {
+      "id": "moreLink0",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.moreLink0",
+      "config": {
+        "text": "",
+        "href": "/recursos-legales",
+        "classes": "secondaryAction ank-color-titleColor"
+      }
+    },
+    {
+      "id": "moreLink1",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.moreLink1",
+      "config": {
+        "text": "",
+        "href": "/servicios",
+        "classes": "secondaryAction ank-color-titleColor"
+      }
+    },
+    {
+      "id": "attribution",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingTop-22px",
+        "components": [
+          "authorLine",
+          "founderLink",
+          "legalNotice"
+        ]
+      }
+    },
+    {
+      "id": "authorLine",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.byline",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "founderLink",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.attorneyLink",
+      "config": {
+        "text": "",
+        "href": "/quienes-somos",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
+      }
+    },
+    {
+      "id": "legalNotice",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.notice",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
       }
     }
   ]

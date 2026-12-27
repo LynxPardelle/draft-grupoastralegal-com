@@ -23,7 +23,7 @@
       "type": "container",
       "config": {
         "tag": "section",
-        "classes": "sectionBase",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
         "components": [
           "detailHeroContent"
         ]

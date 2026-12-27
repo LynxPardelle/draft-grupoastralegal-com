@@ -54,6 +54,26 @@
           "linkLabel": "",
           "target": "_self",
           "rel": ""
+        },
+        {
+          "title": "What do I need to book?",
+          "description": "Share the topic, city and any deadline. Confirm a channel before sending files.",
+          "href": "/contacto",
+          "linkLabel": "Choose a channel",
+          "icon": "help_outline",
+          "benefits": [],
+          "target": "_self",
+          "rel": ""
+        },
+        {
+          "title": "How are fees determined?",
+          "description": "Confirm the consultation fee and scope. Ask separately about representation fees and third-party expenses.",
+          "href": "/metodo",
+          "linkLabel": "Our process",
+          "icon": "help_outline",
+          "benefits": [],
+          "target": "_self",
+          "rel": ""
         }
       ],
       "trustEyebrow": "Practical trust",

@@ -152,6 +152,22 @@
                   "@type": "Answer",
                   "text": "No. Se explica viabilidad, riesgos y rutas posibles. Los resultados dependen de hechos, pruebas y autoridades."
                 }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué necesito para agendar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Indica el tema, tu ciudad y si tienes una fecha límite. Espera a confirmar el canal antes de enviar archivos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se cotiza la consulta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pide que te confirmen el costo de la valoración y qué incluye. Solicita por separado el presupuesto de representación y los gastos de terceros."
+                }
               }
             ]
           }
@@ -245,6 +261,22 @@
                     "@type": "Answer",
                     "text": "No. Viability, risks, and possible routes are explained. Outcomes depend on facts, evidence, and authorities."
                   }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need to book?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Share the topic, city and any deadline. Confirm a channel before sending files."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How are fees determined?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Confirm the consultation fee and scope. Ask separately about representation fees and third-party expenses."
+                  }
                 }
               ]
             }
@@ -336,6 +368,22 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "不承诺。我们说明可行性、风险和路径，结果取决于事实、证据和主管机关。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "预约时需要提供什么？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请说明咨询主题、所在城市和期限。发送文件前请先确认安全渠道。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "如何确认咨询费用？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请先确认咨询费用和范围，另行询问代理费及第三方费用。"
                   }
                 }
               ]

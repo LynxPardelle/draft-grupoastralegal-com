@@ -6,20 +6,21 @@
   "dictionary": {
     "page": {
       "hero": {
-        "eyebrow": "具有国际视角的法律策略",
+        "eyebrow": "清晰的法律指引，让生活更美好",
         "title": "Astra Legal",
         "subtitle": "清晰的法律指引，让生活更美好",
-        "description": "Astra Legal 在墨西哥为企业、政府和个人提供预防性策略、防御、知识产权、落地和资产保护支持。",
+        "description": "收到税务通知、需要处理家庭事务或注册商标？Astra Legal 协助您了解可选方案，并准备首次咨询所需的材料。",
         "quote": "问题就是要被解决。不可能的事只是需要多一点时间。",
-        "primary": "预约评估",
+        "primary": "预约咨询",
         "secondary": "查看服务",
-        "portraitTitle": "法律方向",
-        "portraitDescription": "为需要方法、谨慎和精准执行的事项提供专业入口。",
-        "portraitAlt": "Astra Legal 专业肖像"
+        "portraitTitle": "José Luis Ortega Ochoa 律师",
+        "portraitDescription": "Astra Legal 创始律师",
+        "portraitAlt": "Astra Legal 创始律师 José Luis Ortega Ochoa",
+        "searchTitle": "墨西哥家庭与企业法律服务"
       },
       "services": {
         "eyebrow": "解决方案",
-        "title": "围绕你需要做出的决策组织法律工作。",
+        "title": "您需要哪方面的帮助？",
         "description": "每个服务页面说明范围、所需文件以及 Astra Legal 可提供的支持类型。",
         "cards": [
           {
@@ -27,7 +28,7 @@
             "title": "国际企业在墨西哥落地",
             "description": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。",
             "href": "/soft-landing-empresas-chinas",
-            "linkLabel": "查看服务",
+            "linkLabel": "国际企业在墨西哥落地",
             "benefits": [
               "进入墨西哥市场",
               "政府协调"
@@ -38,7 +39,7 @@
             "title": "婚姻、离婚与资产保护",
             "description": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。",
             "href": "/proteccion-patrimonial-matrimonio-divorcio",
-            "linkLabel": "查看服务",
+            "linkLabel": "婚姻、离婚与资产保护",
             "benefits": [
               "家庭协议",
               "离婚与资产保护"
@@ -49,7 +50,7 @@
             "title": "不动产税费追回",
             "description": "如果您在墨西哥城、图卢姆或洛斯卡沃斯购买了住宅，我们会审查是否有法律依据且仍在适用期限内，以申请退还不动产购置税。如果您的情况符合条件，我们会全程协助办理。",
             "href": "/recuperacion-impuestos-inmobiliarios",
-            "linkLabel": "查看服务",
+            "linkLabel": "不动产税费追回",
             "benefits": [
               "付款与税费",
               "行政机关行为"
@@ -60,7 +61,7 @@
             "title": "应对 SAT 及政府部门的法律护盾",
             "description": "如果 SAT 或其他政府部门试图阻碍您或您的企业，或对您或企业处以罚款，您可以依靠我们的法律护盾获得保护。",
             "href": "/defensa-fiscal-administrativa-amparo",
-            "linkLabel": "查看服务",
+            "linkLabel": "应对 SAT 及政府部门的法律护盾",
             "benefits": [
               "罚款、税务债权与决定",
               "行政救济"
@@ -71,7 +72,7 @@
             "title": "商标注册",
             "description": "为在墨西哥保护商业身份提供商标检索、申请和跟进。",
             "href": "/registro-de-marca",
-            "linkLabel": "查看服务",
+            "linkLabel": "商标注册",
             "benefits": [
               "音似与概念检索",
               "类别与使用策略"
@@ -82,7 +83,7 @@
             "title": "专利申请",
             "description": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。",
             "href": "/registro-de-patentes",
-            "linkLabel": "查看服务",
+            "linkLabel": "专利申请",
             "benefits": [
               "发明与实用新型",
               "技术文件"
@@ -93,7 +94,7 @@
             "title": "不当解雇与劳动索赔",
             "description": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
             "href": "/despido-injustificado",
-            "linkLabel": "查看服务",
+            "linkLabel": "不当解雇与劳动索赔",
             "benefits": [
               "通知、付款与合同",
               "劳动调解"
@@ -104,7 +105,7 @@
             "title": "政府法律咨询",
             "description": "为公共项目、程序、采购和机构风险预防提供法律支持。",
             "href": "/consultoria-legal-gobiernos",
-            "linkLabel": "查看服务",
+            "linkLabel": "政府法律咨询",
             "benefits": [
               "行政程序",
               "采购与项目"
@@ -114,8 +115,8 @@
       },
       "about": {
         "eyebrow": "信任与方法",
-        "title": "Astra Legal 面向具有法律、商业和人文背景的复杂问题。",
-        "description": "Astra Legal 结合法律判断、清晰沟通和多语言服务，帮助企业、政府和个人在行动前理解自己的选择。",
+        "title": "认识我们的创始律师",
+        "description": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
         "linkLabel": "了解 Astra Legal"
       },
       "method": {
@@ -147,7 +148,10 @@
         "calendly": "预约 30 分钟通话",
         "whatsapp": "发送 WhatsApp",
         "email": "发送邮件"
-      }
+      },
+      "shortcut": "估算购房税退税金额",
+      "fast": "通过 WhatsApp 咨询",
+      "safe": "首次联系只需说明主题和所在城市，无需发送文件。"
     }
   }
 }

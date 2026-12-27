@@ -54,6 +54,26 @@
           "linkLabel": "",
           "target": "_self",
           "rel": ""
+        },
+        {
+          "title": "¿Qué necesito para agendar?",
+          "description": "Indica el tema, tu ciudad y si tienes una fecha límite. Espera a confirmar el canal antes de enviar archivos.",
+          "href": "/contacto",
+          "linkLabel": "Elegir un canal",
+          "icon": "help_outline",
+          "benefits": [],
+          "target": "_self",
+          "rel": ""
+        },
+        {
+          "title": "¿Cómo se cotiza la consulta?",
+          "description": "Pide que te confirmen el costo de la valoración y qué incluye. Solicita por separado el presupuesto de representación y los gastos de terceros.",
+          "href": "/metodo",
+          "linkLabel": "Consultar el método",
+          "icon": "help_outline",
+          "benefits": [],
+          "target": "_self",
+          "rel": ""
         }
       ],
       "trustEyebrow": "Confianza práctica",

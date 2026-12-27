@@ -5,16 +5,16 @@
   "lang": "zh",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · 法律服务",
       "title": "国际企业在墨西哥落地",
       "summary": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。",
       "heroImageAlt": "驶抵墨西哥港口的集装箱船，象征国际企业落地",
       "intro": "Astra Legal 协助计划在墨西哥投资、用工、保护资产和运营的企业建立法律落地路径，重点是预防、当地协调和清晰文件。",
-      "asideTitle": "适用于涉及以下事项",
+      "asideTitle": "咨询前准备的材料",
       "asideItems": [
-        "进入墨西哥市场",
-        "政府协调",
-        "合同、许可与初始风险"
+        "项目简介和拟选地址。",
+        "股权结构及外国企业的持股比例。",
+        "租赁、经销或供货合同草案。"
       ],
       "cards": [
         {
@@ -57,95 +57,54 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "实用信任",
-      "trustTitle": "行动前先整理事项。",
-      "trustDescription": "每项服务都从背景、范围和负责任路径开始。只有在渠道和目标明确后才请求敏感信息。",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "清晰方法",
-          "description": "在建议行动前区分事实、文件、期限和风险。",
-          "benefits": [
-            "可验证判断"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "信息保护",
-          "description": "在确认范围和渠道前，初次联系保持一般信息。",
-          "benefits": [
-            "避免不必要附件"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "多语言支持",
-          "description": "初步沟通可根据事项以西班牙语、英语或中文准备。",
-          "benefits": [
-            "本地与国际背景"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "进入模块",
-      "moduleTitle": "从商业意图到可辩护运营。",
-      "moduleDescription": "落地路径按里程碑组织：架构、许可、合同、主管部门和文件控制，以降低运营摩擦。",
-      "moduleItems": [
-        {
-          "icon": "saved_search",
-          "title": "进入判断",
-          "description": "在选择路径前审查业务、合作方、投资、许可和义务。",
-          "benefits": [
-            "初始风险地图",
-            "里程碑优先级"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "account_tree",
-          "title": "当地协调",
-          "description": "通过清晰法律议程协调合同、主管部门和第三方。",
-          "benefits": [
-            "明确负责人",
-            "双语或三语跟进"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "受保护运营",
-          "description": "文件为审查、监管变化和管理层决策做好准备。",
-          "benefits": [
-            "文件控制",
-            "连续性计划"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "在决定路径前先分享背景。",
-      "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
+      "ctaTitle": "需要咨询您的情况吗？",
+      "ctaDescription": "预约时请询问咨询范围和费用。如收到通知，请在首次联系时说明日期。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "前往联系",
+      "searchTitle": "国际企业在墨西哥的落地服务",
+      "answer": "在墨西哥设立公司，先明确销售内容、经营地点和股东构成。Astra Legal 可协助审查外资持股安排、公司设立手续以及开业可能需要的许可。",
+      "stepsLabel": "如何准备咨询",
+      "stepList": "<ol><li>明确主营业务和经营地点。</li><li>比较不同的股东决策机制。</li><li>签约前确认需要办理的手续。</li></ol>",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=%E6%82%A8%E5%A5%BD%EF%BC%8CAstra%20Legal%E3%80%82%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%EF%BC%8C%E4%B8%BB%E9%A2%98%E6%98%AF%E4%BC%81%E4%B8%9A%E5%9C%A8%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%90%BD%E5%9C%B0%E3%80%82",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。",
+      "questionLabel": "常见问题",
+      "answers": [
+        {
+          "q": "这项服务也面向中国企业吗？",
+          "a": "是的。如果您的企业在中国经营，计划在墨西哥销售产品或设厂，请告知行业、拟落地城市以及您希望使用的咨询语言（西班牙语、英语或中文）。"
+        },
+        {
+          "q": "外国企业可以持股 100% 吗？",
+          "a": "很多行业允许外资全资持股。墨西哥《Ley de Inversión Extranjera》对部分行业设有准入限制、持股上限或审批要求，需先确认具体业务。"
+        },
+        {
+          "q": "应选择 S. de R.L. 还是 S.A.？",
+          "a": "有限责任公司（S. de R.L.）的出资以份额划分，股份公司（S.A.）的资本以股份划分。可比较引入新股东、转让权益和作出决策的规则。"
+        },
+        {
+          "q": "租仓库前要查什么？",
+          "a": "先说明房产用途。工厂、配送中心和办公室可能需要不同的许可，建议在投入资金前核查该地址是否适用。"
+        },
+        {
+          "q": "开业需要多少钱和多长时间？",
+          "a": "公司成立日期与实际开业日期可能不同。请按手续索取时间表，并要求分列专业服务费、公证费、政府规费及翻译费。"
+        }
+      ],
+      "references": "参考资料",
+      "sourceList": [
+        "《Ley de Inversión Extranjera》第 4 至 9 条",
+        "《Ley General de Sociedades Mercantiles》第 58、65 和 87 条"
+      ],
+      "moreTitle": "相关服务和指南",
+      "moreLink0": "商标注册",
+      "moreLink1": "专利申请",
+      "moreLink2": "China to Mexico · English",
+      "moreLink3": "中国企业进入墨西哥 · 中文",
+      "byline": "Astra Legal · 更新于 2026 年 12 月 27 日",
+      "attorneyLink": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
+      "notice": "本文仅供参考，不构成法律意见或结果保证。具体途径与期限取决于个案。"
     }
   }
 }

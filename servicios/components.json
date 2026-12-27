@@ -23,7 +23,7 @@
       "type": "container",
       "config": {
         "tag": "section",
-        "classes": "sectionBase",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
         "components": [
           "serviceIndexHeroContent"
         ]
@@ -38,7 +38,8 @@
         "components": [
           "serviceIndexEyebrow",
           "serviceIndexTitle",
-          "serviceIndexDescription"
+          "serviceIndexDescription",
+          "areasHeading"
         ]
       }
     },
@@ -59,7 +60,7 @@
       "config": {
         "tag": "h1",
         "text": "",
-        "classes": "sectionTitle ank-maxWidth-18ch"
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-900 ank-lineHeight-1_1 ank-fontSize-2rem ank-fontSize-md-3rem ank-maxWidth-26ch ank-overflowWrap-anywhere"
       }
     },
     {
@@ -219,6 +220,16 @@
         "target": "_blank",
         "rel": "noopener noreferrer",
         "classes": "primaryAction ank-color-bgColor ank-width-fitContent"
+      }
+    },
+    {
+      "id": "areasHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.directory",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
       }
     }
   ]

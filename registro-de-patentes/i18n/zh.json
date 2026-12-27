@@ -5,15 +5,15 @@
   "lang": "zh",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · 法律服务",
       "title": "专利申请",
       "summary": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。",
       "intro": "专利申请需要技术和法律协同。我们协助整理证据、定义范围并准备保护路径。",
-      "asideTitle": "适用于涉及以下事项",
+      "asideTitle": "咨询前准备的材料",
       "asideItems": [
-        "发明与实用新型",
-        "技术文件",
-        "保护策略"
+        "技术说明、附图及已有测试结果。",
+        "研发及此前公开披露的时间记录。",
+        "发明人名单及权利归属合同。"
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "实用信任",
-      "trustTitle": "行动前先整理事项。",
-      "trustDescription": "每项服务都从背景、范围和负责任路径开始。只有在渠道和目标明确后才请求敏感信息。",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "清晰方法",
-          "description": "在建议行动前区分事实、文件、期限和风险。",
-          "benefits": [
-            "可验证判断"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "信息保护",
-          "description": "在确认范围和渠道前，初次联系保持一般信息。",
-          "benefits": [
-            "避免不必要附件"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "多语言支持",
-          "description": "初步沟通可根据事项以西班牙语、英语或中文准备。",
-          "benefits": [
-            "本地与国际背景"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "技术法律模块",
-      "moduleTitle": "把发明转化为可保护档案。",
-      "moduleDescription": "专利需要把技术信息转化为包含范围、证据和跟进的法律路径。",
-      "moduleItems": [
-        {
-          "icon": "auto_awesome",
-          "title": "新颖性判断",
-          "description": "审查发明是否具有可区分且可应用的要素。",
-          "benefits": [
-            "初步可行性",
-            "保护类型"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "assignment",
-          "title": "技术文件",
-          "description": "整理说明、权利要求、附件和支持材料。",
-          "benefits": [
-            "版本控制",
-            "可辩护范围"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "autorenew",
-          "title": "主管机关跟进",
-          "description": "通过技术和法律团队协作处理补正要求。",
-          "benefits": [
-            "准备答复",
-            "申请状态"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "在决定路径前先分享背景。",
-      "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
+      "ctaTitle": "需要咨询您的情况吗？",
+      "ctaDescription": "预约时请询问咨询范围和费用。如收到通知，请在首次联系时说明日期。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "前往联系",
+      "searchTitle": "向墨西哥工业产权局（IMPI）申请专利",
+      "answer": "评估一项发明能否申请专利，需要分析其创新之处、解决技术问题的方式以及能否用于工业。Astra Legal 可协助检索现有技术，并与您共同准备向墨西哥工业产权局（Instituto Mexicano de la Propiedad Industrial，简称 IMPI）提交的申请材料。",
+      "stepsLabel": "如何准备咨询",
+      "stepList": "<ol><li>简述发明解决的问题，避免透露敏感细节。</li><li>记录此前的展示、销售或发表情况。</li><li>约定保密渠道，用于审阅设计和测试资料。</li></ol>",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=%E6%82%A8%E5%A5%BD%EF%BC%8CAstra%20Legal%E3%80%82%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%EF%BC%8C%E4%B8%BB%E9%A2%98%E6%98%AF%E4%B8%93%E5%88%A9%E7%94%B3%E8%AF%B7%E3%80%82",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。",
+      "questionLabel": "常见问题",
+      "answers": [
+        {
+          "q": "一个想法可以申请专利吗？",
+          "a": "只有笼统的想法还不够。评估专利申请需要具体的技术方案，并考虑新颖性、创造性和工业实用性。"
+        },
+        {
+          "q": "在展会上展示过的发明还能申请专利吗？",
+          "a": "此前公开可能影响新颖性，但存在例外。请记录日期、展示内容及哪些人可以接触这些信息，进一步公开前先核查。"
+        },
+        {
+          "q": "发明专利和实用新型有什么区别？",
+          "a": "若改进使物品或工具具有不同功能或实际优势，可以考虑实用新型。选择申请途径前，应将改进与现有技术进行比较。"
+        },
+        {
+          "q": "哪些错误会影响申请？",
+          "a": "说明书不完整可能让人难以理解发明的工作原理。界定保护范围的权利要求也应得到说明书的支持。"
+        },
+        {
+          "q": "在墨西哥申请专利需要多久？",
+          "a": "根据第 111 Bis 条，新申请自实质审查开始之日起，最长一年内作出决定。此前还有材料准备、形式审查和公开等阶段，因此总用时可能更长。"
+        },
+        {
+          "q": "需要考虑哪些费用？",
+          "a": "请了解技术检索、申请文件撰写、制图和 IMPI 规费，并确认报价是否包含答复官方通知、翻译及后续缴费。"
+        }
+      ],
+      "references": "参考资料",
+      "sourceList": [
+        "《Ley Federal de Protección a la Propiedad Industrial》第 48 至 52 条、第 58 至 60 条、第 94 条及第 110 至 112 条"
+      ],
+      "moreTitle": "相关服务和指南",
+      "moreLink0": "商标注册",
+      "moreLink1": "国际企业在墨西哥落地",
+      "byline": "Astra Legal · 更新于 2026 年 12 月 27 日",
+      "attorneyLink": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
+      "notice": "本文仅供参考，不构成法律意见或结果保证。具体途径与期限取决于个案。"
     }
   }
 }

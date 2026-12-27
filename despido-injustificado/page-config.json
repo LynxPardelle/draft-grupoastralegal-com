@@ -134,7 +134,7 @@
           },
           {
             "@id": "https://grupoastralegal.com/despido-injustificado#pagina",
-            "@type": "WebPage",
+            "@type": "FAQPage",
             "url": "https://grupoastralegal.com/despido-injustificado",
             "name": "Despido injustificado y conciliación laboral",
             "description": "¿Te despidieron? Identifica los documentos y las fechas que ayudan a revisar pagos pendientes, conciliación y opciones de reclamación laboral en México.",
@@ -147,7 +147,57 @@
             },
             "about": {
               "@id": "https://grupoastralegal.com/despido-injustificado#servicio"
-            }
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cuánto tiempo tengo para reclamar un despido?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El artículo 518 de la Ley Federal del Trabajo prevé dos meses para las acciones por separación, contados desde el día siguiente al despido. La solicitud de conciliación prevista en la ley suspende ese plazo. Pide que revisen las fechas de tu caso cuanto antes."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Tengo que ir a conciliación antes de demandar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Por regla general, la Ley Federal del Trabajo exige intentar la conciliación antes de acudir al tribunal. El artículo 685 Ter contempla excepciones. La autoridad competente depende de la actividad y de las circunstancias del caso."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué hago si me despidieron de palabra?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Anota la fecha, el lugar, quién te lo comunicó y las personas presentes. Conserva mensajes o avisos de cambio de turno y reúne los recibos de pago que tengas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo consultar si trabajé sin contrato escrito?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Para la consulta organiza comprobantes de pago, horarios, instrucciones y otras comunicaciones que ayuden a reconstruir cómo trabajabas y para quién."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo sé cuánto me corresponde?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Primero hay que separar salarios y prestaciones pendientes de una posible indemnización. Para estimarlos se revisan las fechas, el salario, los pagos recibidos y la causa de separación."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si ya firmé un documento al salir?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Conserva una copia e indica si fue una renuncia, un recibo o un convenio y ante quién lo firmaste. El texto y las circunstancias permiten valorar su alcance."
+                }
+              }
+            ]
           }
         ]
       }
@@ -221,7 +271,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/despido-injustificado?lang=en",
               "name": "Wrongful dismissal and labor claims",
               "description": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
@@ -234,7 +284,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/despido-injustificado?lang=en#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How long do I have to challenge a dismissal?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Article 518 of the Ley Federal del Trabajo allows two months for claims arising from termination, starting the day after dismissal. A statutory conciliation request pauses this period. Have your dates checked promptly."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Must I try conciliation before filing a lawsuit?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The Ley Federal del Trabajo generally requires a conciliation attempt before going to court. Article 685 Ter lists exceptions. The appropriate authority depends on the industry and circumstances."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if my employer dismissed me verbally?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Record when and where it happened, who informed you and who was present. Keep messages, shift change notices and any pay slips."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I ask for advice without a written contract?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Collect payment records, schedules, instructions and other communications that show how you worked and for whom."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How can I estimate what I’m owed?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Separate unpaid wages and benefits from possible compensation for dismissal. The estimate depends on dates, wages, past payments and the reason for termination."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if I signed a document when I left?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Keep a copy and explain whether you signed a resignation, receipt or agreement and who witnessed it. Its wording and the circumstances help establish its effect."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -307,7 +407,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/despido-injustificado?lang=zh",
               "name": "不当解雇与劳动索赔",
               "description": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
@@ -320,7 +420,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/despido-injustificado?lang=zh#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "被解雇后多久内可以主张权利？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "根据《Ley Federal del Trabajo》第 518 条，因解除劳动关系而主张权利的期限为两个月，自被解雇次日起算。依法提出调解申请会暂停该期限的计算。请尽快核查您的具体日期。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "起诉前必须先调解吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "根据《Ley Federal del Trabajo》，一般应在起诉前尝试调解。第 685 Ter 条规定了例外情形。主管机关取决于行业和个案情况。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "雇主只是口头解雇我，怎么办？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "记录日期、地点、通知人及在场人员。保留相关消息或调班通知，收集现有工资单。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "没有签书面合同也可以咨询吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以。请整理付款凭证、排班表、工作指令和其他沟通记录，以便说明您为谁工作以及如何工作。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "怎样估算应得的款项？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请分开计算拖欠的工资、福利和可能获得的赔偿。估算时需核查相关日期、工资、已付款项和离职原因。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "离职时已签过文件怎么办？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请保留副本，说明签署的是辞职书、收据还是协议，以及签署时谁在场。文件内容及签署情况有助于评估其效力。"
+                  }
+                }
+              ]
             }
           ]
         }

@@ -28,7 +28,10 @@
         "classes": "sectionBase ank-paddingBlock-46px ank-paddingBlock-md-76px",
         "components": [
           "heroGrid"
-        ]
+        ],
+        "styles": {
+          "paddingBlock": "clamp(28px, 4vw, 56px)"
+        }
       }
     },
     {
@@ -40,7 +43,10 @@
         "components": [
           "heroCopy",
           "heroPortraitCard"
-        ]
+        ],
+        "styles": {
+          "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 405px), 1fr))"
+        }
       }
     },
     {
@@ -54,8 +60,9 @@
           "heroEyebrow",
           "heroTitle",
           "heroDescription",
-          "heroQuote",
-          "heroActions"
+          "heroActions",
+          "heroSafety",
+          "isaiShortcut"
         ]
       }
     },
@@ -74,7 +81,7 @@
         "fetchPriority": "high",
         "styles": {
           "display": "block",
-          "width": "min(360px, 78vw)",
+          "width": "min(312px, 66vw)",
           "height": "auto",
           "maxWidth": "100%",
           "objectFit": "contain"
@@ -95,11 +102,15 @@
     {
       "id": "heroTitle",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.hero.subtitle",
+      "valueInstructions": "set:config.text,i18n,page.hero.searchTitle",
       "config": {
         "tag": "h1",
         "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_18rem ank-fontSize-md-1_32rem ank-fontWeight-800 ank-lineHeight-1_4 ank-maxWidth-48rem"
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-900 ank-lineHeight-1_1 ank-fontSize-2rem ank-fontSize-md-3rem ank-maxWidth-26ch ank-overflowWrap-anywhere",
+        "styles": {
+          "fontSize": "clamp(2rem, 3.5vw, 3.1rem)",
+          "letterSpacing": "-0.025em"
+        }
       }
     },
     {
@@ -129,6 +140,7 @@
         "tag": "div",
         "classes": "ank-display-flex ank-gap-12px ank-flexWrap-wrap",
         "components": [
+          "homeWhatsapp",
           "heroPrimary",
           "heroSecondary"
         ]
@@ -137,14 +149,14 @@
     {
       "id": "heroPrimary",
       "type": "link",
-      "eventInstructions": "trackEvent:cta_click,cta,hero_primary,location,hero",
+      "eventInstructions": "trackEvent:cta_click,cta,home_agenda,location,hero",
       "valueInstructions": "set:config.text,i18n,page.hero.primary;set:config.href,var,ctaTargets.calendlyUrl",
       "config": {
         "href": "#",
         "text": "",
         "target": "_blank",
         "rel": "noopener noreferrer",
-        "classes": "primaryAction ank-color-bgColor"
+        "classes": "secondaryAction ank-color-titleColor"
       }
     },
     {
@@ -155,7 +167,7 @@
       "config": {
         "href": "/servicios",
         "text": "",
-        "classes": "secondaryAction"
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
     },
     {
@@ -183,7 +195,7 @@
         "benefitTextClasses": "ank-color-secondaryTitleColor",
         "linkClasses": "cardLink",
         "imageContainerClasses": "ank-width-100per ank-borderRadius-8px ank-overflow-hidden ank-bg-bgColor",
-        "imageClasses": "ank-display-block ank-width-100per ank-height-auto ank-aspectRatio-4SLASH5 ank-objectFit-cover"
+        "imageClasses": "ank-display-block ank-width-100per ank-height-auto ank-aspectRatio-1SLASH1 ank-objectFit-cover"
       }
     },
     {
@@ -582,7 +594,8 @@
         "target": "_blank",
         "rel": "noopener noreferrer",
         "classes": "primaryAction ank-color-bgColor"
-      }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,home_agenda,location,end"
     },
     {
       "id": "homeContactWhatsapp",
@@ -594,7 +607,8 @@
         "target": "_blank",
         "rel": "noopener noreferrer",
         "classes": "secondaryAction"
-      }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,home_whatsapp,location,end"
     },
     {
       "id": "homeContactEmail",
@@ -604,6 +618,40 @@
         "href": "#",
         "text": "",
         "classes": "secondaryAction"
+      }
+    },
+    {
+      "id": "homeWhatsapp",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,home_whatsapp,location,homeWhatsapp",
+      "valueInstructions": "set:config.text,i18n,page.fast;set:config.href,var,ctaTargets.whatsappUrl",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "primaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "heroSafety",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.safe",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "isaiShortcut",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,isai_calculator,location,isaiShortcut",
+      "valueInstructions": "set:config.text,i18n,page.shortcut",
+      "config": {
+        "text": "",
+        "href": "/recuperacion-impuestos-inmobiliarios",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
     }
   ]

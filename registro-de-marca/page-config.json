@@ -134,7 +134,7 @@
           },
           {
             "@id": "https://grupoastralegal.com/registro-de-marca#pagina",
-            "@type": "WebPage",
+            "@type": "FAQPage",
             "url": "https://grupoastralegal.com/registro-de-marca",
             "name": "Registro de marca en México ante el IMPI",
             "description": "Revisa si tu nombre o logotipo tiene antecedentes, identifica la clase de productos o servicios y prepara tu solicitud de registro de marca ante el IMPI.",
@@ -147,7 +147,57 @@
             },
             "about": {
               "@id": "https://grupoastralegal.com/registro-de-marca#servicio"
-            }
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué diferencia hay entre registrar el nombre y el logotipo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Puedes solicitar la protección de la palabra, del diseño o de una combinación. Si el dibujo cambia con frecuencia, conviene evaluar por separado qué identifica de forma estable a tu negocio."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué es una clase de marca?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Es una categoría que agrupa productos o servicios. Vender café envasado y operar una cafetería son actividades distintas. Describir ambas ayuda a definir qué clases revisar."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Por qué podría negar el IMPI mi registro?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Un nombre que solo describe el producto o que se confunde con una marca anterior para productos similares puede enfrentar objeciones. La búsqueda previa ayuda a anticipar ese riesgo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué hago si ya solicité la marca en otro país?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Indica el país, la fecha de presentación y los productos incluidos. Revisaremos si es posible pedir en México que se reconozca la prioridad de esa primera solicitud."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánto tarda el registro de una marca?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Para una solicitud nueva sin requerimientos ni oposición, el artículo 229 Bis prevé hasta cinco meses desde la presentación para que el IMPI resuelva. El resultado puede ser favorable o negativo. Si surge una objeción, revisa el calendario del expediente."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué incluye el costo del trámite?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Solicita una cotización que distinga las tarifas del IMPI de los honorarios por búsqueda, presentación y seguimiento. Pregunta qué se cobraría si recibes una oposición o un requerimiento."
+                }
+              }
+            ]
           }
         ]
       }
@@ -221,7 +271,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/registro-de-marca?lang=en#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/registro-de-marca?lang=en",
               "name": "Trademark registration",
               "description": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
@@ -234,7 +284,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/registro-de-marca?lang=en#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How does registering a name differ from registering a logo?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "You may seek protection for words, a design or a combination. If your logo changes often, consider which elements consistently identify your business."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is a trademark class?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A class groups goods or services. Selling packaged coffee and running a café are distinct activities. Describing both helps identify the classes to review."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why might the IMPI refuse registration?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A name that merely describes a product or could be confused with an earlier mark for similar goods may face objections. A preliminary search helps assess that risk."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if I’ve already applied in another country?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Provide the country, filing date and goods covered. We will check whether you can claim priority in Mexico based on that first application."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How long does trademark registration take?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "For a new application without official requests or opposition, Article 229 Bis allows the IMPI up to five months from filing to decide. It may grant or refuse registration. If an objection arises, review the case timeline."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What costs should a quote include?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask for IMPI fees and professional charges for searching, filing and follow-up to be itemized separately. Check the additional cost of responding to opposition or an official request."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -307,7 +407,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/registro-de-marca?lang=zh#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/registro-de-marca?lang=zh",
               "name": "商标注册",
               "description": "为在墨西哥保护商业身份提供商标检索、申请和跟进。",
@@ -320,7 +420,57 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/registro-de-marca?lang=zh#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "注册名称和注册标志有何区别？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以申请保护文字、图形或二者的组合。如果图案经常更改，建议单独评估哪些元素能长期代表您的业务。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "什么是商标类别？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "商标类别用于对商品或服务进行分类。销售包装咖啡和经营咖啡馆属于不同业务，分别描述有助于确定要核查的类别。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "IMPI 为什么可能驳回商标申请？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "名称仅描述商品，或容易与类似商品的在先商标混淆，都可能引发审查意见。申请前检索有助于预判风险。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "已在其他国家申请商标怎么办？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请告知申请国家、提交日期及涵盖的商品。我们会核查能否在墨西哥主张首次申请的优先权。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "注册商标需要多久？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "根据第 229 Bis 条，未收到补正等要求且无人提出异议的新申请，IMPI 应在提交之日起最长五个月内作出决定，可能核准也可能驳回。如出现异议，请核查具体进度和期限。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "申请费用包括什么？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请索取分项报价，区分 IMPI 规费和检索、申请、跟进的专业服务费。另请确认处理异议或官方要求是否额外收费。"
+                  }
+                }
+              ]
             }
           ]
         }

@@ -134,7 +134,7 @@
           },
           {
             "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas#pagina",
-            "@type": "WebPage",
+            "@type": "FAQPage",
             "url": "https://grupoastralegal.com/soft-landing-empresas-chinas",
             "name": "Soft landing para empresas internacionales",
             "description": "Abre tu empresa en México con apoyo en constitución, registro fiscal y permisos. Consulta las etapas de entrada al país y prepara tu primera reunión.",
@@ -147,7 +147,49 @@
             },
             "about": {
               "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas#servicio"
-            }
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿El servicio también es para empresas de China?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Si tu empresa opera en China y planea vender o fabricar en México, indica el giro, la ciudad prevista y si prefieres preparar la consulta en español, inglés o chino."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puede una empresa extranjera tener el 100 % del capital?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "En muchas actividades es posible. La Ley de Inversión Extranjera prevé actividades reservadas, límites y supuestos de autorización. Primero hay que identificar el giro exacto."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Conviene una S. de R.L. o una S.A.?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La sociedad de responsabilidad limitada se organiza en partes sociales y la sociedad anónima en acciones. Compara las reglas para admitir socios, transferir la participación y tomar decisiones."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué debo revisar antes de rentar una bodega?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Describe el uso que tendrá el inmueble. Una planta de producción, un centro de distribución y una oficina pueden requerir permisos distintos. Conviene revisar el domicilio antes de comprometer la inversión."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánto cuesta y cuánto tarda la apertura?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Distingue la fecha de constitución de la fecha para iniciar operaciones. Pide un calendario por trámite y una cotización que separe honorarios, gastos notariales, derechos y traducciones."
+                }
+              }
+            ]
           }
         ]
       }
@@ -221,7 +263,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=en#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=en",
               "name": "Soft landing for international companies",
               "description": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
@@ -234,7 +276,49 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=en#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Do you also work with companies from China?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. If you operate in China and plan to sell or manufacture in Mexico, tell us your industry, proposed city and preferred consultation language (Spanish, English or Chinese)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can a foreign company own 100% of the business?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Many activities allow this. The Ley de Inversión Extranjera reserves certain activities, limits ownership in others and sometimes requires approval. The exact business activity matters."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Should I choose an S. de R.L. or an S.A.?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An S. de R.L. has membership interests and an S.A. has shares. Compare the rules for admitting owners, transferring interests and making decisions."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I check before leasing a warehouse?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Explain how you will use the property. Factories, distribution centers and offices may require different permits. Check the location before committing funds."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much will it cost and how long will it take to open?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Incorporation and the start of operations may have different dates. Ask for a timeline by procedure and a breakdown of professional fees, notarial costs, government charges and translations."
+                  }
+                }
+              ]
             }
           ]
         }
@@ -307,7 +391,7 @@
             },
             {
               "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh#pagina",
-              "@type": "WebPage",
+              "@type": "FAQPage",
               "url": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh",
               "name": "国际企业在墨西哥落地",
               "description": "我们帮助您的企业进入墨西哥。从公司设立、许可办理到落地筹备，我们全程负责，让您专注于运营和发展。",
@@ -320,7 +404,49 @@
               },
               "about": {
                 "@id": "https://grupoastralegal.com/soft-landing-empresas-chinas?lang=zh#servicio"
-              }
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "这项服务也面向中国企业吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "是的。如果您的企业在中国经营，计划在墨西哥销售产品或设厂，请告知行业、拟落地城市以及您希望使用的咨询语言（西班牙语、英语或中文）。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "外国企业可以持股 100% 吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "很多行业允许外资全资持股。墨西哥《Ley de Inversión Extranjera》对部分行业设有准入限制、持股上限或审批要求，需先确认具体业务。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "应选择 S. de R.L. 还是 S.A.？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "有限责任公司（S. de R.L.）的出资以份额划分，股份公司（S.A.）的资本以股份划分。可比较引入新股东、转让权益和作出决策的规则。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "租仓库前要查什么？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "先说明房产用途。工厂、配送中心和办公室可能需要不同的许可，建议在投入资金前核查该地址是否适用。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "开业需要多少钱和多长时间？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "公司成立日期与实际开业日期可能不同。请按手续索取时间表，并要求分列专业服务费、公证费、政府规费及翻译费。"
+                  }
+                }
+              ]
             }
           ]
         }
