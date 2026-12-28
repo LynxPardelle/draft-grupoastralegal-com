@@ -22,7 +22,7 @@
           "description": "Para empezar, comparte solo tu nombre, cómo contactarte y el tema general. Espera a confirmar el canal adecuado antes de enviar documentos sensibles.",
           "benefits": [
             "WhatsApp y Calendly aplican sus propias políticas y controles de privacidad.",
-            "Puedes usar la agenda sin aceptar GA4."
+            "Al abrir WhatsApp desde la calculadora, el enlace comparte con WhatsApp la ciudad, el año y el rango calculado. Puedes editar el mensaje antes de enviarlo."
           ],
           "href": "",
           "linkLabel": "",
