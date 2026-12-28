@@ -329,6 +329,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.secondaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction"
@@ -692,6 +693,7 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/defensa-fiscal-administrativa-amparo",
         "classes": "secondaryAction ank-color-titleColor"
       }
@@ -702,6 +704,7 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/casos-de-uso",
         "classes": "secondaryAction ank-color-titleColor"
       }
@@ -735,6 +738,7 @@
       "valueInstructions": "set:config.text,i18n,page.attorneyLink",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/quienes-somos",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }

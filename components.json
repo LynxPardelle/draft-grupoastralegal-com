@@ -48,6 +48,7 @@
       "eventInstructions": "trackEvent:nav_click,navigation,brand,href,/",
       "valueInstructions": "set:config.ariaLabel,varOr,brand.displayName,Astra Legal",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/",
         "text": "",
         "ariaLabel": "",
@@ -158,6 +159,7 @@
       "type": "link",
       "eventInstructions": "trackEvent:nav_click,navigation,event.eventData,href,event.eventData",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/",
         "text": "",
         "ariaLabel": "",
@@ -564,6 +566,7 @@
       "type": "link",
       "eventInstructions": "trackEvent:footer_link_click,navigation,event.eventData,href,event.eventData",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/",
         "text": "",
         "ariaLabel": "",

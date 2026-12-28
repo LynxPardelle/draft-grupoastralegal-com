@@ -466,6 +466,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.primaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction ank-width-fitContent"
@@ -622,6 +623,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.secondaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction"

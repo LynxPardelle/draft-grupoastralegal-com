@@ -16,7 +16,7 @@
     "updatedAt": "2026-12-27"
   },
   "seo": {
-    "robots": "noindex,nofollow",
+    "robots": "index,follow,max-image-preview:large",
     "canonical": {
       "es": "https://grupoastralegal.com/sucesiones-y-testamentos"
     },
