@@ -45,7 +45,17 @@ test('campaign main return target reuses the sticky-header clearance of its sect
   const clearance = combos.astraChinaSection.join(' ').match(/\bank-scrollMarginTop-\S+/)?.[0];
   assert.ok(clearance, 'campaign sections must define their sticky-header clearance');
   assert.ok(combos.astraChinaMain.join(' ').split(/\s+/).includes(clearance), 'the main anchor must retain that clearance so the mobile header does not cover its title');
-  assert.equal(component('astraChinaBrandLink').config.href, `#${component('astraChinaMain').config.id}`);
+  assert.equal(component('astraChinaSkip').config.href, `#${component('astraChinaMain').config.id}`);
+});
+
+test('QA-022 sends the campaign logo to the clean home page in each language', () => {
+  const brand = component('astraChinaBrandLink');
+  assert.equal(brand.config.href, '/');
+  assert.equal(brand.config.preserveLanguageQueryParam, false);
+  assert.equal(brand.valueInstructions, 'set:config.ariaLabel,i18n,page.nav.homeAria');
+  for (const locale of ['en', 'es', 'zh']) {
+    assert.match(read(`soft-landing-china/i18n/${locale}.json`).dictionary.page.nav.homeAria, /Astra Legal/);
+  }
 });
 
 test('campaign media dimensions beat the shared intrinsic-image selector', () => {

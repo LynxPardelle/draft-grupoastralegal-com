@@ -85,8 +85,10 @@ test('QA-002 keeps the superseding Recupera ISAI claims qualified', () => {
   const page = readJson('recuperacion-impuestos-inmobiliarios/i18n/es.json').dictionary.page;
   const pageConfig = readJson('recuperacion-impuestos-inmobiliarios/page-config.json');
 
-  assert.match(page.intro, /plazos vigentes/);
-  assert.match(page.intro, /estimación general, no una garantía/i);
+  assert.match(page.title, /Podrías recuperar hasta \$700,000 pesos/);
+  assert.match(page.legalNote, /fecha de pago.*cálculo aplicado.*plazos vigentes/);
+  assert.match(page.notice, /no constituye asesoría legal individual/);
+  assert.ok(page.facts.some(([key, value]) => key === 'Resultado' && value === 'Sujeto a resolución judicial'));
   assert.equal(page.calculator.disclaimer, 'Estimación general con base en tu ciudad y el valor declarado. El monto final depende de tu caso específico.');
   assert.ok(pageConfig.structuredData.entries[0]['@graph'].some(node => node['@type'] === 'Service'));
 });
@@ -275,251 +277,140 @@ test('QA-014 allows the approved www production alias', () => {
   assert.deepEqual(site.aliases, ['www.grupoastralegal.com']);
 });
 
-test('QA-018 implements the explicit, uncapped Recupera ISAI calculator contract', () => {
-  const payload = readJson('recuperacion-impuestos-inmobiliarios/components.json');
-  const scope = componentById(payload, 'calculatorScope');
-  const propertyInput = componentById(payload, 'calculatorPropertyValue');
-  const cityInput = componentById(payload, 'calculatorCity');
-  const yearInput = componentById(payload, 'calculatorPurchaseYear');
-  const calculateButton = componentById(payload, 'calculatorSubmit');
-  const result = componentById(payload, 'calculatorResult');
-  const resetButton = componentById(payload, 'calculatorReset');
-  const whatsapp = componentById(payload, 'calculatorContactLink');
+const isai = 'recuperacion-impuestos-inmobiliarios';
+const isaiPage = locale => readJson(isai + '/i18n/' + locale + '.json').dictionary.page;
 
-  assert.equal(scope.type, 'interaction-scope');
-  assert.equal(scope.config.scopeId, 'isaiCalculator');
-  assert.equal(scope.config.tag, 'form');
-  assert.deepEqual(scope.config.initialValues, {
-    cityRateCode: 8,
-    propertyValue: null,
-    propertyValueSlider: null,
-    purchaseYear: null,
-    hasCalculated: false,
-  });
-  assert.equal(scope.config.autoSubmit, undefined);
-  assert.match(scope.config.submitEventInstructions, /setScopeValue:hasCalculated,event\.eventData\.valid/);
-  assert.equal(scope.config.submitEventInstructions, 'setScopeValue:hasCalculated,event.eventData.valid;focusElementById:propertyValue,event.eventData.fields.propertyValue.valid,false;focusElementById:purchaseYear-option-0,event.eventData.fields.propertyValue.valid,true,event.eventData.fields.purchaseYear.valid,false;focusElementById:isai-calculator-result,event.eventData.valid,true');
-
-  assert.equal(cityInput.config.controlType, 'button-group');
-  assert.equal(cityInput.config.fieldId, 'cityRateCode');
-  assert.equal(cityInput.config.multiple, false);
-  assert.deepEqual(cityInput.config.options, { source: 'i18n', path: 'page.calculator.cityOptions' });
-  assert.deepEqual(readJson('recuperacion-impuestos-inmobiliarios/i18n/es.json').dictionary.page.calculator.cityOptions.map(({ value }) => value), [8, 3, -3]);
-  assert.match(cityInput.eventInstructions, /setScopeValue:hasCalculated,false/);
-
-  assert.equal(propertyInput.config.controlType, 'number');
-  assert.equal(propertyInput.config.value, null);
-  assert.equal(propertyInput.config.min, 1000000);
-  assert.equal(propertyInput.config.max, undefined);
-  assert.equal(propertyInput.config.required, true);
-  assert.match(propertyInput.eventInstructions, /setScopeValue:hasCalculated,false/);
-
-  assert.equal(yearInput.config.controlType, 'button-group');
-  assert.equal(yearInput.config.fieldId, 'purchaseYear');
-  assert.equal(yearInput.config.multiple, false);
-  assert.deepEqual(yearInput.config.options, { source: 'i18n', path: 'page.calculator.yearOptions' });
-  assert.deepEqual(readJson('recuperacion-impuestos-inmobiliarios/i18n/es.json').dictionary.page.calculator.yearOptions.map(({ value }) => value), [2021, 2022, 2023, 2024]);
-  for (const locale of ['es', 'en', 'zh']) {
-    const rules = readJson(`recuperacion-impuestos-inmobiliarios/i18n/${locale}.json`).dictionary.page.calculator.yearValidation;
-    assert.ok(rules.some((rule) => rule.type === 'pattern' && rule.value === '^(2021|2022|2023|2024)$'), `${locale} supported years`);
-  }
-  assert.match(yearInput.eventInstructions, /setScopeValue:hasCalculated,false/);
-  assert.equal(payload.components.some(({ config }) => config?.controlType === 'select'), false);
-
-  const calculatorCombos = readJson('recuperacion-impuestos-inmobiliarios/angora-combos.json').combos;
-  for (const combo of ['calculatorChoice', 'calculatorNumberInput', 'calculatorPrimaryAction', 'calculatorSecondaryAction']) {
-    assert.match(calculatorCombos[combo].join(' '), /ank-outlineFocus-/, combo);
+test('QA-025 rounds both CDMX estimates before choosing the initial fee from their midpoint', () => {
+  const payload = readJson(isai + '/components.json');
+  const byId = id => componentById(payload, id);
+  const scope = byId('calculatorScope').config;
+  const definitions = Object.fromEntries(scope.computations.map(item => [item.resultId, item]));
+  // The scope can only read fields. Copy both rounded endpoints before evaluating the midpoint.
+  for (const [field, result] of [['roundedLow', 'recoveryMin'], ['roundedHigh', 'recoveryMax']]) {
+    assert.ok(scope.submitEventInstructions.includes('setScopeValue:' + field + ',event.eventData.computed.' + result));
   }
 
-  assert.equal(calculateButton.config.type, 'submit');
-  assert.match(calculateButton.valueInstructions, /page\.calculator\.action/);
-  assert.equal(result.condition, 'all:scopeEq,meta.submitted,true;all:scopeEq,meta.valid,true;all:scopeEq,values.hasCalculated,true');
-  assert.equal(result.config.role, 'status');
-  assert.equal(result.config.ariaLive, 'polite');
-  assert.equal(result.config.tabindex, -1);
-  assert.equal(result.config.id, 'isai-calculator-result');
-  assert.match(resetButton.eventInstructions, /resetScope/);
-  assert.match(resetButton.eventInstructions, /focusElementById:propertyValue/);
-  assert.match(whatsapp.valueInstructions, /i18n,page\.writeTo/);
-  const destination = new URL(readJson('variables.json').variables.ctaTargets.whatsappUrl);
-  for (const lang of ['es', 'en', 'zh']) {
-    const target = new URL(readJson(`recuperacion-impuestos-inmobiliarios/i18n/${lang}.json`).dictionary.page.writeTo);
-    assert.equal(target.origin + target.pathname, destination.origin + destination.pathname);
-    assert.deepEqual([...target.searchParams.keys()], ['text']);
-    assert.doesNotMatch(target.searchParams.get('text'), /[0-9]|propertyValue|purchaseYear/);
-  }
-
-  const definitions = Object.fromEntries(scope.config.computations.map((item) => [item.resultId, item]));
-  const assertFormula = (cityRateCode, propertyValue, recoveryMin, recoveryMax) => {
-    const values = { cityRateCode, propertyValue };
-    assert.equal(evaluateComputation(definitions.recoveryMin, values), recoveryMin);
-    assert.equal(evaluateComputation(definitions.recoveryMax, values), recoveryMax);
-  };
-  assertFormula(8, 1000000, 80000, 90000);
-  assertFormula(8, 5000000, 400000, 450000);
-  assertFormula(3, 5000000, 150000, 250000);
-  assertFormula(-3, 8000000, 240000, 400000);
-  assertFormula(8, 1234567, 98765, 111111);
-  assertFormula(8, 10000000, 800000, 900000);
-
-  for (const id of ['calculatorRangeMinValue', 'calculatorRangeMaxValue', 'calculatorInvestmentLowValue', 'calculatorInvestmentMidLowValue', 'calculatorInvestmentMidHighValue', 'calculatorInvestmentHighValue']) {
-    const cell = componentById(payload, id);
-    assert.equal(cell.type, 'generic-cell', id);
-    assert.deepEqual({
-      format: cell.config.format,
-      currency: cell.config.currency,
-      currencyDisplay: cell.config.currencyDisplay,
-      maximumFractionDigits: cell.config.maximumFractionDigits,
-      showCurrencyCode: cell.config.showCurrencyCode,
-    }, {
-      format: 'currency',
-      currency: 'MXN',
-      currencyDisplay: 'narrowSymbol',
-      maximumFractionDigits: 0,
-      showCurrencyCode: true,
-    }, id);
-  }
-
-  assert.deepEqual([
-    [componentById(payload, 'calculatorInvestmentLowValue').condition, componentById(payload, 'calculatorInvestmentLowValue').config.value],
-    [componentById(payload, 'calculatorInvestmentMidLowValue').condition, componentById(payload, 'calculatorInvestmentMidLowValue').config.value],
-    [componentById(payload, 'calculatorInvestmentMidHighValue').condition, componentById(payload, 'calculatorInvestmentMidHighValue').config.value],
-    [componentById(payload, 'calculatorInvestmentHighValue').condition, componentById(payload, 'calculatorInvestmentHighValue').config.value],
-  ], [
-    ['all:scopeLt,computed.recoveryMin,185000', 12500],
-    ['all:scopeGte,computed.recoveryMin,185000;all:scopeLt,computed.recoveryMin,200000', 15000],
-    ['all:scopeGte,computed.recoveryMin,200000;all:scopeLt,computed.recoveryMin,250000', 20000],
-    ['all:scopeGte,computed.recoveryMin,250000', 25000],
+  const fees = ['Low', 'MidLow', 'MidHigh', 'High'].map(tier => byId('calculatorInvestment' + tier + 'Value'));
+  assert.deepEqual(fees.map(({condition, config}) => [condition, config.value]), [
+    ['all:scopeLt,computed.midpoint,185000', 12500],
+    ['all:scopeGte,computed.midpoint,185000;all:scopeLt,computed.midpoint,200000', 15000],
+    ['all:scopeGte,computed.midpoint,200000;all:scopeLt,computed.midpoint,250000', 20000],
+    ['all:scopeGte,computed.midpoint,250000', 25000],
   ]);
 
-  const calculatorText = [
-    'recuperacion-impuestos-inmobiliarios/components.json',
-    'recuperacion-impuestos-inmobiliarios/page-config.json',
-    'recuperacion-impuestos-inmobiliarios/variables.json',
-    'recuperacion-impuestos-inmobiliarios/i18n/es.json',
-    'recuperacion-impuestos-inmobiliarios/i18n/en.json',
-    'recuperacion-impuestos-inmobiliarios/i18n/zh.json',
-  ].map(readText).join('\n');
-  assert.equal(/700,000|\bISR\b|fixed 8%|8% fijo|net gain|ganancia neta|success fee|honorarios de éxito|litigation duration|duración del litigio/i.test(calculatorText), false);
+  // Exercise both limits, manual values, half-thousand rounding, and both sides of every fee boundary.
+  for (const [propertyValue, expectedLow, expectedHigh, expectedMidpoint, expectedFee] of [
+    [1000000, 80000, 90000, 85000, 12500],
+    [1006250, 81000, 91000, 86000, 12500],
+    [1234567, 99000, 111000, 105000, 12500],
+    [2172222, 174000, 195000, 184500, 12500],
+    [2172223, 174000, 196000, 185000, 15000],
+    [2349999, 188000, 211000, 199500, 15000],
+    [2350000, 188000, 212000, 200000, 20000],
+    [2938888, 235000, 264000, 249500, 20000],
+    [2938889, 235000, 265000, 250000, 25000],
+    [5000000, 400000, 450000, 425000, 25000],
+    [20000000, 1600000, 1800000, 1700000, 25000],
+  ]) {
+    const roundedLow = evaluateComputation(definitions.recoveryMin, { propertyValue });
+    const roundedHigh = evaluateComputation(definitions.recoveryMax, { propertyValue });
+    const midpoint = evaluateComputation(definitions.midpoint, { roundedLow, roundedHigh });
+    assert.deepEqual([roundedLow, roundedHigh, midpoint], [expectedLow, expectedHigh, expectedMidpoint], String(propertyValue));
+    const visible = fees.filter(({condition}) => condition.split(';').every(rule => {
+      const [comparison, , limit] = rule.split(',');
+      return comparison === 'all:scopeLt' ? midpoint < Number(limit) : midpoint >= Number(limit);
+    }));
+    assert.deepEqual(visible.map(item => item.config.value), [expectedFee], String(propertyValue));
+  }
+
+  const low = byId('calculatorRangeMinValue');
+  const high = byId('calculatorRangeMaxValue');
+  assert.match(low.valueInstructions, /set:config\.value,scope,computed\.recoveryMin/);
+  assert.match(high.valueInstructions, /set:config\.value,scope,computed\.recoveryMax/);
+  for (const {id, type, config} of [low, high, ...fees]) {
+    assert.equal(type, 'generic-cell', id);
+    assert.equal(config.format, 'currency', id);
+    assert.equal(config.currency, 'MXN', id);
+    assert.equal(config.currencyDisplay, 'narrowSymbol', id);
+    assert.equal(config.maximumFractionDigits, 0, id);
+    assert.equal(config.showCurrencyCode, fees.some(item => item.id === id), id);
+  }
 });
 
-const isaiPreviewDescriptions = {
-  es: 'Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.',
-  en: 'Bought a home in Mexico City, Los Cabos or Tulum? Estimate a possible ISAI refund and check which records a lawyer needs to review your acquisition tax.',
-  zh: '在墨西哥买房后，可以申请退还不动产购置税（ISAI）吗？选择购房城市、房价和年份，无需注册即可查看参考估算。了解墨西哥城 2024 年税率表的相关裁判，以及为何洛斯卡沃斯和图卢姆的交易需要分别核查当地规定。估算结果不代表一定能退税，还需结合缴款证明、公证费用明细及适用期限进行评估。',
-};
-
-test('QA-019 uses the approved calculator copy, validation, SEO, and destinations in all locales', () => {
-  const expected = {
-    es: {
-      eyebrow: 'Calculadora de Recupera ISAI',
-      title: 'Estima cuánto podrías recuperar',
-      description: 'Tres preguntas. Sin registrarte, sin compromiso.',
-      cityLabel: '¿Dónde compraste tu propiedad?',
-      propertyLabel: '¿Cuál fue el valor de la propiedad al comprarla?',
-      yearLabel: '¿En qué año compraste la propiedad?',
-      action: 'Ver resultado',
-      resultTitle: 'Podrías tener derecho a recuperar entre',
-      investmentLabel: 'Inversión inicial',
-      disclaimer: 'Estimación general con base en tu ciudad y el valor declarado. El monto final depende de tu caso específico.',
-      resultCta: 'Hablar por WhatsApp con Astra Legal',
-      reset: 'Calcular de nuevo',
-      heroTitle: 'Explora si puedes recuperar el ISAI que pagaste de más',
-      heroSummary: 'Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.',
-      ctaDescription: 'Revisamos tu caso y los plazos aplicables para confirmar si existe una vía de recuperación.',
-      calendlyLabel: 'Agenda una valoración inicial',
-      contactLabel: 'Ver opciones de contacto',
-      propertyRequired: 'Ingresa el valor de la propiedad.',
-      propertyMinimum: 'Ingresa un valor de al menos $1,000,000 MXN.',
-      yearRequired: 'Selecciona el año de compra.',
-      seoTitle: 'Devolución de ISAI en CDMX, Los Cabos y Tulum | Astra Legal',
-    },
-    en: {
-      eyebrow: 'Recupera ISAI calculator',
-      title: 'Estimate how much you could recover',
-      description: 'Three questions. No registration, no obligation.',
-      cityLabel: 'Where did you purchase your property?',
-      propertyLabel: "What was the property's purchase value?",
-      yearLabel: 'In what year did you purchase the property?',
-      action: 'View result',
-      resultTitle: 'You may be entitled to recover between',
-      investmentLabel: 'Initial investment',
-      disclaimer: 'General estimate based on your city and the value provided. The final amount depends on your specific case.',
-      resultCta: 'Chat with Astra Legal on WhatsApp',
-      reset: 'Calculate again',
-      heroTitle: 'Explore whether you could recover overpaid ISAI',
-      heroSummary: 'If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.',
-      ctaDescription: 'We review your case and the applicable time limits to confirm whether a recovery path exists.',
-      calendlyLabel: 'Schedule an initial assessment',
-      contactLabel: 'View contact options',
-      propertyRequired: "Enter the property's purchase value.",
-      propertyMinimum: 'Enter a value of at least $1,000,000 MXN.',
-      yearRequired: 'Select the purchase year.',
-      seoTitle: 'ISAI refunds on home purchases in Mexico | Astra Legal',
-    },
-    zh: {
-      eyebrow: 'Recupera ISAI 计算器',
-      title: '估算您可能追回的金额',
-      description: '三个问题。无需注册，无任何承诺。',
-      cityLabel: '您的房产购买于哪里？',
-      propertyLabel: '购买房产时的价格是多少？',
-      yearLabel: '您在哪一年购买了该房产？',
-      action: '查看结果',
-      resultTitle: '您可能有权追回',
-      investmentLabel: '前期投入',
-      disclaimer: '此为根据城市和申报房产价值得出的一般估算。最终金额取决于您的具体情况。',
-      resultCta: '通过 WhatsApp 联系 Astra Legal',
-      reset: '重新计算',
-      heroTitle: '了解您是否可以追回多缴的 ISAI',
-      heroSummary: '如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。',
-      ctaDescription: '我们会审查您的具体情况和适用时限，以确认是否存在可行的追回途径。',
-      calendlyLabel: '预约初步评估',
-      contactLabel: '查看联系方式',
-      propertyRequired: '请输入房产购买价格。',
-      propertyMinimum: '请输入至少 $1,000,000 MXN 的金额。',
-      yearRequired: '请选择购买年份。',
-      seoTitle: '墨西哥购房 ISAI 退税估算｜墨西哥城、洛斯卡沃斯与图卢姆购房税款核查 | Astra Legal',
-    },
-  };
-  const pageConfig = readJson('recuperacion-impuestos-inmobiliarios/page-config.json');
-  for (const [locale, copy] of Object.entries(expected)) {
-    const page = readJson(`recuperacion-impuestos-inmobiliarios/i18n/${locale}.json`).dictionary.page;
-    assert.deepEqual({
-      eyebrow: page.calculator.eyebrow,
-      title: page.calculator.title,
-      description: page.calculator.description,
-      cityLabel: page.calculator.cityLabel,
-      propertyLabel: page.calculator.propertyLabel,
-      yearLabel: page.calculator.yearLabel,
-      action: page.calculator.action,
-      resultTitle: page.calculator.resultTitle,
-      investmentLabel: page.calculator.investmentLabel,
-      disclaimer: page.calculator.disclaimer,
-      resultCta: page.calculator.resultCta,
-      reset: page.calculator.reset,
-      heroTitle: page.title,
-      heroSummary: page.summary,
-      ctaDescription: page.ctaDescription,
-      calendlyLabel: page.primaryLabel,
-      contactLabel: page.secondaryLabel,
-      propertyRequired: page.calculator.errors.propertyRequired,
-      propertyMinimum: page.calculator.errors.propertyMinimum,
-      yearRequired: page.calculator.errors.yearRequired,
-      seoTitle: pageConfig.seo.title[locale],
-    }, copy, locale);
-    assert.equal(page.calculator.propertyPlaceholder, locale === 'es' ? 'Ej. 5,000,000' : locale === 'en' ? 'E.g. 5,000,000' : '例如 5,000,000', locale);
-    assert.deepEqual(page.calculator.propertyValidation.map(({ message }) => message), [copy.propertyRequired, copy.propertyMinimum], `${locale} visible property errors`);
-    assert.equal(page.calculator.yearValidation.every(({ message }) => message === copy.yearRequired), true, `${locale} visible year errors`);
-    assert.equal(pageConfig.seo.description[locale], isaiPreviewDescriptions[locale], locale);
-    assert.equal(pageConfig.seo.openGraph.title[locale], copy.seoTitle, locale);
-    assert.equal(pageConfig.seo.openGraph.description[locale], isaiPreviewDescriptions[locale], locale);
-    assert.equal(pageConfig.seo.twitter.title[locale], copy.seoTitle, locale);
-    assert.equal(pageConfig.seo.twitter.description[locale], isaiPreviewDescriptions[locale], locale);
+test('QA-025 links the estimate to the firm without forwarding form values to analytics', () => {
+  const {components} = readJson(isai + '/components.json');
+  const link = components.find(({id}) => id === 'calculatorContactLink');
+  assert.equal(link.type, 'link');
+  assert.equal(link.config.target, '_blank');
+  assert.match(link.config.rel, /\bnoopener\b/);
+  assert.match(link.config.rel, /\bnoreferrer\b/);
+  assert.match(link.valueInstructions, /set:config\.href,i18nParams,page\.writeTo,year,eval:config\.year,low,eval:config\.low,high,eval:config\.high/);
+  assert.match(link.valueInstructions, /set:config\.year,scope,values\.purchaseYear/);
+  assert.match(link.valueInstructions, /set:config\.low,scope,computed\.recoveryMin/);
+  assert.match(link.valueInstructions, /set:config\.high,scope,computed\.recoveryMax/);
+  const contact = readJson('variables.json').variables;
+  assert.equal(contact.ctaTargets.whatsappUrl, contact.contact.whatsappUrl);
+  assert.equal(contact.ctaTargets.calendlyUrl, contact.contact.calendlyUrl);
+  const destination = new URL(contact.ctaTargets.whatsappUrl);
+  for (const locale of ['es', 'en', 'zh']) {
+    const {writeTo, chat} = isaiPage(locale);
+    const general = new URL(chat);
+    assert.equal(general.origin + general.pathname, destination.origin + destination.pathname, locale);
+    assert.deepEqual([...general.searchParams.keys()], ['text']);
+    assert.doesNotMatch(general.searchParams.get('text'), /[0-9]|\{\{|propertyValue|purchaseYear/);
+    assert.deepEqual(writeTo.match(/\{\{\w+\}\}/g), ['{{year}}', '{{low}}', '{{high}}'], locale);
+    const target = new URL(writeTo.replace('{{year}}', '2023').replace('{{low}}', '400000').replace('{{high}}', '450000'));
+    assert.equal(target.origin + target.pathname, destination.origin + destination.pathname, locale);
+    assert.deepEqual([...target.searchParams.keys()], ['text']);
+    assert.match(target.searchParams.get('text'), /2023.*400000.*450000/, locale);
+    assert.doesNotMatch(target.searchParams.get('text'), /propertyValue|purchaseYear|5000000/i);
   }
-  assert.ok(pageConfig.structuredData.entries[0]['@graph'].some(node => node['@type'] === 'Service'));
-  const sharedVariables = readJson('variables.json').variables;
-  assert.equal(sharedVariables.ctaTargets.whatsappUrl, sharedVariables.contact.whatsappUrl);
-  assert.equal(sharedVariables.ctaTargets.calendlyUrl, sharedVariables.contact.calendlyUrl);
+  for (const {id, config, eventInstructions} of components) {
+    for (const instructions of [eventInstructions, config?.submitEventInstructions]) {
+      for (const command of (instructions ?? '').split(';').filter(entry => entry.startsWith('track'))) {
+        assert.doesNotMatch(command, /eventData|values\.|computed\.|\.href|propertyValue|purchaseYear|roundedLow|roundedHigh|wa\.me/i, id);
+      }
+    }
+  }
+});
+
+test('QA-025 and QA-026 keep the CDMX offer, legal route, FAQ and previews consistent in every language', () => {
+  const {seo, structuredData} = readJson(isai + '/page-config.json');
+  const expected = {
+    es: [/Ciudad de México/, /Podrías/, /amparo/i, /7 (?:a|y) 9 meses/],
+    en: [/Mexico City/, /could/i, /amparo/i, /7 to 9 months/],
+    zh: [/墨西哥城/, /可能/, /宪法权利保护诉讼/, /7 至 9 个月/],
+  };
+  for (const [locale, [city, conditional, remedy, duration]] of Object.entries(expected)) {
+    const page = isaiPage(locale);
+    const {calculator, faq} = page;
+    assert.match(page.title, conditional, locale);
+    assert.match(page.title, /700,000/, locale);
+    assert.match(page.city, city);
+    assert.match(calculator.location, city);
+    assert.match(calculator.facts[0][1], remedy);
+    assert.match(calculator.facts[1][1], duration);
+    assert.match(page.steps[1].join(' '), remedy);
+    assert.match(page.facts[0][1], remedy);
+    assert.equal(faq.items.length, 6);
+    assert.match(faq.items[1].content, duration);
+    assert.match(faq.items.at(-1).content, city);
+    assert.deepEqual(faq.items.map(item => item.id), [1, 2, 3, 4, 5, 6].map(n => 'isai-faq-' + n));
+    const graph = (structuredData.entriesByLanguage?.[locale] ?? structuredData.entries)[0]['@graph'];
+    assert.ok(graph.some(node => node['@type'] === 'Service'), locale);
+    const questions = graph.find(node => node['@type'] === 'FAQPage').mainEntity;
+    assert.deepEqual(questions.map(q => [q.name, q.acceptedAnswer.text]), faq.items.map(q => [q.title, q.content]), locale);
+    assert.match(seo.title[locale], /ISAI/);
+    for (const preview of [seo.openGraph, seo.twitter]) {
+      assert.equal(preview.title[locale], seo.title[locale]);
+      assert.equal(preview.description[locale], seo.description[locale]);
+    }
+    assert.doesNotMatch(JSON.stringify([page, seo.title[locale], seo.description[locale], graph]),
+      /juicio de nulidad|tribunal de justicia administrativa|annulment|Los Cabos|Tulum|洛斯卡沃斯|图卢姆|\bISR\b|Fotografía profesional aquí/i, locale);
+  }
+  const es = isaiPage('es').calculator;
+  assert.equal(es.title, 'Estima cuánto podrías recuperar');
+  assert.deepEqual(es.facts[0], ['Vía legal', 'Juicio de Amparo (Juzgados de Distrito y Tribunales Colegiados de CDMX)']);
 });
 
 test('QA-020 and QA-021 expose only the exact fixed-language campaign routes', () => {
@@ -658,9 +549,11 @@ test('QA-020 and QA-021 retain complete EN/ZH reference content and contact pari
   assert.equal(dictionaries.zh.process.title, '流程透明，进度可控');
   assert.equal(dictionaries.zh.attorney.name, 'José Luis Ortega Ochoa 律师');
   assert.equal(dictionaries.zh.contact.title, '准备以稳健的方式，将您的业务带入墨西哥市场？');
-  // The approved copy hash excludes only the new visual presentation fields.
+  // Preserve the approved campaign text independently of the new home link and ship image.
   const referenceCopy = (page) => {
     const copy = structuredClone(page);
+    delete copy.nav.homeAria;
+    delete copy.shipImageAlt;
     delete copy.presentation;
     delete copy.hero.titleHtml;
     copy.process.items.forEach((item) => { delete item.classes; });
@@ -706,8 +599,20 @@ test('landing baselines ignore platform line endings but still detect content ch
   assert.notEqual(baselineHash('first\nsecond\n'), baselineHash('first\nchanged\n'));
 });
 
-test('QA-020 and QA-021 are linked only from the international service, with fixed language and original artwork', () => {
+test('QA-024 directs service links to the campaign main anchor and keeps the original language selectors', () => {
   const newPaths = ['/soft-landing-china/eng', '/soft-landing-china/zh'];
+  const destination = newPaths[0] + '#astra-china-main';
+  const menus = readJson('variables.json').variables.navMenus;
+  for (const menu of [menus.servicesMenu, menus.mobileMenu, menus.footerServices]) {
+    const item = menu.find(entry => entry.id === 'soft-landing-china');
+    assert.equal(item.href, destination);
+    assert.equal(item.value, destination);
+  }
+  for (const page of ['registro-de-marca', 'registro-de-patentes', 'propiedad-intelectual', 'quienes-somos']) {
+    const links = readJson(`${page}/components.json`).components.filter(c => c.config.href === destination);
+    assert.equal(links.length, 1, page);
+    assert.equal(links[0].config.preserveLanguageQueryParam, false, page);
+  }
   const existingSurfaceFiles = [
     'components.json',
     'variables.json',
@@ -721,7 +626,8 @@ test('QA-020 and QA-021 are linked only from the international service, with fix
       .filter((path) => existsSync(new URL(`../${path}`, import.meta.url))),
   ];
   for (const path of existingSurfaceFiles) {
-    const content = readText(path);
+    const content = readText(path).replaceAll(JSON.stringify(destination), '""');
+    assert.equal(content.includes('"/soft-landing-empresas-chinas"'), false, path);
     for (const campaignPath of newPaths) {
       const allow = path === 'soft-landing-empresas-chinas/components.json';
       assert.equal(content.includes(campaignPath), allow, path);
@@ -769,7 +675,7 @@ test('PASS1 page-scoped selected and emphasis colors meet WCAG AA', () => {
   const calculatorCombos = readJson('recuperacion-impuestos-inmobiliarios/angora-combos.json').combos;
   const campaignCombos = readJson('soft-landing-china/angora-combos.json').combos;
   const pairs = [
-    ['selected city', literalComboColorPair(calculatorCombos.calculatorChoiceActive), { foreground: '#231B16', background: '#E6AE01' }],
+    ['calculator WhatsApp', literalComboColorPair(calculatorCombos.calculatorPrimaryAction), { foreground: '#FFFFFF', background: '#3E6350' }],
     ['active language', literalComboColorPair(campaignCombos.astraChinaLanguageLinkActive), { foreground: '#FBF8F2', background: '#231B16' }],
     ['hero primary', literalComboColorPair(campaignCombos.astraChinaPrimaryAction), { foreground: '#FBF8F2', background: '#231B16' }],
     ['process banner', literalComboColorPair(campaignCombos.astraChinaProcessBanner), { foreground: '#231B16', background: '#F7EFDD' }],

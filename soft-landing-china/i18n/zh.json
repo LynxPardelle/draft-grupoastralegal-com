@@ -5,7 +5,9 @@
   "lang": "zh",
   "dictionary": {
     "page": {
+      "shipImageAlt": "驶抵墨西哥港口的集装箱船，象征国际企业落地",
       "nav": {
+        "homeAria": "Astra Legal 首页",
         "skip": "跳至专题页面内容",
         "brandAria": "Astra Legal 中国—墨西哥企业落地服务",
         "services": "服务项目",

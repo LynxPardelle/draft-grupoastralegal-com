@@ -100,7 +100,7 @@ test('Internal links override the default nofollow relationship', () => {
   const publicPaths = new Set(pages.map(route => route.path));
   for (const prefix of ['', ...pages.map(route => route.pageId + '/')]) {
     for (const {id, type, config} of read(prefix + 'components').components) {
-      if (type !== 'link' || !publicPaths.has(config?.href)) continue;
+      if (type !== 'link' || !publicPaths.has(config?.href?.split('#')[0])) continue;
       assert.equal(config.rel, 'noopener noreferrer', prefix + id);
     }
   }
@@ -118,8 +118,13 @@ test('The five Spanish guides and six articles are linked from established pages
     const components = read(id + '/components').components;
     for (const {config:{href} = {}} of components) {
       if (!href?.startsWith('/')) continue;
-      assert.ok(allPaths.has(href), id + ' -> ' + href);
-      visit(site.routes.find(r => r.path === href).pageId);
+      const [path, fragment] = href.split('#');
+      assert.ok(allPaths.has(path), id + ' -> ' + href);
+      const target = site.routes.find(r => r.path === path).pageId;
+      if (fragment) {
+        assert.ok(read(target + '/components').components.some(c => c.config?.id === fragment), href);
+      }
+      visit(target);
     }
   };
   for (const route of pages.filter(r => !r.language)) visit(route.pageId);

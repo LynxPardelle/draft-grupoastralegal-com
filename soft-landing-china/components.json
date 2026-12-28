@@ -45,10 +45,12 @@
     {
       "id": "astraChinaBrandLink",
       "type": "link",
-      "valueInstructions": "set:config.ariaLabel,i18n,page.nav.brandAria",
+      "valueInstructions": "set:config.ariaLabel,i18n,page.nav.homeAria",
       "config": {
         "id": "astra-china-brand-link",
-        "href": "#astra-china-main",
+        "href": "/",
+        "rel": "noopener noreferrer",
+        "preserveLanguageQueryParam": false,
         "ariaLabel": "",
         "classes": "astraChinaBrand",
         "components": [
@@ -196,6 +198,7 @@
         "classes": "astraChinaMain",
         "components": [
           "astraChinaHero",
+          "astraChinaShip",
           "astraChinaAudience",
           "astraChinaServices",
           "astraChinaProcess",
@@ -395,6 +398,41 @@
         "tag": "span",
         "text": "",
         "classes": "astraChinaSealSubtitle"
+      }
+    },
+    {
+      "id": "astraChinaShip",
+      "type": "container",
+      "config": {
+        "id": "astra-china-ship",
+        "tag": "section",
+        "classes": "ank-width-100per",
+        "components": [
+          "astraChinaShipImage"
+        ]
+      }
+    },
+    {
+      "id": "astraChinaShipImage",
+      "type": "media",
+      "valueInstructions": "set:config.src,var,astraChinaAssets.shipImageUrl;set:config.alt,i18n,page.shipImageAlt",
+      "config": {
+        "id": "astra-china-ship-image",
+        "tag": "image",
+        "src": "",
+        "alt": "",
+        "width": 1152,
+        "height": 648,
+        "loading": "lazy",
+        "decoding": "async",
+        "styles": {
+          "display": "block",
+          "width": "100%",
+          "height": "auto",
+          "maxHeight": "max(480px, 36vw)",
+          "objectFit": "cover",
+          "objectPosition": "center 64%"
+        }
       }
     },
     {

@@ -576,7 +576,8 @@
       "config": {
         "text": "",
         "rel": "noopener noreferrer",
-        "href": "/soft-landing-empresas-chinas",
+        "href": "/soft-landing-china/eng#astra-china-main",
+        "preserveLanguageQueryParam": false,
         "classes": "secondaryAction ank-color-titleColor"
       }
     },

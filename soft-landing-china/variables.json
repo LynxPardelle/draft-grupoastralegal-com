@@ -4,6 +4,7 @@
   "domain": "grupoastralegal.com",
   "variables": {
     "astraChinaAssets": {
+      "shipImageUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-empresas-chinas/hero-images/international-soft-landing-optimized.webp",
       "logoUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-legal-wordmark-384.webp",
       "attorneyPortraitUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
       "wechatQrUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/wechat-qr.jpeg",

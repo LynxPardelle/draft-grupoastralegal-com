@@ -5,69 +5,20 @@
   "lang": "es",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal | Recupera ISAI",
-      "title": "Explora si puedes recuperar el ISAI que pagaste de más",
-      "summary": "Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.",
-      "intro": "Revisamos tu contrato de compraventa, el pago de ISAI y los plazos vigentes para confirmar si existe una vía clara. El cálculo es una estimación general, no una garantía.",
-      "asideTitle": "Documentos para la valoración",
-      "asideItems": [
-        "Escritura de adquisición o contrato de compraventa.",
-        "Comprobante del ISAI con fecha e importe.",
-        "Desglose de la notaría y avalúo, si lo tienes."
-      ],
-      "cards": [
-        {
-          "icon": "saved_search",
-          "title": "Evaluamos tu caso",
-          "description": "Revisamos tu contrato, el pago de ISAI y los plazos vigentes para confirmar si procede la devolución.",
-          "benefits": [
-            "Contrato y comprobantes",
-            "Plazos aplicables"
-          ]
-        },
-        {
-          "icon": "assignment",
-          "title": "Presentamos la estrategia legal",
-          "description": "Si tu caso procede, iniciamos el trámite ante la autoridad correspondiente con el expediente documentado.",
-          "benefits": [
-            "Ruta jurídica clara",
-            "Expediente completo"
-          ]
-        },
-        {
-          "icon": "account_balance_wallet",
-          "title": "Damos seguimiento",
-          "description": "Acompañamos el procedimiento hasta su resolución y te mantenemos informado en cada etapa.",
-          "benefits": [
-            "Seguimiento continuo",
-            "Comunicación clara"
-          ]
-        }
-      ],
+      "brand": "Recuperación de ISAI",
+      "nav": "Calcular mi caso",
+      "city": "Ciudad de México",
+      "title": "Podrías recuperar hasta $700,000 pesos del impuesto que pagaste al comprar tu casa",
+      "lead": "El Impuesto sobre Adquisición de Inmuebles (ISAI) se calculó, en muchos casos, sobre un valor o una tasa que no correspondía. La ley contempla un mecanismo formal para solicitar su devolución.",
+      "cta": "Calcular cuánto podrían devolverme →",
+      "free": "Evaluación de tu caso, sin costo",
       "calculator": {
-        "eyebrow": "Calculadora de Recupera ISAI",
+        "eyebrow": "Calculadora",
         "title": "Estima cuánto podrías recuperar",
-        "description": "Tres preguntas. Sin registrarte, sin compromiso.",
-        "cityLabel": "¿Dónde compraste tu propiedad?",
-        "cityOptions": [
-          {
-            "value": 8,
-            "label": "Ciudad de México"
-          },
-          {
-            "value": 3,
-            "label": "Los Cabos"
-          },
-          {
-            "value": -3,
-            "label": "Tulum"
-          }
-        ],
+        "description": "Dos preguntas. Sin registrarte, sin compromiso.",
+        "location": "Esta calculadora aplica actualmente para propiedades ubicadas en Ciudad de México.",
+        "step1": "Paso 1 de 2",
         "propertyLabel": "¿Cuál fue el valor de la propiedad al comprarla?",
-        "propertyPlaceholder": "Ej. 5,000,000",
-        "sliderLabel": "Desliza para elegir el valor de la propiedad en pesos mexicanos",
-        "sliderHint": "Desliza o escribe el precio exacto. Puedes escribir importes mayores a $20 millones.",
-        "sliderOutOfScale": "El importe escrito supera la escala del deslizador; calcularemos con el valor exacto que ingresaste.",
         "propertyValidation": [
           {
             "type": "required",
@@ -76,103 +27,147 @@
           {
             "type": "min",
             "value": 1000000,
-            "message": "Ingresa un valor de al menos $1,000,000 MXN."
+            "message": "El valor mínimo es de $1,000,000 MXN."
+          },
+          {
+            "type": "max",
+            "value": 20000000,
+            "message": "El valor máximo es de $20,000,000 MXN."
           }
         ],
+        "sliderLabel": "Ajustar el valor de la propiedad en pesos mexicanos",
+        "next": "Continuar →",
+        "step2": "Paso 2 de 2",
         "yearLabel": "¿En qué año compraste la propiedad?",
         "yearOptions": [
           {
-            "value": 2021,
-            "label": "2021"
-          },
-          {
-            "value": 2022,
-            "label": "2022"
+            "value": 2024,
+            "label": "2024"
           },
           {
             "value": 2023,
             "label": "2023"
           },
           {
-            "value": 2024,
-            "label": "2024"
-          }
-        ],
-        "yearValidation": [
-          {
-            "type": "required",
-            "message": "Selecciona el año de compra."
+            "value": 2022,
+            "label": "2022"
           },
           {
-            "type": "pattern",
-            "value": "^(2021|2022|2023|2024)$",
-            "message": "Selecciona el año de compra."
+            "value": 2021,
+            "label": "2021"
           }
         ],
-        "errors": {
-          "propertyRequired": "Ingresa el valor de la propiedad.",
-          "propertyMinimum": "Ingresa un valor de al menos $1,000,000 MXN.",
-          "yearRequired": "Selecciona el año de compra."
-        },
-        "action": "Ver resultado",
+        "back": "← Atrás",
+        "action": "Ver resultado →",
+        "seal": "Evaluación preliminar",
         "resultTitle": "Podrías tener derecho a recuperar entre",
-        "resultMinLabel": "Desde",
-        "resultMaxLabel": "Hasta",
-        "investmentLabel": "Inversión inicial",
+        "and": "y",
         "disclaimer": "Estimación general con base en tu ciudad y el valor declarado. El monto final depende de tu caso específico.",
+        "investmentLabel": "Inversión inicial",
+        "facts": [
+          [
+            "Vía legal",
+            "Juicio de Amparo (Juzgados de Distrito y Tribunales Colegiados de CDMX)"
+          ],
+          [
+            "Duración estimada",
+            "7 a 9 meses"
+          ],
+          [
+            "Evaluación de tu caso",
+            "Sin costo"
+          ]
+        ],
+        "fees": "Más un porcentaje del monto de lo recuperado por concepto de honorarios, que se pagan hasta el éxito del juicio.",
+        "honesty": "Es un proceso legal formal, técnico y no inmediato. Si tu caso no procede, te lo decimos en la evaluación gratuita y no avanzamos ni te cobramos nada.",
         "resultCta": "Hablar por WhatsApp con Astra Legal",
         "reset": "Calcular de nuevo"
       },
-      "ctaTitle": "¿Quieres revisar tu caso?",
-      "ctaDescription": "Revisamos tu caso y los plazos aplicables para confirmar si existe una vía de recuperación.",
-      "primaryLabel": "Agenda una valoración inicial",
-      "secondaryLabel": "Ver opciones de contacto",
-      "searchTitle": "¿Puedo recuperar el ISAI que pagué al comprar mi casa?",
-      "answer": "Para saber si puedes solicitar la devolución del Impuesto sobre Adquisición de Inmuebles (ISAI), hay que revisar dónde y cuándo pagaste y cómo se calculó el impuesto. La calculadora de Astra Legal ofrece una estimación para compras en Ciudad de México, Los Cabos y Tulum.",
-      "stepsLabel": "Cómo preparar tu consulta",
-      "stepList": "<ol><li>Ubica el lugar de la compra y la fecha de pago del impuesto.</li><li>Identifica el ISAI dentro del desglose de gastos de la notaría.</li><li>Solicita una revisión del cálculo y de los plazos vigentes.</li></ol>",
-      "calcNote": "La calculadora admite compras de 2021 a 2024 desde un millón de pesos. Si tu compra queda fuera de esos filtros, pide una revisión directa.",
+      "process": "Proceso",
+      "processTitle": "Así de simple, de tu lado",
+      "processLead": "Lo técnico lo llevamos nosotros. Esto es lo que te toca a ti.",
+      "steps": [
+        [
+          "Evaluamos tu caso",
+          "Revisamos tu contrato de compraventa, el pago de ISAI realizado y el plazo vigente para solicitar la devolución. Sin costo."
+        ],
+        [
+          "Presentamos el juicio de amparo",
+          "Si tu caso procede, integramos el expediente y presentamos la demanda de amparo ante el órgano jurisdiccional competente."
+        ],
+        [
+          "Damos seguimiento",
+          "Acompañamos el proceso hasta la sentencia, con actualizaciones claras en cada etapa. 7 a 9 meses en promedio."
+        ]
+      ],
+      "legal": "Transparencia",
+      "legalTitle": "Esto no es un fraude fiscal. Es un derecho que la ley ya contempla.",
+      "legalBody": "El ISAI tiene reglas específicas sobre cómo se calcula. Si el impuesto que pagaste no corresponde a tu operación, revisamos si puedes solicitar su devolución por la vía del amparo.",
+      "legalNote": "La viabilidad del juicio depende de la fecha de pago, el cálculo aplicado y los plazos vigentes.",
+      "facts": [
+        [
+          "Base legal",
+          "Juicio de amparo"
+        ],
+        [
+          "Instancia",
+          "Juzgados de Distrito y Tribunales Colegiados de CDMX"
+        ],
+        [
+          "Resultado",
+          "Sujeto a resolución judicial"
+        ],
+        [
+          "Ciudad de aplicación",
+          "Ciudad de México"
+        ]
+      ],
+      "team": "Sobre el equipo",
+      "teamTitle": "Una estrategia legal desarrollada específicamente para este problema",
+      "teamBody": "Astra Legal desarrolló esta estrategia al identificar que miles de personas que compraron propiedad en Ciudad de México pagaron ISAI sobre bases que no correspondían a su operación. Es un análisis que ni notarías ni inmobiliarias suelen revisar, porque no es su función. Es la nuestra.",
+      "faq": {
+        "eyebrow": "Preguntas frecuentes",
+        "title": "Antes de escribirnos",
+        "items": [
+          {
+            "id": "isai-faq-1",
+            "title": "¿Cuánto cuesta el servicio?",
+            "content": "La inversión inicial va de $12,500 a $25,000 MXN, según el monto estimado a recuperar, más un porcentaje del monto recuperado por concepto de honorarios de éxito, que se paga únicamente al ganar el juicio. Confirmamos el monto exacto en la evaluación gratuita."
+          },
+          {
+            "id": "isai-faq-2",
+            "title": "¿Cuánto tarda el proceso?",
+            "content": "Estimamos entre 7 y 9 meses desde que contratas el servicio hasta la sentencia. La duración del juicio de amparo depende del caso y de los tiempos del juzgado."
+          },
+          {
+            "id": "isai-faq-3",
+            "title": "¿Por qué toma tanto tiempo?",
+            "content": "Porque es un proceso judicial con etapas definidas por ley, y ese tiempo no se puede acelerar artificialmente sin arriesgar el resultado. Es precisamente por lo técnico de este proceso que se necesita una estrategia legal desarrollada para este tipo de casos."
+          },
+          {
+            "id": "isai-faq-4",
+            "title": "¿Qué pasa si mi caso no procede?",
+            "content": "Te lo decimos desde la primera evaluación, sin costo. No avanzamos ni te cobramos si no hay una vía clara."
+          },
+          {
+            "id": "isai-faq-5",
+            "title": "¿Aplica si compré hace varios años?",
+            "content": "Depende del plazo vigente en cada caso — por eso el año de compra es parte de la evaluación inicial."
+          },
+          {
+            "id": "isai-faq-6",
+            "title": "¿Aplica si compré fuera de Ciudad de México?",
+            "content": "Por el momento, esta calculadora y la estrategia que presentamos aquí solo cubren propiedades en Ciudad de México."
+          }
+        ]
+      },
+      "finalTitle": "¿Compraste una propiedad en Ciudad de México?",
+      "finalLead": "Podrían deberte dinero. Calcula tu caso y habla con nosotros antes de que se venza el plazo.",
+      "notice": "© 2026 Astra Legal. Contenido informativo, no constituye asesoría legal individual.",
       "whats": "Escribir por WhatsApp",
-      "book": "Agendar valoración",
-      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20revisi%C3%B3n%20del%20ISAI.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
-      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
-      "questionLabel": "Preguntas frecuentes",
-      "answers": [
-        {
-          "q": "¿El ISAI es lo mismo que el predial?",
-          "a": "Son conceptos distintos. Para esta revisión interesa el impuesto por adquirir el inmueble. Si solo tienes el total de gastos de escrituración, solicita a la notaría el desglose y la constancia de pago."
-        },
-        {
-          "q": "¿Qué resolvió la Suprema Corte sobre el ISAI en CDMX?",
-          "a": "En el registro 2032742, la Corte concluyó que la tarifa del artículo 113 del Código Fiscal capitalino vigente en 2024 vulneró la proporcionalidad tributaria. Ese criterio por sí solo no genera una devolución automática."
-        },
-        {
-          "q": "¿Aplica el mismo criterio en Los Cabos o Tulum?",
-          "a": "El criterio citado analiza la tarifa de Ciudad de México para 2024. En Los Cabos y Tulum se debe revisar la regulación local del año correspondiente y el cálculo que se aplicó a la compra."
-        },
-        {
-          "q": "¿Cuánto tiempo tengo para solicitar una revisión?",
-          "a": "Consulta cuanto antes. El lugar, la fecha de pago, las notificaciones y la vía disponible determinan qué plazo se debe revisar. Elegir un año en la calculadora no confirma que siga abierto."
-        },
-        {
-          "q": "¿Cómo se revisa una compra en CDMX de 2024?",
-          "a": "Ejemplo hipotético. Una persona compró un departamento en 2024 y solo conoce el total pagado a la notaría. Primero habría que identificar el importe del ISAI y después comparar la base, la tarifa y el recibo para valorar si existe una vía vigente."
-        },
-        {
-          "q": "¿Qué hago si mi año de compra o el importe no aparece?",
-          "a": "Pide una valoración directa con la ciudad y el año de compra. Los límites de la calculadora solo delimitan la estimación. Evita elegir un año distinto o modificar el precio para obtener un resultado."
-        }
-      ],
-      "references": "Fuentes para consultar",
-      "sourceList": [
-        "Suprema Corte de Justicia de la Nación, registro 2032742 sobre la tarifa de CDMX de 2024"
-      ],
-      "moreTitle": "Servicios y guías relacionados",
-      "moreLink0": "Escudo vs SAT y Secretarías de Gobierno",
-      "moreLink1": "Protección patrimonial, matrimonio y divorcio",
-      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
-      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
-      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+      "headline": "Podrías recuperar <em class=\"ank-color-HASHAD0218\">hasta $700,000 pesos</em> del impuesto que pagaste al comprar tu casa",
+      "chat": "https://wa.me/5213319937983?text=Hola%20Astra%20Legal%2C%20quiero%20saber%20si%20puedo%20recuperar%20el%20ISAI%20que%20pagu%C3%A9.",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20hice%20el%20c%C3%A1lculo%20de%20ISAI%20en%20la%20p%C3%A1gina.%20Compr%C3%A9%20en%20Ciudad%20de%20M%C3%A9xico%20en%20{{year}}%20y%20el%20resultado%20fue%20entre%20%24{{low}}%20y%20%24{{high}}.%20Quiero%20saber%20si%20mi%20caso%20procede."
     }
   }
 }

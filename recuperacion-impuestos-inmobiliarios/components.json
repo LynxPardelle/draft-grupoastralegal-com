@@ -4,77 +4,236 @@
   "pageId": "recuperacion-impuestos-inmobiliarios",
   "components": [
     {
-      "id": "contentPage",
+      "id": "isaiHeader",
       "type": "container",
       "config": {
-        "id": "main-content",
-        "tag": "main",
-        "tabindex": -1,
-        "classes": "ank-width-100per ank-overflowX-hidden",
+        "tag": "header",
+        "classes": "isaiPage",
         "components": [
-          "detailHero",
-          "calculatorSection",
-          "detailBody",
-          "readerArea",
-          "detailCta"
-        ]
+          "isaiHeaderInner"
+        ],
+        "styles": {
+          "backgroundColor": "#FAF6EE",
+          "color": "#221B14",
+          "fontWeight": "400"
+        }
       }
     },
     {
-      "id": "detailHero",
-      "type": "container",
-      "config": {
-        "tag": "section",
-        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
-        "components": [
-          "detailHeroContent"
-        ]
-      }
-    },
-    {
-      "id": "detailHeroContent",
+      "id": "isaiHeaderInner",
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "sectionContent",
+        "classes": "isaiWrap isaiTop",
         "components": [
-          "detailEyebrow",
-          "detailTitle",
-          "detailSummary",
-          "calcScope",
-          "firstActions",
-          "safeStart"
+          "isaiHome",
+          "isaiNavActions"
+        ],
+        "styles": {
+          "paddingBlock": "18px"
+        }
+      }
+    },
+    {
+      "id": "isaiHome",
+      "type": "link",
+      "config": {
+        "href": "/",
+        "rel": "noopener noreferrer",
+        "classes": "isaiBrand ank-color-HASH221B14",
+        "components": [
+          "isaiMark",
+          "isaiName"
         ]
       }
     },
     {
-      "id": "detailEyebrow",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.eyebrow",
+      "id": "isaiMark",
+      "type": "media",
+      "valueInstructions": "set:config.src,var,brand.headerIconUrl",
       "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "sectionEyebrow"
+        "tag": "image",
+        "src": "",
+        "alt": "",
+        "width": 42,
+        "height": 42,
+        "classes": "ank-width-42px ank-height-42px ank-objectFit-contain",
+        "loading": "eager",
+        "decoding": "async",
+        "styles": {
+          "backgroundColor": "#221B14",
+          "borderRadius": "50%",
+          "objectFit": "contain"
+        }
       }
     },
     {
-      "id": "detailTitle",
+      "id": "isaiBrandName",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.searchTitle",
+      "config": {
+        "tag": "span",
+        "text": "Astra Legal",
+        "classes": "isaiBrandNameText"
+      }
+    },
+    {
+      "id": "isaiBrandSub",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.brand",
+      "config": {
+        "tag": "span",
+        "text": "",
+        "classes": "ank-color-HASH6E5E50 ank-fontSize-0_72rem"
+      }
+    },
+    {
+      "id": "isaiName",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column",
+        "components": [
+          "isaiBrandName",
+          "isaiBrandSub"
+        ]
+      }
+    },
+    {
+      "id": "isaiNavButton",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.nav",
+      "config": {
+        "text": "",
+        "href": "#calculadora",
+        "classes": "isaiNav ank-color-HASHFFFEFB",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "isaiNavActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-gap-12px ank-alignItems-center",
+        "components": [
+          "languageMenu",
+          "isaiNavButton"
+        ]
+      }
+    },
+    {
+      "id": "contentPage",
+      "type": "container",
+      "config": {
+        "tag": "main",
+        "classes": "isaiPage",
+        "components": [
+          "hero",
+          "calculatorSection",
+          "process",
+          "legal",
+          "team",
+          "questions",
+          "final"
+        ],
+        "id": "main-content",
+        "tabindex": -1,
+        "styles": {
+          "backgroundColor": "#FAF6EE",
+          "color": "#221B14",
+          "fontWeight": "400"
+        }
+      }
+    },
+    {
+      "id": "isaiHeroLabel",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.city",
+      "config": {
+        "tag": "span",
+        "text": "",
+        "classes": "isaiCity ank-bg-HASHFBEFC7 ank-color-HASH805A00 ank-textTransform-uppercase ank-letterSpacing-0_08em ank-marginBottom-22px"
+      }
+    },
+    {
+      "id": "isaiHeadline",
+      "type": "text",
+      "valueInstructions": "set:config.html,i18n,page.headline",
       "config": {
         "tag": "h1",
-        "text": "",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-900 ank-lineHeight-1_1 ank-fontSize-2rem ank-fontSize-md-3rem ank-maxWidth-26ch ank-overflowWrap-anywhere"
+        "html": "",
+        "classes": "isaiTitle",
+        "styles": {
+          "textWrap": "balance"
+        }
       }
     },
     {
-      "id": "detailSummary",
+      "id": "isaiLead",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answer",
+      "valueInstructions": "set:config.text,i18n,page.lead",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "sectionSubtitle"
+        "classes": "isaiLead"
+      }
+    },
+    {
+      "id": "isaiHeroLink",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.cta",
+      "config": {
+        "text": "",
+        "href": "#calculadora",
+        "classes": "isaiButton ank-color-HASHFFFEFB",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "isaiFree",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.free",
+      "config": {
+        "tag": "span",
+        "text": "",
+        "classes": "isaiFine"
+      }
+    },
+    {
+      "id": "isaiActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-alignItems-center ank-flexWrap-wrap ank-gap-14px",
+        "components": [
+          "isaiHeroLink",
+          "isaiFree"
+        ]
+      }
+    },
+    {
+      "id": "isaiCityPill",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.city",
+      "config": {
+        "tag": "span",
+        "text": "",
+        "classes": "isaiCity ank-border-1px__solid__HASHE8DFC9 ank-color-HASH4A4038 ank-marginTop-34px"
+      }
+    },
+    {
+      "id": "hero",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "isaiWrap isaiRegion",
+        "components": [
+          "isaiHeroLabel",
+          "isaiHeadline",
+          "isaiLead",
+          "isaiActions",
+          "isaiCityPill"
+        ]
       }
     },
     {
@@ -82,8 +241,70 @@
       "type": "container",
       "config": {
         "tag": "section",
-        "classes": "calculatorSection",
+        "classes": "isaiDark isaiRegion",
         "components": [
+          "calculatorWrap"
+        ],
+        "id": "calculadora"
+      }
+    },
+    {
+      "id": "calculatorEyebrow",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.eyebrow",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiLightLabel",
+        "styles": {
+          "color": "#FAF6EE"
+        }
+      }
+    },
+    {
+      "id": "calculatorTitle",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.title",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "isaiLightTitle",
+        "styles": {
+          "color": "#FAF6EE"
+        }
+      }
+    },
+    {
+      "id": "calculatorDescription",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.description",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiLightText"
+      }
+    },
+    {
+      "id": "calculatorHeader",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiSectionHeading",
+        "components": [
+          "calculatorEyebrow",
+          "calculatorTitle",
+          "calculatorDescription"
+        ]
+      }
+    },
+    {
+      "id": "calculatorWrap",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiWrap",
+        "components": [
+          "calculatorHeader",
           "calculatorScope"
         ]
       }
@@ -98,40 +319,45 @@
         "noValidate": true,
         "classes": "calculatorCard",
         "initialValues": {
-          "cityRateCode": 8,
-          "propertyValue": null,
-          "propertyValueSlider": null,
-          "purchaseYear": null,
-          "hasCalculated": false
+          "propertyValue": 5000000,
+          "propertyValueSlider": 5000000,
+          "purchaseYear": 2024,
+          "step": 1,
+          "roundedLow": 0,
+          "roundedHigh": 0
         },
         "computations": [
           {
             "resultId": "recoveryMin",
             "initial": {
               "source": "field",
-              "fieldId": "cityRateCode"
+              "fieldId": "propertyValue"
             },
             "steps": [
               {
-                "op": "abs"
+                "op": "multiply",
+                "value": {
+                  "source": "literal",
+                  "value": 0.08
+                }
               },
               {
                 "op": "divide",
                 "value": {
                   "source": "literal",
-                  "value": 100
-                }
-              },
-              {
-                "op": "multiply",
-                "value": {
-                  "source": "field",
-                  "fieldId": "propertyValue"
+                  "value": 1000
                 }
               },
               {
                 "op": "round",
                 "precision": 0
+              },
+              {
+                "op": "multiply",
+                "value": {
+                  "source": "literal",
+                  "value": 1000
+                }
               }
             ]
           },
@@ -139,150 +365,142 @@
             "resultId": "recoveryMax",
             "initial": {
               "source": "field",
-              "fieldId": "cityRateCode"
+              "fieldId": "propertyValue"
             },
             "steps": [
               {
-                "op": "abs"
+                "op": "multiply",
+                "value": {
+                  "source": "literal",
+                  "value": 0.09
+                }
               },
               {
                 "op": "divide",
                 "value": {
                   "source": "literal",
-                  "value": 5
-                }
-              },
-              {
-                "op": "ceil"
-              },
-              {
-                "op": "multiply",
-                "value": {
-                  "source": "literal",
-                  "value": 0.04
-                }
-              },
-              {
-                "op": "add",
-                "value": {
-                  "source": "literal",
-                  "value": 0.01
-                }
-              },
-              {
-                "op": "multiply",
-                "value": {
-                  "source": "field",
-                  "fieldId": "propertyValue"
+                  "value": 1000
                 }
               },
               {
                 "op": "round",
                 "precision": 0
+              },
+              {
+                "op": "multiply",
+                "value": {
+                  "source": "literal",
+                  "value": 1000
+                }
+              }
+            ]
+          },
+          {
+            "resultId": "midpoint",
+            "initial": {
+              "source": "field",
+              "fieldId": "roundedLow"
+            },
+            "steps": [
+              {
+                "op": "add",
+                "value": {
+                  "source": "field",
+                  "fieldId": "roundedHigh"
+                }
+              },
+              {
+                "op": "divide",
+                "value": {
+                  "source": "literal",
+                  "value": 2
+                }
               }
             ]
           }
         ],
-        "submitEventInstructions": "setScopeValue:hasCalculated,event.eventData.valid;focusElementById:propertyValue,event.eventData.fields.propertyValue.valid,false;focusElementById:purchaseYear-option-0,event.eventData.fields.propertyValue.valid,true,event.eventData.fields.purchaseYear.valid,false;focusElementById:isai-calculator-result,event.eventData.valid,true",
+        "submitEventInstructions": "setScopeValue:roundedLow,event.eventData.computed.recoveryMin;setScopeValue:roundedHigh,event.eventData.computed.recoveryMax;setScopeValue:step,2,event.eventData.valid,true,event.eventData.values.step,1;setScopeValue:step,3,event.eventData.valid,true,event.eventData.values.step,2;focusElementById:propertyValue,event.eventData.valid,false;focusElementById:isai-year-step,event.eventData.valid,true,event.eventData.values.step,1;focusElementById:isai-calculator-result,event.eventData.valid,true,event.eventData.values.step,2",
         "components": [
-          "calculatorAccent",
-          "calculatorHeader",
-          "calculatorCity",
+          "progress",
+          "calculatorLocation",
           "calculatorPriceQuestion",
-          "calculatorPurchaseYear",
-          "calculatorSubmit",
+          "calculatorYearQuestion",
           "calculatorResult"
         ]
       }
     },
     {
-      "id": "calculatorAccent",
+      "id": "filled1",
       "type": "container",
+      "condition": "all:scopeGt,values.step,1",
       "config": {
         "tag": "div",
-        "classes": "calculatorAccent",
+        "classes": "isaiProgressDot ank-bg-HASHE4031F",
         "components": []
       }
     },
     {
-      "id": "calculatorHeader",
+      "id": "empty1",
+      "type": "container",
+      "condition": "all:scopeLte,values.step,1",
+      "config": {
+        "tag": "div",
+        "classes": "isaiProgressDot ank-bg-HASHE8DFC9",
+        "components": []
+      }
+    },
+    {
+      "id": "filled2",
+      "type": "container",
+      "condition": "all:scopeGt,values.step,2",
+      "config": {
+        "tag": "div",
+        "classes": "isaiProgressDot ank-bg-HASHE4031F",
+        "components": []
+      }
+    },
+    {
+      "id": "empty2",
+      "type": "container",
+      "condition": "all:scopeLte,values.step,2",
+      "config": {
+        "tag": "div",
+        "classes": "isaiProgressDot ank-bg-HASHE8DFC9",
+        "components": []
+      }
+    },
+    {
+      "id": "progress",
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "calculatorHeader",
+        "classes": "isaiProgress",
         "components": [
-          "calculatorEyebrow",
-          "calculatorTitle",
-          "calculatorDescription"
+          "filled1",
+          "empty1",
+          "filled2",
+          "empty2"
         ]
       }
     },
     {
-      "id": "calculatorEyebrow",
+      "id": "calculatorLocation",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calculator.eyebrow",
+      "valueInstructions": "set:config.text,i18n,page.calculator.location",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "calculatorEyebrow"
+        "classes": "isaiFine ank-marginBottom-20px"
       }
     },
     {
-      "id": "calculatorTitle",
+      "id": "calculatorStepOne",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calculator.title",
-      "config": {
-        "tag": "h2",
-        "text": "",
-        "classes": "calculatorTitle"
-      }
-    },
-    {
-      "id": "calculatorDescription",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calculator.description",
+      "valueInstructions": "set:config.text,i18n,page.calculator.step1",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "calculatorDescription"
-      }
-    },
-    {
-      "id": "calculatorCity",
-      "type": "input",
-      "eventInstructions": "setScopeValue:hasCalculated,false,event.eventName,valueChanged",
-      "valueInstructions": "set:config.label,i18n,page.calculator.cityLabel",
-      "config": {
-        "fieldId": "cityRateCode",
-        "controlType": "button-group",
-        "label": "",
-        "value": 8,
-        "multiple": false,
-        "required": true,
-        "options": {
-          "source": "i18n",
-          "path": "page.calculator.cityOptions"
-        },
-        "classes": "calculatorQuestion",
-        "labelClasses": "calculatorQuestionLabel",
-        "optionContainerClasses": "calculatorChoices calculatorChoicesThree",
-        "optionClasses": "calculatorChoice",
-        "activeOptionClasses": "calculatorChoiceActive"
-      }
-    },
-    {
-      "id": "calculatorPriceQuestion",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "calculatorQuestion",
-        "components": [
-          "calculatorPriceLabel",
-          "calculatorPriceRow",
-          "calculatorSliderLabels",
-          "calculatorPropertySlider",
-          "calculatorSliderOutOfScale"
-        ]
+        "classes": "isaiLabel"
       }
     },
     {
@@ -290,9 +508,31 @@
       "type": "text",
       "valueInstructions": "set:config.text,i18n,page.calculator.propertyLabel",
       "config": {
-        "tag": "p",
+        "tag": "h3",
         "text": "",
         "classes": "calculatorQuestionLabel"
+      }
+    },
+    {
+      "id": "calculatorCurrencySymbol",
+      "type": "text",
+      "config": {
+        "tag": "span",
+        "text": "$",
+        "classes": "isaiSymbol"
+      }
+    },
+    {
+      "id": "calculatorCurrencyCode",
+      "type": "text",
+      "config": {
+        "tag": "span",
+        "text": "MXN",
+        "classes": "isaiCode",
+        "styles": {
+          "whiteSpace": "nowrap",
+          "minWidth": "3ch"
+        }
       }
     },
     {
@@ -309,61 +549,21 @@
       }
     },
     {
-      "id": "calculatorCurrencySymbol",
+      "id": "calculatorScaleLow",
       "type": "text",
       "config": {
         "tag": "span",
-        "text": "$",
-        "classes": "calculatorCurrencySymbol"
+        "text": "$1,000,000",
+        "classes": "ank-m-0"
       }
     },
     {
-      "id": "calculatorCurrencyCode",
+      "id": "calculatorScaleHigh",
       "type": "text",
       "config": {
         "tag": "span",
-        "text": "MXN",
-        "classes": "calculatorCurrencyCode"
-      }
-    },
-    {
-      "id": "calculatorPropertyValue",
-      "type": "input",
-      "eventInstructions": "setScopeValue:propertyValueSlider,event.eventData.value,event.eventName,valueChanged;setScopeValue:hasCalculated,false,event.eventName,valueChanged",
-      "valueInstructions": "set:config.ariaLabel,i18n,page.calculator.propertyLabel;set:config.placeholder,i18n,page.calculator.propertyPlaceholder;set:config.validation,i18n,page.calculator.propertyValidation",
-      "config": {
-        "fieldId": "propertyValue",
-        "controlType": "number",
-        "ariaLabel": "",
-        "placeholder": "",
-        "value": null,
-        "min": 1000000,
-        "step": 1,
-        "required": true,
-        "validation": [],
-        "classes": "calculatorNumericField",
-        "fieldClasses": "calculatorNumberInput",
-        "inputClasses": "calculatorNumberInput",
-        "errorClasses": "calculatorError"
-      }
-    },
-    {
-      "id": "calculatorPropertySlider",
-      "type": "input",
-      "eventInstructions": "setScopeValue:propertyValue,event.eventData.value,event.eventName,valueChanged;setScopeValue:hasCalculated,false,event.eventName,valueChanged",
-      "valueInstructions": "set:config.ariaLabel,i18n,page.calculator.sliderLabel;set:config.helperText,i18n,page.calculator.sliderHint",
-      "config": {
-        "fieldId": "propertyValueSlider",
-        "controlType": "range",
-        "ariaLabel": "",
-        "helperText": "",
-        "helperTextClasses": "calculatorSliderHint",
-        "value": null,
-        "min": 1000000,
-        "max": 20000000,
-        "step": 100000,
-        "classes": "calculatorSliderField",
-        "inputClasses": "calculatorSlider"
+        "text": "$20,000,000",
+        "classes": "ank-m-0"
       }
     },
     {
@@ -371,73 +571,145 @@
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "calculatorSliderLabels",
+        "classes": "isaiScale",
         "components": [
-          "calculatorSliderMin",
-          "calculatorSliderMax"
+          "calculatorScaleLow",
+          "calculatorScaleHigh"
         ]
       }
     },
     {
-      "id": "calculatorSliderMin",
-      "type": "generic-cell",
+      "id": "calculatorNext",
+      "type": "button",
+      "valueInstructions": "set:config.label,i18n,page.calculator.next",
       "config": {
-        "value": 1000000,
-        "format": "currency",
-        "currency": "MXN",
-        "currencyDisplay": "narrowSymbol",
-        "maximumFractionDigits": 0,
-        "showCurrencyCode": false,
-        "classes": "calculatorSliderLabel"
+        "type": "submit",
+        "label": "",
+        "classes": "isaiButton"
       }
     },
     {
-      "id": "calculatorSliderMax",
-      "type": "generic-cell",
+      "id": "calculatorGoForward",
+      "type": "container",
       "config": {
-        "value": 20000000,
-        "format": "currency",
-        "currency": "MXN",
-        "currencyDisplay": "narrowSymbol",
-        "maximumFractionDigits": 0,
-        "showCurrencyCode": false,
-        "classes": "calculatorSliderLabel"
+        "tag": "div",
+        "classes": "ank-display-flex ank-justifyContent-flexMINend ank-marginTop-28px",
+        "components": [
+          "calculatorNext"
+        ]
       }
     },
     {
-      "id": "calculatorSliderOutOfScale",
+      "id": "calculatorPriceQuestion",
+      "type": "container",
+      "condition": "all:scopeEq,values.step,1",
+      "config": {
+        "tag": "div",
+        "classes": "ank-minWidth-0",
+        "components": [
+          "calculatorStepOne",
+          "calculatorPriceLabel",
+          "calculatorPriceRow",
+          "calculatorPropertySlider",
+          "calculatorSliderLabels",
+          "calculatorGoForward"
+        ],
+        "id": "isai-price-step"
+      }
+    },
+    {
+      "id": "calculatorPropertyValue",
+      "type": "input",
+      "valueInstructions": "set:config.ariaLabel,i18n,page.calculator.propertyLabel;set:config.validation,i18n,page.calculator.propertyValidation",
+      "eventInstructions": "setScopeValue:propertyValueSlider,event.eventData.value,event.eventName,valueChanged",
+      "config": {
+        "fieldId": "propertyValue",
+        "controlType": "number",
+        "ariaLabel": "",
+        "value": 5000000,
+        "min": 1000000,
+        "max": 20000000,
+        "step": 1,
+        "required": true,
+        "validation": [],
+        "classes": "ank-width-100per ank-minWidth-0",
+        "inputClasses": "calculatorNumberInput",
+        "errorClasses": "calculatorError"
+      }
+    },
+    {
+      "id": "calculatorPropertySlider",
+      "type": "input",
+      "valueInstructions": "set:config.ariaLabel,i18n,page.calculator.sliderLabel",
+      "eventInstructions": "setScopeValue:propertyValue,event.eventData.value,event.eventName,valueChanged",
+      "config": {
+        "fieldId": "propertyValueSlider",
+        "controlType": "range",
+        "ariaLabel": "",
+        "value": 5000000,
+        "min": 1000000,
+        "max": 20000000,
+        "step": 100000,
+        "classes": "ank-width-100per ank-minWidth-0",
+        "inputClasses": "calculatorSlider"
+      }
+    },
+    {
+      "id": "calculatorStepTwo",
       "type": "text",
-      "condition": "all:scopeGt,values.propertyValue,20000000",
-      "valueInstructions": "set:config.text,i18n,page.calculator.sliderOutOfScale",
+      "valueInstructions": "set:config.text,i18n,page.calculator.step2",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "calculatorSliderHint"
+        "classes": "isaiLabel"
+      }
+    },
+    {
+      "id": "calculatorYearLabel",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.yearLabel",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "calculatorQuestionLabel"
       }
     },
     {
       "id": "calculatorPurchaseYear",
       "type": "input",
-      "eventInstructions": "setScopeValue:hasCalculated,false,event.eventName,valueChanged",
-      "valueInstructions": "set:config.label,i18n,page.calculator.yearLabel;set:config.validation,i18n,page.calculator.yearValidation",
+      "valueInstructions": "set:config.ariaLabel,i18n,page.calculator.yearLabel",
       "config": {
         "fieldId": "purchaseYear",
-        "controlType": "button-group",
-        "label": "",
-        "value": null,
-        "multiple": false,
-        "required": true,
-        "validation": [],
+        "controlType": "select",
+        "ariaLabel": "",
+        "value": 2024,
         "options": {
           "source": "i18n",
           "path": "page.calculator.yearOptions"
         },
-        "classes": "calculatorQuestion",
-        "labelClasses": "calculatorQuestionLabel",
-        "optionContainerClasses": "calculatorChoices calculatorChoicesFour",
-        "optionClasses": "calculatorChoice",
-        "activeOptionClasses": "calculatorChoiceActive",
-        "errorClasses": "calculatorError"
+        "required": true,
+        "classes": "ank-width-100per",
+        "inputClasses": "calculatorYearInput ank-bg-HASHFFFEFB",
+        "dropdownConfig": {
+          "overlayMatchWidth": "origin",
+          "classes": "ank-width-100per",
+          "menuListClasses": "ank-bg-HASHFFFEFB ank-p-0 ank-m-0 ank-listStyle-none ank-border-1px__solid__HASHE8DFC9",
+          "itemLinkClasses": "ank-display-flex ank-padding-12px ank-color-HASH221B14 ank-bgHover-HASHFBEFC7",
+          "selectedItemClasses": "ank-bg-HASHFBEFC7"
+        },
+        "dropdownIndicatorText": "▾",
+        "dropdownTriggerClasses": "ank-display-flex ank-justifyContent-spaceMINbetween ank-width-100per"
+      }
+    },
+    {
+      "id": "calculatorBack",
+      "type": "button",
+      "valueInstructions": "set:config.label,i18n,page.calculator.back",
+      "eventInstructions": "setScopeValue:step,1;focusElementById:propertyValue",
+      "config": {
+        "type": "button",
+        "label": "",
+        "classes": "calculatorSecondaryAction"
       }
     },
     {
@@ -447,27 +719,46 @@
       "config": {
         "type": "submit",
         "label": "",
-        "classes": "calculatorPrimaryAction"
+        "classes": "isaiButton"
       }
     },
     {
-      "id": "calculatorResult",
+      "id": "calculatorNav",
       "type": "container",
-      "condition": "all:scopeEq,meta.submitted,true;all:scopeEq,meta.valid,true;all:scopeEq,values.hasCalculated,true",
       "config": {
-        "id": "isai-calculator-result",
         "tag": "div",
-        "role": "status",
-        "ariaLive": "polite",
-        "tabindex": -1,
-        "classes": "calculatorResult",
+        "classes": "calculatorNav",
         "components": [
-          "calculatorResultTitle",
-          "calculatorRange",
-          "calculatorInvestment",
-          "calculatorDisclaimer",
-          "calculatorResultActions"
+          "calculatorBack",
+          "calculatorSubmit"
         ]
+      }
+    },
+    {
+      "id": "calculatorYearQuestion",
+      "type": "container",
+      "condition": "all:scopeEq,values.step,2",
+      "config": {
+        "tag": "div",
+        "classes": "ank-minWidth-0",
+        "components": [
+          "calculatorStepTwo",
+          "calculatorYearLabel",
+          "calculatorPurchaseYear",
+          "calculatorNav"
+        ],
+        "id": "isai-year-step",
+        "tabindex": -1
+      }
+    },
+    {
+      "id": "calculatorSeal",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.seal",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "calculatorSeal"
       }
     },
     {
@@ -475,43 +766,9 @@
       "type": "text",
       "valueInstructions": "set:config.text,i18n,page.calculator.resultTitle",
       "config": {
-        "tag": "h3",
+        "tag": "p",
         "text": "",
-        "classes": "calculatorResultTitle"
-      }
-    },
-    {
-      "id": "calculatorRange",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "calculatorRange",
-        "components": [
-          "calculatorRangeMin",
-          "calculatorRangeMax"
-        ]
-      }
-    },
-    {
-      "id": "calculatorRangeMin",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "calculatorAmount",
-        "components": [
-          "calculatorRangeMinLabel",
-          "calculatorRangeMinValue"
-        ]
-      }
-    },
-    {
-      "id": "calculatorRangeMinLabel",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calculator.resultMinLabel",
-      "config": {
-        "tag": "span",
-        "text": "",
-        "classes": "calculatorAmountLabel"
+        "classes": "isaiFine"
       }
     },
     {
@@ -524,31 +781,19 @@
         "currency": "MXN",
         "currencyDisplay": "narrowSymbol",
         "maximumFractionDigits": 0,
-        "showCurrencyCode": true,
+        "showCurrencyCode": false,
         "emptyText": "",
-        "classes": "calculatorAmountValue"
+        "classes": "ank-color-HASHAD0218 ank-fontWeight-600"
       }
     },
     {
-      "id": "calculatorRangeMax",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "calculatorAmount",
-        "components": [
-          "calculatorRangeMaxLabel",
-          "calculatorRangeMaxValue"
-        ]
-      }
-    },
-    {
-      "id": "calculatorRangeMaxLabel",
+      "id": "rangeAnd",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calculator.resultMaxLabel",
+      "valueInstructions": "set:config.text,i18n,page.calculator.and",
       "config": {
         "tag": "span",
         "text": "",
-        "classes": "calculatorAmountLabel"
+        "classes": "ank-color-HASH221B14"
       }
     },
     {
@@ -561,9 +806,105 @@
         "currency": "MXN",
         "currencyDisplay": "narrowSymbol",
         "maximumFractionDigits": 0,
+        "showCurrencyCode": false,
+        "emptyText": "",
+        "classes": "ank-color-HASHAD0218 ank-fontWeight-600"
+      }
+    },
+    {
+      "id": "calculatorRange",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "calculatorRange",
+        "components": [
+          "calculatorRangeMinValue",
+          "rangeAnd",
+          "calculatorRangeMaxValue"
+        ]
+      }
+    },
+    {
+      "id": "calculatorDisclaimer",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.disclaimer",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFine ank-maxWidth-42ch ank-marginInline-auto",
+        "styles": {
+          "margin": "0 auto 26px"
+        }
+      }
+    },
+    {
+      "id": "calculatorInvestmentLabel",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.investmentLabel",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
+      }
+    },
+    {
+      "id": "calculatorInvestmentLowValue",
+      "type": "generic-cell",
+      "condition": "all:scopeLt,computed.midpoint,185000",
+      "config": {
+        "value": 12500,
+        "format": "currency",
+        "currency": "MXN",
+        "currencyDisplay": "narrowSymbol",
+        "maximumFractionDigits": 0,
         "showCurrencyCode": true,
         "emptyText": "",
-        "classes": "calculatorAmountValue"
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "calculatorInvestmentMidLowValue",
+      "type": "generic-cell",
+      "condition": "all:scopeGte,computed.midpoint,185000;all:scopeLt,computed.midpoint,200000",
+      "config": {
+        "value": 15000,
+        "format": "currency",
+        "currency": "MXN",
+        "currencyDisplay": "narrowSymbol",
+        "maximumFractionDigits": 0,
+        "showCurrencyCode": true,
+        "emptyText": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "calculatorInvestmentMidHighValue",
+      "type": "generic-cell",
+      "condition": "all:scopeGte,computed.midpoint,200000;all:scopeLt,computed.midpoint,250000",
+      "config": {
+        "value": 20000,
+        "format": "currency",
+        "currency": "MXN",
+        "currencyDisplay": "narrowSymbol",
+        "maximumFractionDigits": 0,
+        "showCurrencyCode": true,
+        "emptyText": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "calculatorInvestmentHighValue",
+      "type": "generic-cell",
+      "condition": "all:scopeGte,computed.midpoint,250000",
+      "config": {
+        "value": 25000,
+        "format": "currency",
+        "currency": "MXN",
+        "currencyDisplay": "narrowSymbol",
+        "maximumFractionDigits": 0,
+        "showCurrencyCode": true,
+        "emptyText": "",
+        "classes": "isaiFactValue"
       }
     },
     {
@@ -571,7 +912,7 @@
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "calculatorInvestment",
+        "classes": "isaiFact",
         "components": [
           "calculatorInvestmentLabel",
           "calculatorInvestmentLowValue",
@@ -582,816 +923,912 @@
       }
     },
     {
-      "id": "calculatorInvestmentLabel",
+      "id": "calcFact0Label",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calculator.investmentLabel",
-      "config": {
-        "tag": "span",
-        "text": "",
-        "classes": "calculatorInvestmentLabel"
-      }
-    },
-    {
-      "id": "calculatorInvestmentLowValue",
-      "type": "generic-cell",
-      "condition": "all:scopeLt,computed.recoveryMin,185000",
-      "config": {
-        "value": 12500,
-        "format": "currency",
-        "currency": "MXN",
-        "currencyDisplay": "narrowSymbol",
-        "maximumFractionDigits": 0,
-        "showCurrencyCode": true,
-        "emptyText": "",
-        "classes": "calculatorInvestmentValue"
-      }
-    },
-    {
-      "id": "calculatorInvestmentMidLowValue",
-      "type": "generic-cell",
-      "condition": "all:scopeGte,computed.recoveryMin,185000;all:scopeLt,computed.recoveryMin,200000",
-      "config": {
-        "value": 15000,
-        "format": "currency",
-        "currency": "MXN",
-        "currencyDisplay": "narrowSymbol",
-        "maximumFractionDigits": 0,
-        "showCurrencyCode": true,
-        "emptyText": "",
-        "classes": "calculatorInvestmentValue"
-      }
-    },
-    {
-      "id": "calculatorInvestmentMidHighValue",
-      "type": "generic-cell",
-      "condition": "all:scopeGte,computed.recoveryMin,200000;all:scopeLt,computed.recoveryMin,250000",
-      "config": {
-        "value": 20000,
-        "format": "currency",
-        "currency": "MXN",
-        "currencyDisplay": "narrowSymbol",
-        "maximumFractionDigits": 0,
-        "showCurrencyCode": true,
-        "emptyText": "",
-        "classes": "calculatorInvestmentValue"
-      }
-    },
-    {
-      "id": "calculatorInvestmentHighValue",
-      "type": "generic-cell",
-      "condition": "all:scopeGte,computed.recoveryMin,250000",
-      "config": {
-        "value": 25000,
-        "format": "currency",
-        "currency": "MXN",
-        "currencyDisplay": "narrowSymbol",
-        "maximumFractionDigits": 0,
-        "showCurrencyCode": true,
-        "emptyText": "",
-        "classes": "calculatorInvestmentValue"
-      }
-    },
-    {
-      "id": "calculatorDisclaimer",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calculator.disclaimer",
+      "valueInstructions": "set:config.text,i18n,page.calculator.facts.0.0",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "calculatorDisclaimer"
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
       }
     },
     {
-      "id": "calculatorResultActions",
+      "id": "calcFact0Value",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.facts.0.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "calcFact0",
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "calculatorResultActions",
+        "classes": "isaiFact",
         "components": [
-          "calculatorContactLink",
-          "calculatorReset"
+          "calcFact0Label",
+          "calcFact0Value"
         ]
+      }
+    },
+    {
+      "id": "calcFact1Label",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.facts.1.0",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
+      }
+    },
+    {
+      "id": "calcFact1Value",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.facts.1.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "calcFact1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFact",
+        "components": [
+          "calcFact1Label",
+          "calcFact1Value"
+        ]
+      }
+    },
+    {
+      "id": "calcFact2Label",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.facts.2.0",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
+      }
+    },
+    {
+      "id": "calcFact2Value",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.facts.2.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "calcFact2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFact",
+        "components": [
+          "calcFact2Label",
+          "calcFact2Value"
+        ]
+      }
+    },
+    {
+      "id": "calculatorFacts",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFacts",
+        "components": [
+          "calculatorInvestment",
+          "calcFact0",
+          "calcFact1",
+          "calcFact2"
+        ]
+      }
+    },
+    {
+      "id": "calculatorFees",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.fees",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFine ank-textAlign-left"
+      }
+    },
+    {
+      "id": "calculatorHonesty",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.calculator.honesty",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiNote"
       }
     },
     {
       "id": "calculatorContactLink",
       "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.calculator.resultCta;set:config.href,i18n,page.writeTo",
+      "valueInstructions": "set:config.text,i18n,page.calculator.resultCta;set:config.year,scope,values.purchaseYear;set:config.low,scope,computed.recoveryMin;set:config.high,scope,computed.recoveryMax;set:config.href,i18nParams,page.writeTo,year,eval:config.year,low,eval:config.low,high,eval:config.high",
       "config": {
         "href": "#",
         "text": "",
         "target": "_blank",
         "rel": "noopener noreferrer",
-        "classes": "calculatorPrimaryAction ank-color-bgColor"
-      },
-      "eventInstructions": "trackEvent:cta_click,cta,isai_whatsapp,location,calculator_result"
+        "classes": "calculatorPrimaryAction ank-color-HASHFFFFFF"
+      }
     },
     {
       "id": "calculatorReset",
       "type": "button",
-      "eventInstructions": "resetScope;focusElementById:propertyValue",
       "valueInstructions": "set:config.label,i18n,page.calculator.reset",
+      "eventInstructions": "resetScope;focusElementById:propertyValue",
       "config": {
         "type": "button",
         "label": "",
-        "classes": "calculatorSecondaryAction"
+        "classes": "calculatorSecondaryAction ank-textDecoration-underline ank-marginTop-12px"
       }
     },
     {
-      "id": "detailBody",
+      "id": "calculatorResult",
       "type": "container",
+      "condition": "all:scopeEq,values.step,3",
       "config": {
-        "tag": "section",
-        "classes": "sectionBase ank-bg-secondaryBgColor ank-paddingBlock-36px ank-paddingBlock-md-64px",
+        "tag": "div",
+        "classes": "calculatorResult",
         "components": [
-          "detailBodyGrid"
-        ]
+          "calculatorSeal",
+          "calculatorResultTitle",
+          "calculatorRange",
+          "calculatorDisclaimer",
+          "calculatorFacts",
+          "calculatorFees",
+          "calculatorHonesty",
+          "calculatorContactLink",
+          "calculatorReset"
+        ],
+        "id": "isai-calculator-result",
+        "role": "status",
+        "ariaLive": "polite",
+        "tabindex": -1
       }
     },
     {
-      "id": "detailBodyGrid",
+      "id": "processLabel",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.process",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiLabel"
+      }
+    },
+    {
+      "id": "processTitle",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.processTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "isaiHeading"
+      }
+    },
+    {
+      "id": "processLead",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.processLead",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiCopy ank-marginTop-12px"
+      }
+    },
+    {
+      "id": "processHead",
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "ank-width-100per ank-maxWidth-1180px ank-display-grid ank-gridTemplateColumns-1fr ank-gridTemplateColumns-md-0_95fr__1_05fr ank-gap-18px ank-alignItems-start",
+        "classes": "isaiSectionHeading",
         "components": [
-          "detailIntroPanel",
-          "detailCardsGrid"
+          "processLabel",
+          "processTitle",
+          "processLead"
         ]
       }
     },
     {
-      "id": "detailIntroPanel",
+      "id": "stepN0",
+      "type": "text",
+      "config": {
+        "tag": "span",
+        "text": "01",
+        "classes": "isaiLabel"
+      }
+    },
+    {
+      "id": "stepTitle0",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.steps.0.0",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "isaiSub"
+      }
+    },
+    {
+      "id": "stepBody0",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.steps.0.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiCopy"
+      }
+    },
+    {
+      "id": "processStep0",
       "type": "container",
       "config": {
-        "tag": "aside",
-        "classes": "panel ank-display-flex ank-flexDirection-column ank-gap-16px ank-position-md-sticky ank-top-md-96px",
+        "tag": "div",
+        "classes": "isaiStep",
         "components": [
-          "detailIntro",
-          "detailAsideTitle",
-          "detailAsideList",
-          "stepsTitle",
+          "stepN0",
+          "stepTitle0",
+          "stepBody0"
+        ]
+      }
+    },
+    {
+      "id": "stepN1",
+      "type": "text",
+      "config": {
+        "tag": "span",
+        "text": "02",
+        "classes": "isaiLabel"
+      }
+    },
+    {
+      "id": "stepTitle1",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.steps.1.0",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "isaiSub"
+      }
+    },
+    {
+      "id": "stepBody1",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.steps.1.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiCopy"
+      }
+    },
+    {
+      "id": "processStep1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiStep",
+        "components": [
+          "stepN1",
+          "stepTitle1",
+          "stepBody1"
+        ]
+      }
+    },
+    {
+      "id": "stepN2",
+      "type": "text",
+      "config": {
+        "tag": "span",
+        "text": "03",
+        "classes": "isaiLabel"
+      }
+    },
+    {
+      "id": "stepTitle2",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.steps.2.0",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "isaiSub"
+      }
+    },
+    {
+      "id": "stepBody2",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.steps.2.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiCopy"
+      }
+    },
+    {
+      "id": "processStep2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiStep",
+        "components": [
+          "stepN2",
+          "stepTitle2",
+          "stepBody2"
+        ]
+      }
+    },
+    {
+      "id": "steps",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiProcess",
+        "components": [
+          "processStep0",
+          "processStep1",
+          "processStep2"
+        ]
+      }
+    },
+    {
+      "id": "process",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "isaiRegion isaiWrap",
+        "components": [
+          "processHead",
           "steps"
         ]
       }
     },
     {
-      "id": "detailIntro",
+      "id": "legalLabel",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.intro",
+      "valueInstructions": "set:config.text,i18n,page.legal",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "ank-m-0 ank-lineHeight-1_72 ank-color-secondaryTitleColor"
+        "classes": "isaiLabel"
       }
     },
     {
-      "id": "detailAsideTitle",
+      "id": "legalTitle",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.asideTitle",
+      "valueInstructions": "set:config.text,i18n,page.legalTitle",
       "config": {
         "tag": "h2",
         "text": "",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_05rem ank-fontWeight-900"
+        "classes": "isaiHeading"
       }
     },
     {
-      "id": "detailAsideList",
-      "type": "container",
-      "loopConfig": {
-        "source": "i18n",
-        "path": "page.asideItems",
-        "templateId": "detailAsideItemTemplate",
-        "idPrefix": "detailAsideItem",
-        "bindings": [
-          {
-            "to": "config.text",
-            "sources": [
-              "$item"
-            ]
-          }
-        ]
-      },
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-8px",
-        "components": []
-      }
-    },
-    {
-      "id": "detailAsideItemTemplate",
+      "id": "legalText",
       "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.legalBody",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "mutedPanel ank-m-0 ank-fontWeight-800 ank-lineHeight-1_4"
+        "classes": "isaiCopy ank-marginTop-14px"
       }
     },
     {
-      "id": "detailCardsGrid",
+      "id": "legalNote",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.legalNote",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiCopy ank-marginTop-12px"
+      }
+    },
+    {
+      "id": "legalCopy",
       "type": "container",
-      "loopConfig": {
-        "source": "i18n",
-        "path": "page.cards",
-        "templateId": "detailCardTemplate",
-        "idPrefix": "detailCard",
-        "bindings": [
-          {
-            "to": "config.icon",
-            "sources": [
-              "icon"
-            ]
-          },
-          {
-            "to": "config.title",
-            "sources": [
-              "title"
-            ]
-          },
-          {
-            "to": "config.description",
-            "sources": [
-              "description"
-            ]
-          },
-          {
-            "to": "config.benefits",
-            "sources": [
-              "benefits"
-            ]
-          }
-        ]
-      },
       "config": {
         "tag": "div",
-        "classes": "ank-display-grid ank-gridTemplateColumns-1fr ank-gap-16px",
-        "components": []
+        "classes": "ank-minWidth-0",
+        "components": [
+          "legalLabel",
+          "legalTitle",
+          "legalText",
+          "legalNote"
+        ]
       }
     },
     {
-      "id": "detailCardTemplate",
-      "type": "generic-card",
+      "id": "legalFact0Label",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.0.0",
       "config": {
-        "variant": "feature",
-        "icon": "",
-        "title": "",
-        "description": "",
-        "benefits": [],
-        "href": "",
-        "linkLabel": "",
-        "target": "_self",
-        "rel": "",
-        "classes": "panel ank-display-flex ank-flexDirection-column ank-gap-12px",
-        "featureIconContainerClasses": "ank-display-flex",
-        "featureIconClasses": "ank-fontSize-1_45rem ank-width-1_45rem ank-height-1_45rem ank-color-linkColor",
-        "featureTitleClasses": "cardTitle",
-        "featureDescriptionClasses": "cardDescription",
-        "benefitsListClasses": "benefitList",
-        "benefitItemClasses": "benefitItem",
-        "benefitIconClasses": "ank-fontSize-1rem ank-color-accentColor ank-marginTop-2px",
-        "benefitTextClasses": "ank-color-secondaryTitleColor",
-        "linkClasses": "cardLink"
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
       }
     },
     {
-      "id": "detailCta",
+      "id": "legalFact0Value",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.0.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "legalFact0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFact",
+        "components": [
+          "legalFact0Label",
+          "legalFact0Value"
+        ]
+      }
+    },
+    {
+      "id": "legalFact1Label",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.1.0",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
+      }
+    },
+    {
+      "id": "legalFact1Value",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.1.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "legalFact1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFact",
+        "components": [
+          "legalFact1Label",
+          "legalFact1Value"
+        ]
+      }
+    },
+    {
+      "id": "legalFact2Label",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.2.0",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
+      }
+    },
+    {
+      "id": "legalFact2Value",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.2.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "legalFact2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFact",
+        "components": [
+          "legalFact2Label",
+          "legalFact2Value"
+        ]
+      }
+    },
+    {
+      "id": "legalFact3Label",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.3.0",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-HASH6E5E50"
+      }
+    },
+    {
+      "id": "legalFact3Value",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.facts.3.1",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiFactValue"
+      }
+    },
+    {
+      "id": "legalFact3",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFact",
+        "components": [
+          "legalFact3Label",
+          "legalFact3Value"
+        ]
+      }
+    },
+    {
+      "id": "legalFacts",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiFacts",
+        "components": [
+          "legalFact0",
+          "legalFact1",
+          "legalFact2",
+          "legalFact3"
+        ]
+      }
+    },
+    {
+      "id": "legalBox",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiLegal",
+        "components": [
+          "legalCopy",
+          "legalFacts"
+        ]
+      }
+    },
+    {
+      "id": "legal",
       "type": "container",
       "config": {
         "tag": "section",
-        "classes": "sectionBase",
+        "classes": "isaiRegion isaiWrap",
         "components": [
-          "detailCtaPanel"
+          "legalBox"
         ]
       }
     },
     {
-      "id": "detailCtaPanel",
-      "type": "container",
+      "id": "teamPhoto",
+      "type": "media",
+      "valueInstructions": "set:config.src,var,heroAssets.heroImageUrl",
       "config": {
-        "tag": "div",
-        "classes": "sectionContent panel",
-        "components": [
-          "detailCtaTitle",
-          "detailCtaDescription",
-          "detailCtaActions"
-        ]
-      }
-    },
-    {
-      "id": "detailCtaTitle",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.ctaTitle",
-      "config": {
-        "tag": "h2",
-        "text": "",
-        "classes": "sectionTitle"
-      }
-    },
-    {
-      "id": "detailCtaDescription",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.ctaDescription",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "sectionSubtitle"
-      }
-    },
-    {
-      "id": "detailCtaActions",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-gap-12px ank-flexWrap-wrap",
-        "components": [
-          "detailCtaPrimary",
-          "detailCtaSecondary"
-        ]
-      }
-    },
-    {
-      "id": "detailCtaPrimary",
-      "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.primaryLabel;set:config.href,var,ctaTargets.calendlyUrl",
-      "config": {
-        "href": "#",
-        "text": "",
-        "target": "_blank",
-        "rel": "noopener noreferrer",
-        "classes": "primaryAction ank-color-bgColor"
-      },
-      "eventInstructions": "trackEvent:cta_click,cta,recuperacion_impuestos_inmobiliarios_agenda,location,detail_end"
-    },
-    {
-      "id": "detailCtaSecondary",
-      "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.secondaryLabel",
-      "config": {
-        "rel": "noopener noreferrer",
-        "href": "/contacto",
-        "text": "",
-        "classes": "secondaryAction"
-      }
-    },
-    {
-      "id": "calcScope",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.calcNote",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "cardDescription"
-      }
-    },
-    {
-      "id": "firstActions",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
-        "components": [
-          "quickWhatsapp",
-          "quickBook"
-        ]
-      }
-    },
-    {
-      "id": "quickWhatsapp",
-      "type": "link",
-      "eventInstructions": "trackEvent:cta_click,cta,recuperacion_impuestos_inmobiliarios_whatsapp,location,quickWhatsapp",
-      "valueInstructions": "set:config.text,i18n,page.whats;set:config.href,i18n,page.writeTo",
-      "config": {
-        "text": "",
-        "href": "#",
-        "classes": "primaryAction ank-color-bgColor",
-        "target": "_blank",
-        "rel": "noopener noreferrer"
-      }
-    },
-    {
-      "id": "quickBook",
-      "type": "link",
-      "eventInstructions": "trackEvent:cta_click,cta,recuperacion_impuestos_inmobiliarios_agenda,location,quickBook",
-      "valueInstructions": "set:config.text,i18n,page.book;set:config.href,var,ctaTargets.calendlyUrl",
-      "config": {
-        "text": "",
-        "href": "#",
-        "classes": "secondaryAction ank-color-titleColor",
-        "target": "_blank",
-        "rel": "noopener noreferrer"
-      }
-    },
-    {
-      "id": "safeStart",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.discretion",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "cardDescription"
-      }
-    },
-    {
-      "id": "stepsTitle",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.stepsLabel",
-      "config": {
-        "tag": "h2",
-        "text": "",
-        "classes": "cardTitle"
-      }
-    },
-    {
-      "id": "steps",
-      "type": "text",
-      "valueInstructions": "set:config.html,i18n,page.stepList",
-      "config": {
-        "tag": "div",
-        "html": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
-      }
-    },
-    {
-      "id": "readerArea",
-      "type": "container",
-      "config": {
-        "tag": "section",
-        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
-        "components": [
-          "readerContent"
-        ]
-      }
-    },
-    {
-      "id": "readerContent",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
-        "components": [
-          "readerAnswers",
-          "references",
-          "moreGroup",
-          "attribution"
-        ],
+        "tag": "image",
+        "src": "",
+        "alt": "",
+        "width": 200,
+        "height": 250,
+        "classes": "isaiPhoto",
+        "loading": "lazy",
+        "decoding": "async",
         "styles": {
-          "maxWidth": "920px",
-          "width": "100%",
-          "gap": "38px"
+          "aspectRatio": "4 / 5"
         }
       }
     },
     {
-      "id": "answersHeading",
+      "id": "teamLabel",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.questionLabel",
+      "valueInstructions": "set:config.text,i18n,page.team",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiLabel"
+      }
+    },
+    {
+      "id": "teamTitle",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.teamTitle",
       "config": {
         "tag": "h2",
         "text": "",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+        "classes": "isaiHeading"
       }
     },
     {
-      "id": "answer0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
-        "components": [
-          "answer0Question",
-          "answer0Body"
-        ]
-      }
-    },
-    {
-      "id": "answer0Question",
+      "id": "teamBody",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.0.q",
-      "config": {
-        "tag": "h3",
-        "text": "",
-        "classes": "cardTitle"
-      }
-    },
-    {
-      "id": "answer0Body",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.0.a",
+      "valueInstructions": "set:config.text,i18n,page.teamBody",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+        "classes": "isaiCopy ank-marginTop-14px"
       }
     },
     {
-      "id": "answer1",
+      "id": "teamCopy",
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
+        "classes": "ank-minWidth-0",
         "components": [
-          "answer1Question",
-          "answer1Body"
+          "teamLabel",
+          "teamTitle",
+          "teamBody"
         ]
       }
     },
     {
-      "id": "answer1Question",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.1.q",
+      "id": "teamInner",
+      "type": "container",
       "config": {
-        "tag": "h3",
-        "text": "",
-        "classes": "cardTitle"
+        "tag": "div",
+        "classes": "isaiTeam",
+        "components": [
+          "teamPhoto",
+          "teamCopy"
+        ]
       }
     },
     {
-      "id": "answer1Body",
+      "id": "team",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "isaiRegion isaiWrap",
+        "components": [
+          "teamInner"
+        ]
+      }
+    },
+    {
+      "id": "questionsLabel",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.1.a",
+      "valueInstructions": "set:config.text,i18n,page.faq.eyebrow",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+        "classes": "isaiLabel"
       }
     },
     {
-      "id": "answer2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
-        "components": [
-          "answer2Question",
-          "answer2Body"
-        ]
-      }
-    },
-    {
-      "id": "answer2Question",
+      "id": "questionsTitle",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.2.q",
-      "config": {
-        "tag": "h3",
-        "text": "",
-        "classes": "cardTitle"
-      }
-    },
-    {
-      "id": "answer2Body",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.2.a",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
-      }
-    },
-    {
-      "id": "answer3",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
-        "components": [
-          "answer3Question",
-          "answer3Body"
-        ]
-      }
-    },
-    {
-      "id": "answer3Question",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.3.q",
-      "config": {
-        "tag": "h3",
-        "text": "",
-        "classes": "cardTitle"
-      }
-    },
-    {
-      "id": "answer3Body",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.3.a",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
-      }
-    },
-    {
-      "id": "answer4",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
-        "components": [
-          "answer4Question",
-          "answer4Body"
-        ]
-      }
-    },
-    {
-      "id": "answer4Question",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.4.q",
-      "config": {
-        "tag": "h3",
-        "text": "",
-        "classes": "cardTitle"
-      }
-    },
-    {
-      "id": "answer4Body",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.4.a",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
-      }
-    },
-    {
-      "id": "answer5",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingBlock-18px",
-        "components": [
-          "answer5Question",
-          "answer5Body"
-        ]
-      }
-    },
-    {
-      "id": "answer5Question",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.5.q",
-      "config": {
-        "tag": "h3",
-        "text": "",
-        "classes": "cardTitle"
-      }
-    },
-    {
-      "id": "answer5Body",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.answers.5.a",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
-      }
-    },
-    {
-      "id": "readerAnswers",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
-        "components": [
-          "answersHeading",
-          "answer0",
-          "answer1",
-          "answer2",
-          "answer3",
-          "answer4",
-          "answer5"
-        ]
-      }
-    },
-    {
-      "id": "references",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
-        "components": [
-          "sourceHeading",
-          "reference0"
-        ]
-      }
-    },
-    {
-      "id": "sourceHeading",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.references",
+      "valueInstructions": "set:config.text,i18n,page.faq.title",
       "config": {
         "tag": "h2",
         "text": "",
-        "classes": "cardTitle"
+        "classes": "isaiHeading"
       }
     },
     {
-      "id": "reference0",
+      "id": "questionsHead",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiSectionHeading",
+        "components": [
+          "questionsLabel",
+          "questionsTitle"
+        ]
+      }
+    },
+    {
+      "id": "isaiFaq",
+      "type": "accordion",
+      "config": {
+        "mode": "single",
+        "allowToggle": true,
+        "itemsSource": {
+          "source": "i18n",
+          "path": "page.faq.items"
+        },
+        "renderMode": "detail",
+        "containerClasses": "isaiFaqList",
+        "defaultItemContainerClasses": "isaiFaqItem",
+        "defaultItemButtonConfig": {
+          "classes": "isaiFaqButton",
+          "iconClasses": "isaiFaqToggle"
+        },
+        "defaultItemPanelClasses": "isaiFaqPanel",
+        "buttonContentClasses": "isaiFaqButtonContent",
+        "textStackClasses": "isaiFaqTextStack",
+        "indexLabelClasses": "isaiFaqIndex",
+        "titleClasses": "isaiFaqQuestion",
+        "detailContainerClasses": "isaiFaqDetail",
+        "detailHeaderClasses": "isaiFaqHiddenHeader",
+        "detailTitleClasses": "isaiFaqHiddenHeader",
+        "detailContentClasses": "isaiFaqAnswer",
+        "toggleIconName": "add",
+        "defaultItemIconIsExpandedClasses": "isaiFaqToggleOpen",
+        "defaultItemIconIsNotExpandedClasses": "isaiFaqToggleClosed"
+      }
+    },
+    {
+      "id": "questions",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "isaiWrap isaiRegion",
+        "components": [
+          "questionsHead",
+          "isaiFaq"
+        ]
+      }
+    },
+    {
+      "id": "finalHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.finalTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "isaiLightTitle ank-maxWidth-24ch ank-marginInline-auto",
+        "styles": {
+          "color": "#FAF6EE",
+          "margin": "0 auto 16px"
+        }
+      }
+    },
+    {
+      "id": "finalLead",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.finalLead",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "isaiLightText ank-maxWidth-44ch ank-marginInline-auto ank-marginBottom-28px",
+        "styles": {
+          "margin": "0 auto 28px"
+        }
+      }
+    },
+    {
+      "id": "finalAction",
       "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.sourceList.0",
+      "valueInstructions": "set:config.text,i18n,page.cta",
       "config": {
         "text": "",
-        "href": "https://www.scjn.gob.mx/sites/default/files/comunicacion_digital/2026-11/PRECEDENTES_Y_TESIS_RELEVANTES_OCTUBRE_2026.pdf#page=8",
-        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
-        "target": "_blank",
+        "href": "#calculadora",
+        "classes": "isaiButton ank-color-HASHFFFEFB ank-border-1px__solid__HASHE8DFC9",
         "rel": "noopener noreferrer"
       }
     },
     {
-      "id": "moreGroup",
+      "id": "finalInner",
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "classes": "isaiDark isaiFinal",
         "components": [
-          "moreHeading",
-          "moreList"
+          "finalHeading",
+          "finalLead",
+          "finalAction"
         ]
       }
     },
     {
-      "id": "moreHeading",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.moreTitle",
-      "config": {
-        "tag": "h2",
-        "text": "",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
-      }
-    },
-    {
-      "id": "moreList",
+      "id": "final",
       "type": "container",
       "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "tag": "section",
+        "classes": "isaiWrap isaiRegion",
         "components": [
-          "moreLink0",
-          "moreLink1"
+          "finalInner"
         ]
       }
     },
     {
-      "id": "moreLink0",
-      "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.moreLink0",
-      "config": {
-        "text": "",
-        "rel": "noopener noreferrer",
-        "href": "/defensa-fiscal-administrativa-amparo",
-        "classes": "secondaryAction ank-color-titleColor"
-      }
-    },
-    {
-      "id": "moreLink1",
-      "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.moreLink1",
-      "config": {
-        "text": "",
-        "rel": "noopener noreferrer",
-        "href": "/proteccion-patrimonial-matrimonio-divorcio",
-        "classes": "secondaryAction ank-color-titleColor"
-      }
-    },
-    {
-      "id": "attribution",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingTop-22px",
-        "components": [
-          "authorLine",
-          "founderLink",
-          "legalNotice"
-        ]
-      }
-    },
-    {
-      "id": "authorLine",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.byline",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "cardDescription"
-      }
-    },
-    {
-      "id": "founderLink",
-      "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.attorneyLink",
-      "config": {
-        "text": "",
-        "rel": "noopener noreferrer",
-        "href": "/quienes-somos",
-        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
-      }
-    },
-    {
-      "id": "legalNotice",
+      "id": "footerNote",
       "type": "text",
       "valueInstructions": "set:config.text,i18n,page.notice",
       "config": {
         "tag": "p",
         "text": "",
-        "classes": "cardDescription"
+        "classes": "isaiFine"
+      }
+    },
+    {
+      "id": "isaiemail",
+      "type": "link",
+      "valueInstructions": "set:config.text,var,contact.email;set:config.href,var,contact.emailHref",
+      "config": {
+        "href": "#",
+        "text": "",
+        "classes": "ank-color-HASH6E5E50 ank-minHeight-44px ank-display-flex ank-alignItems-center"
+      }
+    },
+    {
+      "id": "isaiphone",
+      "type": "link",
+      "valueInstructions": "set:config.text,var,contact.phoneDisplay;set:config.href,var,contact.phoneHref",
+      "config": {
+        "href": "#",
+        "text": "",
+        "classes": "ank-color-HASH6E5E50 ank-minHeight-44px ank-display-flex ank-alignItems-center"
+      }
+    },
+    {
+      "id": "footerContact",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-10px",
+        "components": [
+          "isaiemail",
+          "isaiphone"
+        ]
+      }
+    },
+    {
+      "id": "footerInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "isaiWrap isaiBottom",
+        "components": [
+          "footerNote",
+          "footerContact"
+        ],
+        "styles": {
+          "paddingRight": "88px"
+        }
+      }
+    },
+    {
+      "id": "isaiFooter",
+      "type": "container",
+      "config": {
+        "tag": "footer",
+        "classes": "isaiPage",
+        "components": [
+          "footerInner"
+        ],
+        "id": "site-footer",
+        "styles": {
+          "backgroundColor": "#FAF6EE",
+          "color": "#221B14",
+          "fontWeight": "400"
+        }
+      }
+    },
+    {
+      "id": "floatingChat",
+      "type": "link",
+      "valueInstructions": "set:config.href,i18n,page.chat;set:config.ariaLabel,i18n,page.whats",
+      "config": {
+        "href": "#",
+        "ariaLabel": "",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "classes": "isaiChat ank-color-HASHFFFFFF",
+        "components": [
+          "chatSymbol"
+        ]
+      }
+    },
+    {
+      "id": "chatSymbol",
+      "type": "icon",
+      "config": {
+        "iconName": "chat",
+        "ariaHidden": true,
+        "classes": "ank-color-HASHFFFFFF ank-fontSize-26px"
       }
     }
   ]
