@@ -5,7 +5,9 @@
   "lang": "es",
   "dictionary": {
     "page": {
+      "shipImageAlt": "Buque portacontenedores llegando a México para una operación empresarial internacional",
       "nav": {
+        "homeAria": "Inicio de Astra Legal",
         "skip": "Saltar al contenido de la campaña",
         "brandAria": "Astra Legal soft landing China–México",
         "services": "Servicios",

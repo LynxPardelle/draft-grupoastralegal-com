@@ -5,7 +5,9 @@
   "lang": "en",
   "dictionary": {
     "page": {
+      "shipImageAlt": "Container ship arriving in Mexico for an international business operation",
       "nav": {
+        "homeAria": "Astra Legal home",
         "skip": "Skip to campaign content",
         "brandAria": "Astra Legal China–Mexico soft landing",
         "services": "Services",
