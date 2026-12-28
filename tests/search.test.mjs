@@ -86,8 +86,20 @@ test('The questions in the search graph match reader-facing answers in every loc
   }
 });
 
-test('Unapproved Spanish guides are reachable, localized and excluded from indexing', () => {
-  const review = pages.filter(route => read(route.pageId + '/page-config').metadata?.review === 'pending-legal-review');
+test('Every public path allows discovery and only the error page stays excluded', () => {
+  const error = site.routes.find(r => r.pageId === site.notFoundPageId);
+  assert.deepEqual(site.sitemap.excludePaths, [error.path]);
+  assert.match(read(error.pageId + '/page-config').seo.robots, /\bnoindex\b/);
+  for (const {path, pageId} of pages) {
+    const robots = read(pageId + '/page-config').seo.robots ?? site.site.seo.robots;
+    assert.equal(robots, 'index,follow,max-image-preview:large', path);
+  }
+});
+
+test('The five Spanish guides and six articles are linked from established pages', () => {
+  const spanish = pages.filter(route => route.language === 'es');
+  assert.equal(spanish.length, 11);
+  let articles = 0;
   const rootLinks = new Set();
   const allPaths = new Set(site.routes.map(route => route.path));
   const visit = id => {
@@ -100,13 +112,15 @@ test('Unapproved Spanish guides are reachable, localized and excluded from index
       visit(site.routes.find(r => r.path === href).pageId);
     }
   };
-  for (const route of pages.filter(r => !site.sitemap.excludePaths.includes(r.path))) visit(route.pageId);
-  for (const {path, pageId, language} of review) {
+  for (const route of pages.filter(r => !r.language)) visit(route.pageId);
+  for (const {path, pageId} of spanish) {
     const cfg = read(pageId + '/page-config');
-    assert.equal(language, 'es');
-    assert.ok(site.sitemap.excludePaths.includes(path));
-    assert.match(cfg.seo.robots, /\bnoindex\b/);
-    assert.equal(cfg.metadata.status, 'local-draft');
+    const article = cfg.structuredData.entries[0]['@graph'].find(node => node['@type'] === 'Article');
+    if (article) {
+      articles++;
+      assert.equal(article.datePublished, '2026-12-27', path);
+      assert.ok(article.dateModified >= article.datePublished, path);
+    }
     assert.ok(rootLinks.has(pageId), path);
     const header = read(pageId + '/components').components.find(v => v.id === 'headerActions');
     assert.equal(header.config.components.includes('languageMenu'), false, path);
@@ -114,5 +128,6 @@ test('Unapproved Spanish guides are reachable, localized and excluded from index
     assert.ok(copy.notice && copy.byline && copy.direct);
     assert.doesNotMatch(JSON.stringify(copy), /\[COMPLETAR|\bTODO\b/);
   }
+  assert.equal(articles, 6);
   assert.equal(site.runtime.analytics.enabled, false);
 });
