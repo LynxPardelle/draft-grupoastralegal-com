@@ -5,16 +5,16 @@
   "lang": "es",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Servicios",
       "title": "Soft landing para empresas internacionales",
       "summary": "Te ayudamos a traer tu empresa a México. Nosotros nos encargamos de la creación, permisos y establecimiento desde 0 para que tú solo te enfoques en la operación y crecimiento.",
       "heroImageAlt": "Buque portacontenedores llegando a México para una operación empresarial internacional",
       "intro": "Astra Legal organiza el aterrizaje jurídico de empresas que buscan invertir, contratar, proteger activos y operar en México. El enfoque combina prevención, coordinación local y documentación clara para decisiones ejecutivas.",
-      "asideTitle": "Útil cuando el asunto involucra",
+      "asideTitle": "Documentos para la valoración",
       "asideItems": [
-        "Entrada al mercado mexicano",
-        "Relación con autoridades",
-        "Contratos, permisos y riesgos iniciales"
+        "Descripción del proyecto y ubicación prevista.",
+        "Esquema de socios y participación de la empresa extranjera.",
+        "Borradores de contratos de renta, distribución o suministro."
       ],
       "cards": [
         {
@@ -57,95 +57,54 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Confianza práctica",
-      "trustTitle": "Antes de actuar, el caso se ordena.",
-      "trustDescription": "Cada servicio inicia con contexto, alcance y una ruta responsable. La información sensible se pide solo cuando el canal y el objetivo están claros.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Método claro",
-          "description": "Hechos, documentos, plazos y riesgos se separan antes de recomendar una acción.",
-          "benefits": [
-            "Criterio verificable"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Cuidado de información",
-          "description": "El primer contacto se mantiene general hasta confirmar alcance y canal adecuado.",
-          "benefits": [
-            "Sin adjuntos innecesarios"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Atención multilingüe",
-          "description": "El primer acercamiento puede prepararse en español, inglés o chino según el asunto.",
-          "benefits": [
-            "Contexto nacional e internacional"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Módulo de entrada",
-      "moduleTitle": "De intención comercial a operación defendible.",
-      "moduleDescription": "El aterrizaje se organiza por hitos: estructura, permisos, contratos, autoridad y control documental para operar con menos fricción.",
-      "moduleItems": [
-        {
-          "icon": "saved_search",
-          "title": "Lectura de entrada",
-          "description": "Actividad, socios, inversión, permisos y obligaciones se revisan antes de elegir la vía.",
-          "benefits": [
-            "Mapa de riesgos iniciales",
-            "Prioridades por hito"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "account_tree",
-          "title": "Coordinación local",
-          "description": "Contratos, autoridades y terceros se ordenan con una agenda legal visible.",
-          "benefits": [
-            "Responsables claros",
-            "Seguimiento bilingüe o trilingüe"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Operación protegida",
-          "description": "La documentación queda preparada para auditorías, cambios regulatorios y decisiones ejecutivas.",
-          "benefits": [
-            "Control documental",
-            "Plan de continuidad"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
-      "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
+      "ctaTitle": "¿Quieres revisar tu caso?",
+      "ctaDescription": "Al agendar, pregunta por el alcance y el costo de la valoración. Si recibiste un aviso, menciona la fecha desde el primer contacto.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "searchTitle": "Soft landing en México para empresas internacionales",
+      "answer": "Para abrir una empresa en México, empieza por definir qué vas a vender, dónde operarás y quiénes serán los socios. Astra Legal revisa la participación extranjera, la constitución de la sociedad y los permisos que pueden condicionar tu apertura.",
+      "stepsLabel": "Cómo preparar tu consulta",
+      "stepList": "<ol><li>Define la actividad principal y el lugar de operación.</li><li>Compara cómo se tomarán las decisiones entre los socios.</li><li>Identifica los trámites necesarios antes de firmar contratos.</li></ol>",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20entrada%20de%20empresas%20a%20M%C3%A9xico.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿El servicio también es para empresas de China?",
+          "a": "Sí. Si tu empresa opera en China y planea vender o fabricar en México, indica el giro, la ciudad prevista y si prefieres preparar la consulta en español, inglés o chino."
+        },
+        {
+          "q": "¿Puede una empresa extranjera tener el 100 % del capital?",
+          "a": "En muchas actividades es posible. La Ley de Inversión Extranjera prevé actividades reservadas, límites y supuestos de autorización. Primero hay que identificar el giro exacto."
+        },
+        {
+          "q": "¿Conviene una S. de R.L. o una S.A.?",
+          "a": "La sociedad de responsabilidad limitada se organiza en partes sociales y la sociedad anónima en acciones. Compara las reglas para admitir socios, transferir la participación y tomar decisiones."
+        },
+        {
+          "q": "¿Qué debo revisar antes de rentar una bodega?",
+          "a": "Describe el uso que tendrá el inmueble. Una planta de producción, un centro de distribución y una oficina pueden requerir permisos distintos. Conviene revisar el domicilio antes de comprometer la inversión."
+        },
+        {
+          "q": "¿Cuánto cuesta y cuánto tarda la apertura?",
+          "a": "Distingue la fecha de constitución de la fecha para iniciar operaciones. Pide un calendario por trámite y una cotización que separe honorarios, gastos notariales, derechos y traducciones."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Ley de Inversión Extranjera, artículos 4 a 9",
+        "Ley General de Sociedades Mercantiles, artículos 58, 65 y 87"
+      ],
+      "moreTitle": "Servicios y guías relacionados",
+      "moreLink0": "Registro de marca",
+      "moreLink1": "Registro de patentes",
+      "moreLink2": "China to Mexico · English",
+      "moreLink3": "中国企业进入墨西哥 · 中文",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
     }
   }
 }

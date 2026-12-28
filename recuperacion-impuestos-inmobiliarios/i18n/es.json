@@ -9,26 +9,39 @@
       "title": "Explora si puedes recuperar el ISAI que pagaste de más",
       "summary": "Si compraste una casa o departamento en Ciudad de México, Los Cabos o Tulum, obtén una estimación orientativa en tres preguntas, sin registro y sin compromiso.",
       "intro": "Revisamos tu contrato de compraventa, el pago de ISAI y los plazos vigentes para confirmar si existe una vía clara. El cálculo es una estimación general, no una garantía.",
-      "asideTitle": "Antes de avanzar",
-      "asideItems": ["Tres preguntas", "Estimación sin costo", "Proceso legal formal"],
+      "asideTitle": "Documentos para la valoración",
+      "asideItems": [
+        "Escritura de adquisición o contrato de compraventa.",
+        "Comprobante del ISAI con fecha e importe.",
+        "Desglose de la notaría y avalúo, si lo tienes."
+      ],
       "cards": [
         {
           "icon": "saved_search",
           "title": "Evaluamos tu caso",
           "description": "Revisamos tu contrato, el pago de ISAI y los plazos vigentes para confirmar si procede la devolución.",
-          "benefits": ["Contrato y comprobantes", "Plazos aplicables"]
+          "benefits": [
+            "Contrato y comprobantes",
+            "Plazos aplicables"
+          ]
         },
         {
           "icon": "assignment",
           "title": "Presentamos la estrategia legal",
           "description": "Si tu caso procede, iniciamos el trámite ante la autoridad correspondiente con el expediente documentado.",
-          "benefits": ["Ruta jurídica clara", "Expediente completo"]
+          "benefits": [
+            "Ruta jurídica clara",
+            "Expediente completo"
+          ]
         },
         {
           "icon": "account_balance_wallet",
           "title": "Damos seguimiento",
           "description": "Acompañamos el procedimiento hasta su resolución y te mantenemos informado en cada etapa.",
-          "benefits": ["Seguimiento continuo", "Comunicación clara"]
+          "benefits": [
+            "Seguimiento continuo",
+            "Comunicación clara"
+          ]
         }
       ],
       "calculator": {
@@ -37,9 +50,18 @@
         "description": "Tres preguntas. Sin registrarte, sin compromiso.",
         "cityLabel": "¿Dónde compraste tu propiedad?",
         "cityOptions": [
-          { "value": 8, "label": "Ciudad de México" },
-          { "value": 3, "label": "Los Cabos" },
-          { "value": -3, "label": "Tulum" }
+          {
+            "value": 8,
+            "label": "Ciudad de México"
+          },
+          {
+            "value": 3,
+            "label": "Los Cabos"
+          },
+          {
+            "value": -3,
+            "label": "Tulum"
+          }
         ],
         "propertyLabel": "¿Cuál fue el valor de la propiedad al comprarla?",
         "propertyPlaceholder": "Ej. 5,000,000",
@@ -47,19 +69,45 @@
         "sliderHint": "Desliza o escribe el precio exacto. Puedes escribir importes mayores a $20 millones.",
         "sliderOutOfScale": "El importe escrito supera la escala del deslizador; calcularemos con el valor exacto que ingresaste.",
         "propertyValidation": [
-          { "type": "required", "message": "Ingresa el valor de la propiedad." },
-          { "type": "min", "value": 1000000, "message": "Ingresa un valor de al menos $1,000,000 MXN." }
+          {
+            "type": "required",
+            "message": "Ingresa el valor de la propiedad."
+          },
+          {
+            "type": "min",
+            "value": 1000000,
+            "message": "Ingresa un valor de al menos $1,000,000 MXN."
+          }
         ],
         "yearLabel": "¿En qué año compraste la propiedad?",
         "yearOptions": [
-          { "value": 2021, "label": "2021" },
-          { "value": 2022, "label": "2022" },
-          { "value": 2023, "label": "2023" },
-          { "value": 2024, "label": "2024" }
+          {
+            "value": 2021,
+            "label": "2021"
+          },
+          {
+            "value": 2022,
+            "label": "2022"
+          },
+          {
+            "value": 2023,
+            "label": "2023"
+          },
+          {
+            "value": 2024,
+            "label": "2024"
+          }
         ],
         "yearValidation": [
-          { "type": "required", "message": "Selecciona el año de compra." },
-          { "type": "pattern", "value": "^(2021|2022|2023|2024)$", "message": "Selecciona el año de compra." }
+          {
+            "type": "required",
+            "message": "Selecciona el año de compra."
+          },
+          {
+            "type": "pattern",
+            "value": "^(2021|2022|2023|2024)$",
+            "message": "Selecciona el año de compra."
+          }
         ],
         "errors": {
           "propertyRequired": "Ingresa el valor de la propiedad.",
@@ -75,10 +123,56 @@
         "resultCta": "Hablar por WhatsApp con Astra Legal",
         "reset": "Calcular de nuevo"
       },
-      "ctaTitle": "¿Compraste una propiedad en CDMX, Los Cabos o Tulum?",
+      "ctaTitle": "¿Quieres revisar tu caso?",
       "ctaDescription": "Revisamos tu caso y los plazos aplicables para confirmar si existe una vía de recuperación.",
       "primaryLabel": "Agenda una valoración inicial",
-      "secondaryLabel": "Ver opciones de contacto"
+      "secondaryLabel": "Ver opciones de contacto",
+      "searchTitle": "¿Puedo recuperar el ISAI que pagué al comprar mi casa?",
+      "answer": "Para saber si puedes solicitar la devolución del Impuesto sobre Adquisición de Inmuebles (ISAI), hay que revisar dónde y cuándo pagaste y cómo se calculó el impuesto. La calculadora de Astra Legal ofrece una estimación para compras en Ciudad de México, Los Cabos y Tulum.",
+      "stepsLabel": "Cómo preparar tu consulta",
+      "stepList": "<ol><li>Ubica el lugar de la compra y la fecha de pago del impuesto.</li><li>Identifica el ISAI dentro del desglose de gastos de la notaría.</li><li>Solicita una revisión del cálculo y de los plazos vigentes.</li></ol>",
+      "calcNote": "La calculadora admite compras de 2021 a 2024 desde un millón de pesos. Si tu compra queda fuera de esos filtros, pide una revisión directa.",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20revisi%C3%B3n%20del%20ISAI.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿El ISAI es lo mismo que el predial?",
+          "a": "Son conceptos distintos. Para esta revisión interesa el impuesto por adquirir el inmueble. Si solo tienes el total de gastos de escrituración, solicita a la notaría el desglose y la constancia de pago."
+        },
+        {
+          "q": "¿Qué resolvió la Suprema Corte sobre el ISAI en CDMX?",
+          "a": "En el registro 2032742, la Corte concluyó que la tarifa del artículo 113 del Código Fiscal capitalino vigente en 2024 vulneró la proporcionalidad tributaria. Ese criterio por sí solo no genera una devolución automática."
+        },
+        {
+          "q": "¿Aplica el mismo criterio en Los Cabos o Tulum?",
+          "a": "El criterio citado analiza la tarifa de Ciudad de México para 2024. En Los Cabos y Tulum se debe revisar la regulación local del año correspondiente y el cálculo que se aplicó a la compra."
+        },
+        {
+          "q": "¿Cuánto tiempo tengo para solicitar una revisión?",
+          "a": "Consulta cuanto antes. El lugar, la fecha de pago, las notificaciones y la vía disponible determinan qué plazo se debe revisar. Elegir un año en la calculadora no confirma que siga abierto."
+        },
+        {
+          "q": "¿Cómo se revisa una compra en CDMX de 2024?",
+          "a": "Ejemplo hipotético. Una persona compró un departamento en 2024 y solo conoce el total pagado a la notaría. Primero habría que identificar el importe del ISAI y después comparar la base, la tarifa y el recibo para valorar si existe una vía vigente."
+        },
+        {
+          "q": "¿Qué hago si mi año de compra o el importe no aparece?",
+          "a": "Pide una valoración directa con la ciudad y el año de compra. Los límites de la calculadora solo delimitan la estimación. Evita elegir un año distinto o modificar el precio para obtener un resultado."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Suprema Corte de Justicia de la Nación, registro 2032742 sobre la tarifa de CDMX de 2024"
+      ],
+      "moreTitle": "Servicios y guías relacionados",
+      "moreLink0": "Escudo vs SAT y Secretarías de Gobierno",
+      "moreLink1": "Protección patrimonial, matrimonio y divorcio",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
     }
   }
 }

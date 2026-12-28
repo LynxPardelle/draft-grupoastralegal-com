@@ -9,26 +9,39 @@
       "title": "Explore whether you could recover overpaid ISAI",
       "summary": "If you purchased a house or apartment in Mexico City, Los Cabos, or Tulum, get an indicative estimate in three questions, with no registration or obligation.",
       "intro": "We review your purchase agreement, ISAI payment, and applicable time limits to confirm whether a clear recovery path exists. The calculation is a general estimate, not a guarantee.",
-      "asideTitle": "Before moving forward",
-      "asideItems": ["Three questions", "No-cost estimate", "Formal legal process"],
+      "asideTitle": "Documents for your consultation",
+      "asideItems": [
+        "Deed of acquisition or purchase agreement.",
+        "ISAI payment receipt showing the date and amount.",
+        "The notary’s breakdown and any available appraisal."
+      ],
       "cards": [
         {
           "icon": "saved_search",
           "title": "We assess your case",
           "description": "We review your agreement, ISAI payment, and applicable time limits to confirm whether recovery may proceed.",
-          "benefits": ["Agreement and receipts", "Applicable time limits"]
+          "benefits": [
+            "Agreement and receipts",
+            "Applicable time limits"
+          ]
         },
         {
           "icon": "assignment",
           "title": "We present the legal strategy",
           "description": "If your case qualifies, we begin the process before the appropriate authority with a documented file.",
-          "benefits": ["Clear legal path", "Complete file"]
+          "benefits": [
+            "Clear legal path",
+            "Complete file"
+          ]
         },
         {
           "icon": "account_balance_wallet",
           "title": "We follow through",
           "description": "We accompany the process through resolution and keep you informed at every stage.",
-          "benefits": ["Continuous follow-up", "Clear communication"]
+          "benefits": [
+            "Continuous follow-up",
+            "Clear communication"
+          ]
         }
       ],
       "calculator": {
@@ -37,9 +50,18 @@
         "description": "Three questions. No registration, no obligation.",
         "cityLabel": "Where did you purchase your property?",
         "cityOptions": [
-          { "value": 8, "label": "Mexico City" },
-          { "value": 3, "label": "Los Cabos" },
-          { "value": -3, "label": "Tulum" }
+          {
+            "value": 8,
+            "label": "Mexico City"
+          },
+          {
+            "value": 3,
+            "label": "Los Cabos"
+          },
+          {
+            "value": -3,
+            "label": "Tulum"
+          }
         ],
         "propertyLabel": "What was the property's purchase value?",
         "propertyPlaceholder": "E.g. 5,000,000",
@@ -47,19 +69,45 @@
         "sliderHint": "Slide or enter the exact price. You can type amounts above MXN 20 million.",
         "sliderOutOfScale": "The entered price exceeds the slider scale; the estimate will use your exact amount.",
         "propertyValidation": [
-          { "type": "required", "message": "Enter the property's purchase value." },
-          { "type": "min", "value": 1000000, "message": "Enter a value of at least $1,000,000 MXN." }
+          {
+            "type": "required",
+            "message": "Enter the property's purchase value."
+          },
+          {
+            "type": "min",
+            "value": 1000000,
+            "message": "Enter a value of at least $1,000,000 MXN."
+          }
         ],
         "yearLabel": "In what year did you purchase the property?",
         "yearOptions": [
-          { "value": 2021, "label": "2021" },
-          { "value": 2022, "label": "2022" },
-          { "value": 2023, "label": "2023" },
-          { "value": 2024, "label": "2024" }
+          {
+            "value": 2021,
+            "label": "2021"
+          },
+          {
+            "value": 2022,
+            "label": "2022"
+          },
+          {
+            "value": 2023,
+            "label": "2023"
+          },
+          {
+            "value": 2024,
+            "label": "2024"
+          }
         ],
         "yearValidation": [
-          { "type": "required", "message": "Select the purchase year." },
-          { "type": "pattern", "value": "^(2021|2022|2023|2024)$", "message": "Select the purchase year." }
+          {
+            "type": "required",
+            "message": "Select the purchase year."
+          },
+          {
+            "type": "pattern",
+            "value": "^(2021|2022|2023|2024)$",
+            "message": "Select the purchase year."
+          }
         ],
         "errors": {
           "propertyRequired": "Enter the property's purchase value.",
@@ -75,10 +123,56 @@
         "resultCta": "Chat with Astra Legal on WhatsApp",
         "reset": "Calculate again"
       },
-      "ctaTitle": "Did you purchase a property in Mexico City, Los Cabos, or Tulum?",
+      "ctaTitle": "Ready to discuss your case?",
       "ctaDescription": "We review your case and the applicable time limits to confirm whether a recovery path exists.",
       "primaryLabel": "Schedule an initial assessment",
-      "secondaryLabel": "View contact options"
+      "secondaryLabel": "View contact options",
+      "searchTitle": "Can I get a refund of the ISAI I paid when buying my home?",
+      "answer": "To assess a possible refund of the Impuesto sobre Adquisición de Inmuebles (ISAI), check where and when you paid and how the tax was calculated. Astra Legal’s calculator provides estimates for purchases in Ciudad de México, Los Cabos and Tulum.",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Identify where you bought the property and when you paid the tax.</li><li>Locate the ISAI in the notary’s itemized statement.</li><li>Request a review of the calculation and applicable deadlines.</li></ol>",
+      "calcNote": "The calculator covers 2021–2024 purchases from MXN 1 million. For other purchases, request a direct review.",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20an%20ISAI%20review.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Frequently asked questions",
+      "answers": [
+        {
+          "q": "Is ISAI the same as predial?",
+          "a": "They are different taxes. This review concerns the tax on acquiring property. If you only know the total closing costs, ask the notary for a breakdown and proof of payment."
+        },
+        {
+          "q": "What did Mexico’s Supreme Court decide about ISAI in CDMX?",
+          "a": "In record 2032742, the Court held that the rate schedule in Article 113 of the Código Fiscal capitalino in force in 2024 violated the principle of tax proportionality. This ruling alone does not trigger an automatic refund."
+        },
+        {
+          "q": "Does the same ruling apply in Los Cabos or Tulum?",
+          "a": "The ruling concerns the 2024 rate schedule for Ciudad de México. For Los Cabos and Tulum, check the local rules for the relevant year and the calculation used for your purchase."
+        },
+        {
+          "q": "How much time do I have to request a review?",
+          "a": "Seek advice promptly. Location, payment date, notices and available remedies affect the deadline. Selecting a year in the calculator does not confirm that you still have time."
+        },
+        {
+          "q": "How would you review a 2024 purchase in CDMX?",
+          "a": "Suppose someone bought an apartment in 2024 and only knows the total paid to the notary. First identify the ISAI amount, then compare the tax base, rate schedule and receipt to assess whether a remedy is still available."
+        },
+        {
+          "q": "What if my purchase year or amount is missing?",
+          "a": "Request an individual review with the city and year of purchase. The calculator only estimates figures within its range. Avoid changing the price or year to get a result."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Suprema Corte de Justicia de la Nación, record 2032742 on the 2024 CDMX rate schedule"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Shield against SAT and government ministries",
+      "moreLink1": "Asset protection, marriage, and divorce",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

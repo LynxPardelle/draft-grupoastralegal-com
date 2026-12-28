@@ -23,7 +23,7 @@
       "type": "container",
       "config": {
         "tag": "section",
-        "classes": "sectionBase",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
         "components": [
           "detailHeroContent"
         ]
@@ -38,7 +38,10 @@
         "components": [
           "detailEyebrow",
           "detailTitle",
-          "detailSummary"
+          "detailSummary",
+          "firstActions",
+          "safeStart",
+          "privacyFirst"
         ]
       }
     },
@@ -622,9 +625,67 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.secondaryLabel",
       "config": {
-        "href": "/contacto",
+        "href": "/privacidad",
         "text": "",
         "classes": "secondaryAction"
+      }
+    },
+    {
+      "id": "firstActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "quickWhatsapp",
+          "quickBook"
+        ]
+      }
+    },
+    {
+      "id": "quickWhatsapp",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,contacto_whatsapp,location,quickWhatsapp",
+      "valueInstructions": "set:config.text,i18n,page.whats;set:config.href,i18n,page.writeTo",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "primaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "quickBook",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,contacto_agenda,location,quickBook",
+      "valueInstructions": "set:config.text,i18n,page.book;set:config.href,var,ctaTargets.calendlyUrl",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "secondaryAction ank-color-titleColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "safeStart",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.discretion",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "privacyFirst",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.policy",
+      "config": {
+        "text": "",
+        "href": "/privacidad",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
     }
   ]

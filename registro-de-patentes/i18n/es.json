@@ -5,15 +5,15 @@
   "lang": "es",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Servicios",
       "title": "Registro de patentes",
       "summary": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
       "intro": "El registro de patente necesita coordinación técnica y jurídica. Ayudamos a ordenar la evidencia, definir alcance y preparar la ruta de protección.",
-      "asideTitle": "Útil cuando el asunto involucra",
+      "asideTitle": "Documentos para la valoración",
       "asideItems": [
-        "Invenciones y modelos de utilidad",
-        "Documentación técnica",
-        "Estrategia de protección"
+        "Descripción técnica, dibujos y resultados de pruebas disponibles.",
+        "Cronología de desarrollo y de divulgaciones previas.",
+        "Relación de inventores y contratos sobre la titularidad."
       ],
       "cards": [
         {
@@ -56,95 +56,56 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Confianza práctica",
-      "trustTitle": "Antes de actuar, el caso se ordena.",
-      "trustDescription": "Cada servicio inicia con contexto, alcance y una ruta responsable. La información sensible se pide solo cuando el canal y el objetivo están claros.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Método claro",
-          "description": "Hechos, documentos, plazos y riesgos se separan antes de recomendar una acción.",
-          "benefits": [
-            "Criterio verificable"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Cuidado de información",
-          "description": "El primer contacto se mantiene general hasta confirmar alcance y canal adecuado.",
-          "benefits": [
-            "Sin adjuntos innecesarios"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Atención multilingüe",
-          "description": "El primer acercamiento puede prepararse en español, inglés o chino según el asunto.",
-          "benefits": [
-            "Contexto nacional e internacional"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Módulo técnico-jurídico",
-      "moduleTitle": "Convertir una invención en expediente protegible.",
-      "moduleDescription": "La patente exige traducir información técnica a una ruta jurídica con alcance, evidencia y seguimiento.",
-      "moduleItems": [
-        {
-          "icon": "auto_awesome",
-          "title": "Lectura de novedad",
-          "description": "Se revisa si la invención parece tener elementos diferenciables y aplicables.",
-          "benefits": [
-            "Viabilidad preliminar",
-            "Tipo de protección"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "assignment",
-          "title": "Documentación técnica",
-          "description": "La información se ordena para descripción, reivindicaciones, anexos y soporte.",
-          "benefits": [
-            "Control de versiones",
-            "Alcance defendible"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "autorenew",
-          "title": "Seguimiento de autoridad",
-          "description": "Los requerimientos se atienden con coordinación entre equipo técnico y legal.",
-          "benefits": [
-            "Respuestas preparadas",
-            "Estado del trámite"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
-      "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
+      "ctaTitle": "¿Quieres revisar tu caso?",
+      "ctaDescription": "Al agendar, pregunta por el alcance y el costo de la valoración. Si recibiste un aviso, menciona la fecha desde el primer contacto.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "searchTitle": "Solicitud de patente en México ante el IMPI",
+      "answer": "Para saber si puedes patentar una invención, hay que analizar qué tiene de nuevo, cómo resuelve un problema técnico y si tiene aplicación industrial. Astra Legal revisa los antecedentes y prepara contigo el expediente antes de presentarlo al Instituto Mexicano de la Propiedad Industrial (IMPI).",
+      "stepsLabel": "Cómo preparar tu consulta",
+      "stepList": "<ol><li>Describe el problema que resuelve tu invento sin revelar detalles sensibles.</li><li>Anota cualquier demostración, venta o publicación previa.</li><li>Acuerda un canal confidencial para revisar el diseño y las pruebas.</li></ol>",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20una%20solicitud%20de%20patente.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Se puede patentar una idea?",
+          "a": "Una idea general por sí sola es insuficiente. Para evaluar una patente se necesita una solución técnica concreta que sea nueva, implique actividad inventiva y tenga aplicación industrial."
+        },
+        {
+          "q": "¿Puedo patentar algo que ya mostré en una feria?",
+          "a": "Una divulgación previa puede afectar la novedad, aunque existen excepciones. Anota la fecha, qué se mostró y quién tuvo acceso para revisar la situación antes de divulgar más detalles."
+        },
+        {
+          "q": "¿Cuál es la diferencia entre patente y modelo de utilidad?",
+          "a": "El modelo de utilidad puede servir para un objeto o herramienta cuya modificación aporta una función distinta o una ventaja práctica. Para elegir la vía hay que comparar la mejora con lo que ya existe."
+        },
+        {
+          "q": "¿Qué errores pueden afectar la solicitud?",
+          "a": "Una descripción incompleta puede impedir que se entienda cómo funciona la invención. También hay que comprobar que las reivindicaciones, que delimitan lo que pides proteger, tengan respaldo en la descripción."
+        },
+        {
+          "q": "¿Cuánto tarda una patente en México?",
+          "a": "Para solicitudes nuevas, el artículo 111 Bis prevé hasta un año para resolver a partir del inicio del examen de fondo. La preparación, el examen de forma y la publicación son etapas previas. El tiempo total puede ser mayor."
+        },
+        {
+          "q": "¿Qué costos debo considerar?",
+          "a": "Pregunta por la búsqueda técnica, la redacción, los dibujos y las tarifas del IMPI. Conviene aclarar si la cotización incluye respuestas a oficios, traducciones y pagos posteriores."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Ley Federal de Protección a la Propiedad Industrial, artículos 48 a 52, 58 a 60, 94 y 110 a 112"
+      ],
+      "moreTitle": "Servicios y guías relacionados",
+      "moreLink0": "Propiedad intelectual",
+      "moreLink1": "Registro de marca",
+      "moreLink2": "Soft landing para empresas internacionales",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
     }
   }
 }

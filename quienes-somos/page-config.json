@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Quiénes somos | Astra Legal",
-      "en": "About us | Astra Legal",
-      "zh": "关于我们 | Astra Legal"
+      "es": "Equipo jurídico y abogado fundador en México | Astra Legal",
+      "en": "Meet the Astra Legal team and our approach in Mexico",
+      "zh": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务"
     },
     "description": {
-      "es": "Un equipo de estrategia legal enfocado en resolver problemas complejos con criterio, método y comunicación clara.",
-      "en": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
-      "zh": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。"
+      "es": "Conoce al abogado fundador de Astra Legal y cómo trabaja el despacho con personas, empresas y gobiernos en México. Consulta las formas de atención.",
+      "en": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
+      "zh": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。"
     },
-    "canonical": "https://grupoastralegal.com/quienes-somos",
+    "canonical": {
+      "es": "https://grupoastralegal.com/quienes-somos",
+      "en": "https://grupoastralegal.com/quienes-somos?lang=en",
+      "zh": "https://grupoastralegal.com/quienes-somos?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Quiénes somos | Astra Legal",
-        "en": "About us | Astra Legal",
-        "zh": "关于我们 | Astra Legal"
+        "es": "Equipo jurídico y abogado fundador en México | Astra Legal",
+        "en": "Meet the Astra Legal team and our approach in Mexico",
+        "zh": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务"
       },
       "description": {
-        "es": "Un equipo de estrategia legal enfocado en resolver problemas complejos con criterio, método y comunicación clara.",
-        "en": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
-        "zh": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。"
+        "es": "Conoce al abogado fundador de Astra Legal y cómo trabaja el despacho con personas, empresas y gobiernos en México. Consulta las formas de atención.",
+        "en": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
+        "zh": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。"
       },
-      "url": "https://grupoastralegal.com/quienes-somos",
+      "url": {
+        "es": "https://grupoastralegal.com/quienes-somos",
+        "en": "https://grupoastralegal.com/quienes-somos?lang=en",
+        "zh": "https://grupoastralegal.com/quienes-somos?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Quiénes somos | Astra Legal",
-        "en": "About us | Astra Legal",
-        "zh": "关于我们 | Astra Legal"
+        "es": "Equipo jurídico y abogado fundador en México | Astra Legal",
+        "en": "Meet the Astra Legal team and our approach in Mexico",
+        "zh": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务"
       },
       "description": {
-        "es": "Un equipo de estrategia legal enfocado en resolver problemas complejos con criterio, método y comunicación clara.",
-        "en": "A legal strategy team focused on resolving complex problems with judgment, method, and clear communication.",
-        "zh": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。"
+        "es": "Conoce al abogado fundador de Astra Legal y cómo trabaja el despacho con personas, empresas y gobiernos en México. Consulta las formas de atención.",
+        "en": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
+        "zh": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,212 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Quiénes somos | Astra Legal",
-        "description": "Un equipo de estrategia legal enfocado en resolver problemas complejos con criterio, método y comunicación clara.",
-        "url": "https://grupoastralegal.com/quienes-somos",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Equipo jurídico y abogado fundador en México",
+                "item": "https://grupoastralegal.com/quienes-somos"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#pagina",
+            "@type": "AboutPage",
+            "url": "https://grupoastralegal.com/quienes-somos",
+            "name": "Equipo jurídico y abogado fundador en México",
+            "description": "Conoce al abogado fundador de Astra Legal y cómo trabaja el despacho con personas, empresas y gobiernos en México. Consulta las formas de atención.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/quienes-somos#ruta"
+            },
+            "mainEntity": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Meet the Astra Legal team and our approach in Mexico",
+                  "item": "https://grupoastralegal.com/quienes-somos?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos?lang=en#pagina",
+              "@type": "AboutPage",
+              "url": "https://grupoastralegal.com/quienes-somos?lang=en",
+              "name": "Meet the Astra Legal team and our approach in Mexico",
+              "description": "Learn how Astra Legal helps individuals, businesses and public agencies in Mexico understand their legal options, assess risks and decide what to do next.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/quienes-somos?lang=en#ruta"
+              },
+              "mainEntity": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务",
+                  "item": "https://grupoastralegal.com/quienes-somos?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos?lang=zh#pagina",
+              "@type": "AboutPage",
+              "url": "https://grupoastralegal.com/quienes-somos?lang=zh",
+              "name": "关于 Astra Legal｜墨西哥法律团队与创始律师简介、面向个人和企业的法律咨询方式及跨境支持服务",
+              "description": "了解 Astra Legal 的创始律师和团队如何协助个人、家庭与企业处理墨西哥法律事务。面对涉及多方利益或跨境背景的决定，团队会先了解具体情况，整理文件，再说明可行方案、相关风险和后续步骤。您可以在咨询前了解团队的沟通方式，思考哪些问题需要优先处理，以及希望律师协助您作出什么决定。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/quienes-somos?lang=zh#ruta"
+              },
+              "mainEntity": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

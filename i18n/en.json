@@ -6,7 +6,7 @@
   "dictionary": {
     "ui": {
       "skipToMain": "Skip to main content",
-      "selectLanguage": "Select language",
+      "selectLanguage": "en · Select language",
       "toggleTheme": "Change theme",
       "logoAlt": "Astra Legal logo",
       "openMenu": "Open menu",

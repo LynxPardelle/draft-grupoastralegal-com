@@ -6,15 +6,15 @@
   "dictionary": {
     "page": {
       "eyebrow": "Servicios",
-      "title": "Soluciones para decisiones legales que necesitan estructura.",
-      "description": "El menú de Astra Legal se organiza por casos reales: entrada empresarial, defensa frente a autoridad, propiedad intelectual, reclamaciones laborales, consultoría pública y protección patrimonial.",
+      "title": "Servicios legales en México",
+      "description": "Elige tu asunto para conocer los pasos, los documentos útiles y las preguntas que conviene hacer en tu consulta.",
       "services": [
         {
-            "icon": "flight_land",
+          "icon": "flight_land",
           "title": "Soft landing para empresas internacionales",
           "description": "Te ayudamos a traer tu empresa a México. Nosotros nos encargamos de la creación, permisos y establecimiento desde 0 para que tú solo te enfoques en la operación y crecimiento.",
           "href": "/soft-landing-empresas-chinas",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Abrir una empresa en México",
           "benefits": [
             "Entrada al mercado mexicano",
             "Relación con autoridades"
@@ -25,18 +25,18 @@
           "title": "Protección patrimonial, matrimonio y divorcio",
           "description": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
           "href": "/proteccion-patrimonial-matrimonio-divorcio",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Revisar acuerdos familiares",
           "benefits": [
             "Convenios y acuerdos familiares",
             "Divorcio y protección patrimonial"
           ]
         },
         {
-            "icon": "account_balance_wallet",
+          "icon": "account_balance_wallet",
           "title": "Recuperación de impuestos inmobiliarios",
           "description": "Si compraste una casa en Ciudad de México, Tulum o Los Cabos, revisamos si existe base legal y plazo vigente para solicitar la devolución del Impuesto sobre Adquisición de Inmuebles. Si el caso procede, te acompañamos durante el trámite.",
           "href": "/recuperacion-impuestos-inmobiliarios",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Calcular el ISAI",
           "benefits": [
             "Pagos y contribuciones",
             "Actos de autoridad"
@@ -47,51 +47,51 @@
           "title": "Escudo vs SAT y Secretarías de Gobierno",
           "description": "Si el SAT o cualquier otra Secretaría de gobierno quieren frenarte o multarte a ti o a tu empresa cuentas con nuestro escudo para protegerte.",
           "href": "/defensa-fiscal-administrativa-amparo",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Revisar una notificación del SAT",
           "benefits": [
             "Multas, créditos y resoluciones",
             "Recursos administrativos"
           ]
         },
         {
-            "icon": "verified",
+          "icon": "verified",
           "title": "Registro de marca",
           "description": "Búsqueda, presentación y seguimiento de marcas para proteger identidad comercial en México.",
           "href": "/registro-de-marca",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Registrar una marca",
           "benefits": [
             "Búsqueda fonética y conceptual",
             "Clases y estrategia de uso"
           ]
         },
         {
-            "icon": "lightbulb",
+          "icon": "lightbulb",
           "title": "Registro de patentes",
           "description": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
           "href": "/registro-de-patentes",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Consultar una patente",
           "benefits": [
             "Invenciones y modelos de utilidad",
             "Documentación técnica"
           ]
         },
         {
-            "icon": "work_off",
+          "icon": "work_off",
           "title": "Despido injustificado y reclamaciones laborales",
           "description": "Acompañamiento para valorar derechos laborales, pruebas y ruta de reclamación cuando exista despido injustificado.",
           "href": "/despido-injustificado",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Revisar un despido",
           "benefits": [
             "Cartas, pagos y contratos",
             "Conciliación laboral"
           ]
         },
         {
-            "icon": "account_balance",
-            "title": "Consultoría legal para gobiernos",
+          "icon": "account_balance",
+          "title": "Consultoría legal para gobiernos",
           "description": "Apoyo jurídico para proyectos públicos, procedimientos, contratación y prevención de riesgos institucionales.",
           "href": "/consultoria-legal-gobiernos",
-          "linkLabel": "Ver servicio",
+          "linkLabel": "Ver casos institucionales",
           "benefits": [
             "Procedimientos administrativos",
             "Contratación y proyectos"
@@ -100,7 +100,14 @@
       ],
       "contactTitle": "¿Necesitas elegir una ruta?",
       "contactDescription": "Una valoración inicial breve puede ayudar a identificar documentos y primera decisión.",
-      "contactLabel": "Agendar valoración"
+      "contactLabel": "Agendar valoración",
+      "directory": "Áreas de atención",
+      "extraTitle": "Guías legales en español",
+      "extraLink0": "Sucesiones y testamentos",
+      "extraLink1": "Litigio civil",
+      "extraLink2": "Propiedad intelectual",
+      "extraLink3": "Divorcio y convenios",
+      "extraLink4": "Capitulaciones y protección patrimonial"
     }
   }
 }

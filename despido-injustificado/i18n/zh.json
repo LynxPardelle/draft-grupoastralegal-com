@@ -5,15 +5,15 @@
   "lang": "zh",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · 法律服务",
       "title": "不当解雇与劳动索赔",
       "summary": "在可能存在不当解雇时，评估劳动权利、证据和索赔路径。",
       "intro": "第一步是整理事实和文件，由此确定调解、索赔或防御的现实路径。",
-      "asideTitle": "适用于涉及以下事项",
+      "asideTitle": "咨询前准备的材料",
       "asideItems": [
-        "通知、付款与合同",
-        "劳动调解",
-        "索赔或防御"
+        "劳动合同及现有工资单。",
+        "解雇通知、相关消息或电子邮件。",
+        "最后一笔付款的明细及已签文件的副本。"
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "实用信任",
-      "trustTitle": "行动前先整理事项。",
-      "trustDescription": "每项服务都从背景、范围和负责任路径开始。只有在渠道和目标明确后才请求敏感信息。",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "清晰方法",
-          "description": "在建议行动前区分事实、文件、期限和风险。",
-          "benefits": [
-            "可验证判断"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "信息保护",
-          "description": "在确认范围和渠道前，初次联系保持一般信息。",
-          "benefits": [
-            "避免不必要附件"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "多语言支持",
-          "description": "初步沟通可根据事项以西班牙语、英语或中文准备。",
-          "benefits": [
-            "本地与国际背景"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "劳动模块",
-      "moduleTitle": "以证据支持事实、计算和调解。",
-      "moduleDescription": "劳动路径从日期、付款、文件和沟通记录开始，以判断调解或索赔。",
-      "moduleItems": [
-        {
-          "icon": "history",
-          "title": "时间线",
-          "description": "整理入职、离职、付款、通知和相关沟通。",
-          "benefits": [
-            "可验证日期",
-            "关键文件"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "初步计算",
-          "description": "把可索赔项目与预期或不完整信息区分开。",
-          "benefits": [
-            "劳动项目",
-            "谈判边界"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "groups",
-          "title": "调解或索赔",
-          "description": "根据证据、紧急性和各方意愿确定下一步。",
-          "benefits": [
-            "可能协议",
-            "正式档案"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "在决定路径前先分享背景。",
-      "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
+      "ctaTitle": "需要咨询您的情况吗？",
+      "ctaDescription": "预约时请询问咨询范围和费用。如收到通知，请在首次联系时说明日期。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "前往联系",
+      "searchTitle": "在墨西哥遭遇无正当理由解雇怎么办？",
+      "answer": "如果您被解雇，请立即记录日期及雇主如何通知您，保留工资单和工作消息。建议尽快咨询，核查期限、尚未支付的款项以及是否需要参加劳动调解。",
+      "stepsLabel": "如何准备咨询",
+      "stepList": "<ol><li>记录入职和被解雇的日期。</li><li>列明工资、福利和未付款项。</li><li>核查期限并确认有管辖权的调解中心。</li></ol>",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=%E6%82%A8%E5%A5%BD%EF%BC%8CAstra%20Legal%E3%80%82%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%EF%BC%8C%E4%B8%BB%E9%A2%98%E6%98%AF%E5%8A%B3%E5%8A%A8%E4%BA%89%E8%AE%AE%E3%80%82",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。",
+      "questionLabel": "常见问题",
+      "answers": [
+        {
+          "q": "被解雇后多久内可以主张权利？",
+          "a": "根据《Ley Federal del Trabajo》第 518 条，因解除劳动关系而主张权利的期限为两个月，自被解雇次日起算。依法提出调解申请会暂停该期限的计算。请尽快核查您的具体日期。"
+        },
+        {
+          "q": "起诉前必须先调解吗？",
+          "a": "根据《Ley Federal del Trabajo》，一般应在起诉前尝试调解。第 685 Ter 条规定了例外情形。主管机关取决于行业和个案情况。"
+        },
+        {
+          "q": "雇主只是口头解雇我，怎么办？",
+          "a": "记录日期、地点、通知人及在场人员。保留相关消息或调班通知，收集现有工资单。"
+        },
+        {
+          "q": "没有签书面合同也可以咨询吗？",
+          "a": "可以。请整理付款凭证、排班表、工作指令和其他沟通记录，以便说明您为谁工作以及如何工作。"
+        },
+        {
+          "q": "怎样估算应得的款项？",
+          "a": "请分开计算拖欠的工资、福利和可能获得的赔偿。估算时需核查相关日期、工资、已付款项和离职原因。"
+        },
+        {
+          "q": "离职时已签过文件怎么办？",
+          "a": "请保留副本，说明签署的是辞职书、收据还是协议，以及签署时谁在场。文件内容及签署情况有助于评估其效力。"
+        }
+      ],
+      "references": "参考资料",
+      "sourceList": [
+        "《Ley Federal del Trabajo》第 20、26、48、518、521、684-B 和 685 Ter 条"
+      ],
+      "moreTitle": "相关服务和指南",
+      "moreLink0": "工作资料",
+      "moreLink1": "Astra 方法",
+      "byline": "Astra Legal · 更新于 2026 年 12 月 27 日",
+      "attorneyLink": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
+      "notice": "本文仅供参考，不构成法律意见或结果保证。具体途径与期限取决于个案。"
     }
   }
 }

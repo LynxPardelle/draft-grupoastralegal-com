@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "capitulaciones-y-proteccion-patrimonial",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Servicios legales",
+      "title": "Capitulaciones matrimoniales y protección patrimonial",
+      "summary": "Las capitulaciones permiten acordar cómo se organizarán los bienes del matrimonio dentro de lo que admite la ley aplicable. Antes de elegir un régimen o modificar acuerdos, identifica lo que cada persona posee, las deudas que tiene y las compras que planean hacer en conjunto.",
+      "sections": [
+        {
+          "heading": "Un inventario para empezar",
+          "text": "Prepara dos listas, una por persona. Para cada bien anota la fecha de adquisición, el titular y si existe financiamiento. Incluye participaciones en negocios, inmuebles y créditos vigentes. No hace falta compartir estados de cuenta por mensaje."
+        },
+        {
+          "heading": "Preguntas que conviene resolver en pareja",
+          "text": "Si compran una vivienda con aportaciones distintas, ¿cómo documentarán cada pago? Si uno administra un negocio, ¿cómo registrarán las aportaciones y los ingresos? Identificar estas decisiones facilita comparar regímenes y discutir acuerdos concretos."
+        },
+        {
+          "heading": "Acuerdos nuevos o cambios",
+          "text": "Si ya se casaron, localicen el acta y las capitulaciones anteriores. Revisen con un profesional qué formalidades se requieren en su entidad y qué efecto tendría cualquier cambio frente a terceros."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20capitulaciones%20matrimoniales.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Qué diferencia hay entre el régimen y las capitulaciones?",
+          "a": "El régimen organiza las relaciones patrimoniales del matrimonio. Las capitulaciones recogen los acuerdos de la pareja dentro de las reglas aplicables."
+        },
+        {
+          "q": "¿Puedo revisar mis acuerdos después de casarme?",
+          "a": "Sí. Para estudiar una modificación conviene revisar el acta, el texto vigente, la entidad y las operaciones realizadas desde el matrimonio."
+        },
+        {
+          "q": "¿Qué pasa si uno de los dos ya tenía un inmueble?",
+          "a": "Identifica la fecha y el título de adquisición, la hipoteca y los pagos posteriores. El tratamiento del inmueble requiere revisar esos antecedentes junto con el régimen."
+        },
+        {
+          "q": "¿Qué información llevo si participo en una empresa?",
+          "a": "Ubica la fecha de ingreso, los documentos de participación y las obligaciones que asumiste. Conserva los documentos corporativos para una revisión confidencial."
+        },
+        {
+          "q": "¿Qué gastos debo preguntar antes de formalizar?",
+          "a": "Pide distinguir la revisión legal y la redacción de los acuerdos de posibles gastos notariales, registrales y de obtención de documentos."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Civil Federal · referencia general, consulta el código de tu estado",
+        "Cámara de Diputados · Código Nacional de Procedimientos Civiles y Familiares (consulta la entrada en vigor local)"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Divorcio y convenios",
+      "relatedLink1": "Sucesiones y testamentos",
+      "relatedLink2": "Protección patrimonial, matrimonio y divorcio",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

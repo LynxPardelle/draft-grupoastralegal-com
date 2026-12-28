@@ -28,35 +28,6 @@
     "canonical": "https://grupoastralegal.com/404",
     "robots": "noindex,follow"
   },
-  "structuredData": {
-    "entries": [
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Página no encontrada | Astra Legal",
-        "description": "La ruta no está disponible en Astra Legal.",
-        "url": "https://grupoastralegal.com/404",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
-          ]
-        }
-      }
-    ]
-  },
   "analytics": {
     "sectionIds": [
       "main-content",

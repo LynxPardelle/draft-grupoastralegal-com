@@ -28,7 +28,10 @@
         "classes": "sectionBase ank-paddingBlock-46px ank-paddingBlock-md-76px",
         "components": [
           "heroGrid"
-        ]
+        ],
+        "styles": {
+          "paddingBlock": "clamp(28px, 4vw, 56px)"
+        }
       }
     },
     {
@@ -40,7 +43,10 @@
         "components": [
           "heroCopy",
           "heroPortraitCard"
-        ]
+        ],
+        "styles": {
+          "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 405px), 1fr))"
+        }
       }
     },
     {
@@ -54,8 +60,9 @@
           "heroEyebrow",
           "heroTitle",
           "heroDescription",
-          "heroQuote",
-          "heroActions"
+          "heroActions",
+          "heroSafety",
+          "heroPaths"
         ]
       }
     },
@@ -74,7 +81,7 @@
         "fetchPriority": "high",
         "styles": {
           "display": "block",
-          "width": "min(360px, 78vw)",
+          "width": "min(312px, 66vw)",
           "height": "auto",
           "maxWidth": "100%",
           "objectFit": "contain"
@@ -95,11 +102,15 @@
     {
       "id": "heroTitle",
       "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.hero.subtitle",
+      "valueInstructions": "set:config.text,i18n,page.hero.searchTitle",
       "config": {
         "tag": "h1",
         "text": "",
-        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_18rem ank-fontSize-md-1_32rem ank-fontWeight-800 ank-lineHeight-1_4 ank-maxWidth-48rem"
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-900 ank-lineHeight-1_1 ank-fontSize-2rem ank-fontSize-md-3rem ank-maxWidth-26ch ank-overflowWrap-anywhere",
+        "styles": {
+          "fontSize": "clamp(2rem, 3.5vw, 3.1rem)",
+          "letterSpacing": "-0.025em"
+        }
       }
     },
     {
@@ -113,38 +124,28 @@
       }
     },
     {
-      "id": "heroQuote",
-      "type": "text",
-      "valueInstructions": "set:config.text,i18n,page.hero.quote",
-      "config": {
-        "tag": "p",
-        "text": "",
-        "classes": "mutedPanel ank-color-titleColor ank-fontWeight-900 ank-lineHeight-1_55 ank-borderLeft-4px__solid__accentColor"
-      }
-    },
-    {
       "id": "heroActions",
       "type": "container",
       "config": {
         "tag": "div",
         "classes": "ank-display-flex ank-gap-12px ank-flexWrap-wrap",
         "components": [
-          "heroPrimary",
-          "heroSecondary"
+          "homeWhatsapp",
+          "heroPrimary"
         ]
       }
     },
     {
       "id": "heroPrimary",
       "type": "link",
-      "eventInstructions": "trackEvent:cta_click,cta,hero_primary,location,hero",
+      "eventInstructions": "trackEvent:cta_click,cta,home_agenda,location,hero",
       "valueInstructions": "set:config.text,i18n,page.hero.primary;set:config.href,var,ctaTargets.calendlyUrl",
       "config": {
         "href": "#",
         "text": "",
         "target": "_blank",
         "rel": "noopener noreferrer",
-        "classes": "primaryAction ank-color-bgColor"
+        "classes": "secondaryAction ank-color-titleColor"
       }
     },
     {
@@ -155,35 +156,7 @@
       "config": {
         "href": "/servicios",
         "text": "",
-        "classes": "secondaryAction"
-      }
-    },
-    {
-      "id": "heroPortraitCard",
-      "type": "generic-card",
-      "valueInstructions": "set:config.title,i18n,page.hero.portraitTitle;set:config.description,i18n,page.hero.portraitDescription;set:config.imageSrc,var,heroAssets.heroImageUrl;set:config.imageAlt,i18n,page.hero.portraitAlt",
-      "config": {
-        "variant": "feature",
-        "icon": "",
-        "title": "",
-        "description": "",
-        "benefits": [],
-        "href": "",
-        "linkLabel": "",
-        "target": "_self",
-        "rel": "",
-        "classes": "panel ank-display-flex ank-flexDirection-column ank-gap-14px ank-bg-secondaryBgColor",
-        "featureIconContainerClasses": "ank-display-flex",
-        "featureIconClasses": "ank-fontSize-1_45rem ank-width-1_45rem ank-height-1_45rem ank-color-linkColor",
-        "featureTitleClasses": "cardTitle",
-        "featureDescriptionClasses": "cardDescription",
-        "benefitsListClasses": "benefitList",
-        "benefitItemClasses": "benefitItem",
-        "benefitIconClasses": "ank-fontSize-1rem ank-color-accentColor ank-marginTop-2px",
-        "benefitTextClasses": "ank-color-secondaryTitleColor",
-        "linkClasses": "cardLink",
-        "imageContainerClasses": "ank-width-100per ank-borderRadius-8px ank-overflow-hidden ank-bg-bgColor",
-        "imageClasses": "ank-display-block ank-width-100per ank-height-auto ank-aspectRatio-4SLASH5 ank-objectFit-cover"
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
     },
     {
@@ -208,7 +181,8 @@
           "homeServicesEyebrow",
           "homeServicesTitle",
           "homeServicesDescription",
-          "homeServicesGrid"
+          "homeServicesGrid",
+          "guidesGroup"
         ]
       }
     },
@@ -582,7 +556,8 @@
         "target": "_blank",
         "rel": "noopener noreferrer",
         "classes": "primaryAction ank-color-bgColor"
-      }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,home_agenda,location,end"
     },
     {
       "id": "homeContactWhatsapp",
@@ -594,7 +569,8 @@
         "target": "_blank",
         "rel": "noopener noreferrer",
         "classes": "secondaryAction"
-      }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,home_whatsapp,location,end"
     },
     {
       "id": "homeContactEmail",
@@ -604,6 +580,183 @@
         "href": "#",
         "text": "",
         "classes": "secondaryAction"
+      }
+    },
+    {
+      "id": "homeWhatsapp",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,home_whatsapp,location,homeWhatsapp",
+      "valueInstructions": "set:config.text,i18n,page.fast;set:config.href,var,ctaTargets.whatsappUrl",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "primaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "heroSafety",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.safe",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "isaiShortcut",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,isai_calculator,location,isaiShortcut",
+      "valueInstructions": "set:config.text,i18n,page.shortcut",
+      "config": {
+        "text": "",
+        "href": "/recuperacion-impuestos-inmobiliarios",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
+      }
+    },
+    {
+      "id": "guidesGroup",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "guidesHeading",
+          "guidesList"
+        ]
+      }
+    },
+    {
+      "id": "guidesHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.guidesTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "guidesList",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "guidesLink0",
+          "guidesLink1",
+          "guidesLink2"
+        ]
+      }
+    },
+    {
+      "id": "guidesLink0",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.guidesLink0",
+      "config": {
+        "text": "",
+        "href": "/sucesiones-y-testamentos",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "guidesLink1",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.guidesLink1",
+      "config": {
+        "text": "",
+        "href": "/litigio-civil",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "guidesLink2",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.guidesLink2",
+      "config": {
+        "text": "",
+        "href": "/propiedad-intelectual",
+        "classes": "secondaryAction ank-color-titleColor",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "heroPortraitCard",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 panel ank-bg-secondaryBgColor",
+        "components": [
+          "founderPortrait",
+          "founderHeading",
+          "founderPosition"
+        ],
+        "styles": {
+          "maxWidth": "480px",
+          "justifySelf": "center",
+          "gap": "10px"
+        }
+      }
+    },
+    {
+      "id": "founderPortrait",
+      "type": "media",
+      "valueInstructions": "set:config.src,var,heroAssets.heroImageUrl;set:config.alt,i18n,page.hero.portraitAlt",
+      "config": {
+        "tag": "image",
+        "alt": "",
+        "src": "",
+        "width": 852,
+        "height": 1280,
+        "decoding": "async",
+        "loading": "eager",
+        "fetchPriority": "high",
+        "classes": "ank-display-block ank-width-100per ank-height-auto",
+        "styles": {
+          "aspectRatio": "4 / 5",
+          "objectFit": "cover",
+          "objectPosition": "center 30%",
+          "borderRadius": "6px"
+        }
+      }
+    },
+    {
+      "id": "founderHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.hero.portraitTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "founderPosition",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.hero.portraitDescription",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "heroPaths",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "heroSecondary",
+          "isaiShortcut"
+        ],
+        "styles": {
+          "gap": "6px 22px"
+        }
       }
     }
   ]

@@ -4,12 +4,18 @@ import test from 'node:test';
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
 
-test('QA-009 removes the repeated hero wordmark while preserving the approved heading', () => {
+test('QA-009 removes the repeated hero wordmark while preserving the approved proposition above the search heading', () => {
   const home = readJson('default/components.json').components;
   const hero = home.find(({ id }) => id === 'heroCopy');
   const title = home.find(({ id }) => id === 'heroTitle');
   assert.equal(title.config.tag, 'h1');
-  assert.equal(title.valueInstructions, 'set:config.text,i18n,page.hero.subtitle');
+  assert.equal(title.valueInstructions, 'set:config.text,i18n,page.hero.searchTitle');
+  assert.equal(hero.config.components.indexOf('heroEyebrow') + 1, hero.config.components.indexOf('heroTitle'));
+  for (const locale of ['es', 'en', 'zh']) {
+    const copy = readJson(`default/i18n/${locale}.json`).dictionary.page.hero;
+    assert.equal(copy.eyebrow, copy.subtitle);
+    assert.ok(copy.searchTitle && copy.searchTitle !== copy.subtitle);
+  }
   assert.equal(hero.config.components[0], 'heroBrandLogo');
   assert.equal(hero.config.components.includes('heroSubtitle'), false);
 });

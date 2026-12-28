@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "herencia-inmuebles-varios-estados",
+  "components": [
+    {
+      "id": "contentPage",
+      "type": "container",
+      "config": {
+        "tag": "main",
+        "classes": "ank-width-100per",
+        "components": [
+          "guideHero",
+          "guideBody",
+          "guideCta"
+        ],
+        "id": "main-content",
+        "tabindex": -1
+      }
+    },
+    {
+      "id": "guideHero",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px ank-bg-secondaryBgColor",
+        "components": [
+          "guideHeader"
+        ]
+      }
+    },
+    {
+      "id": "guideHeader",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "parentTopic",
+          "guideTitle",
+          "guideIntro",
+          "firstActions",
+          "safeStart"
+        ],
+        "styles": {
+          "width": "100%",
+          "maxWidth": "920px",
+          "gap": "20px"
+        }
+      }
+    },
+    {
+      "id": "parentTopic",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.back",
+      "config": {
+        "text": "",
+        "href": "/sucesiones-y-testamentos",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "guideTitle",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.title",
+      "config": {
+        "tag": "h1",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-900 ank-lineHeight-1_1 ank-fontSize-2rem ank-fontSize-md-3rem ank-maxWidth-26ch ank-overflowWrap-anywhere"
+      }
+    },
+    {
+      "id": "guideIntro",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.summary",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "sectionSubtitle"
+      }
+    },
+    {
+      "id": "guideBody",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px",
+        "components": [
+          "guideSections"
+        ]
+      }
+    },
+    {
+      "id": "guideSections",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "guideBlock0",
+          "guideBlock1",
+          "guideBlock2",
+          "references",
+          "relatedGroup",
+          "attribution"
+        ],
+        "styles": {
+          "width": "100%",
+          "maxWidth": "920px",
+          "gap": "36px"
+        }
+      }
+    },
+    {
+      "id": "firstActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "quickWhatsapp",
+          "quickBook"
+        ]
+      }
+    },
+    {
+      "id": "quickWhatsapp",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,sucesiones_y_testamentos_whatsapp,location,quickWhatsapp",
+      "valueInstructions": "set:config.text,i18n,page.whats;set:config.href,i18n,page.writeTo",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "primaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "quickBook",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,sucesiones_y_testamentos_agenda,location,quickBook",
+      "valueInstructions": "set:config.text,i18n,page.book;set:config.href,var,ctaTargets.calendlyUrl",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "secondaryAction ank-color-titleColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "safeStart",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.discretion",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "guideBlock0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "guideBlock0Heading",
+          "guideBlock0Text"
+        ]
+      }
+    },
+    {
+      "id": "guideBlock0Heading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.sections.0.heading",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "guideBlock0Text",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.sections.0.text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "guideBlock1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "guideBlock1Heading",
+          "guideBlock1Text"
+        ]
+      }
+    },
+    {
+      "id": "guideBlock1Heading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.sections.1.heading",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "guideBlock1Text",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.sections.1.text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "guideBlock2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "guideBlock2Heading",
+          "guideBlock2Text"
+        ]
+      }
+    },
+    {
+      "id": "guideBlock2Heading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.sections.2.heading",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "guideBlock2Text",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.sections.2.text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1_03rem ank-lineHeight-1_7"
+      }
+    },
+    {
+      "id": "references",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "sourceHeading",
+          "reference0"
+        ]
+      }
+    },
+    {
+      "id": "sourceHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.references",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "cardTitle"
+      }
+    },
+    {
+      "id": "reference0",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.sourceList.0",
+      "config": {
+        "text": "",
+        "href": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPCF.pdf",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "relatedGroup",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "relatedHeading",
+          "relatedList"
+        ]
+      }
+    },
+    {
+      "id": "relatedHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.relatedTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "relatedList",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "relatedLink0",
+          "relatedLink1"
+        ]
+      }
+    },
+    {
+      "id": "relatedLink0",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.relatedLink0",
+      "config": {
+        "text": "",
+        "href": "/sucesiones-y-testamentos",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "relatedLink1",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.relatedLink1",
+      "config": {
+        "text": "",
+        "href": "/herencia-mexico-desde-el-extranjero",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
+        "preserveLanguageQueryParam": false
+      }
+    },
+    {
+      "id": "attribution",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-borderTop-1px__solid__secondaryAccentColor ank-paddingTop-22px",
+        "components": [
+          "authorLine",
+          "founderLink",
+          "legalNotice"
+        ]
+      }
+    },
+    {
+      "id": "authorLine",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.byline",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "founderLink",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.attorneyLink",
+      "config": {
+        "text": "",
+        "href": "/quienes-somos",
+        "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
+      }
+    },
+    {
+      "id": "legalNotice",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.notice",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "cardDescription"
+      }
+    },
+    {
+      "id": "guideCta",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "sectionBase ank-paddingBlock-36px ank-paddingBlock-md-54px ank-bg-secondaryBgColor",
+        "components": [
+          "finalInner"
+        ]
+      }
+    },
+    {
+      "id": "finalInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0",
+        "components": [
+          "finalHeading",
+          "finalActions"
+        ],
+        "styles": {
+          "width": "100%",
+          "maxWidth": "920px",
+          "gap": "20px"
+        }
+      }
+    },
+    {
+      "id": "finalHeading",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,page.lastTitle",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_5rem ank-fontSize-md-2rem ank-fontWeight-900 ank-lineHeight-1_2"
+      }
+    },
+    {
+      "id": "finalActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-gap-12px ank-alignItems-center",
+        "components": [
+          "guideBook",
+          "guideContact"
+        ]
+      }
+    },
+    {
+      "id": "guideBook",
+      "type": "link",
+      "eventInstructions": "trackEvent:cta_click,cta,herencias_agenda,location,guideBook",
+      "valueInstructions": "set:config.text,i18n,page.next;set:config.href,var,ctaTargets.calendlyUrl",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "primaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "guideContact",
+      "type": "link",
+      "valueInstructions": "set:config.text,i18n,page.direct",
+      "config": {
+        "text": "",
+        "href": "/contacto",
+        "classes": "secondaryAction ank-color-titleColor"
+      }
+    },
+    {
+      "id": "headerActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-alignItems-center ank-gap-8px ank-flexWrap-wrap ank-marginInlineStart-auto",
+        "components": [
+          "mobileNavVisibility",
+          "toggleThemeBtn",
+          "headerCtaVisibility"
+        ]
+      }
+    }
+  ]
+}

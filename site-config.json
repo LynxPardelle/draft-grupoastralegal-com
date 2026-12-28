@@ -108,6 +108,72 @@
       "label": "Términos de uso"
     },
     {
+      "path": "/sucesiones-y-testamentos",
+      "pageId": "sucesiones-y-testamentos",
+      "label": "Sucesiones y testamentos",
+      "language": "es"
+    },
+    {
+      "path": "/litigio-civil",
+      "pageId": "litigio-civil",
+      "label": "Litigio civil",
+      "language": "es"
+    },
+    {
+      "path": "/propiedad-intelectual",
+      "pageId": "propiedad-intelectual",
+      "label": "Propiedad intelectual",
+      "language": "es"
+    },
+    {
+      "path": "/divorcio-y-convenios",
+      "pageId": "divorcio-y-convenios",
+      "label": "Divorcio y convenios",
+      "language": "es"
+    },
+    {
+      "path": "/capitulaciones-y-proteccion-patrimonial",
+      "pageId": "capitulaciones-y-proteccion-patrimonial",
+      "label": "Capitulaciones y protección patrimonial",
+      "language": "es"
+    },
+    {
+      "path": "/diferencia-albacea-heredero",
+      "pageId": "diferencia-albacea-heredero",
+      "label": "¿Qué diferencia hay entre un albacea y un heredero?",
+      "language": "es"
+    },
+    {
+      "path": "/que-hacer-si-impugnan-un-testamento",
+      "pageId": "que-hacer-si-impugnan-un-testamento",
+      "label": "¿Qué hago si impugnan el testamento de un familiar?",
+      "language": "es"
+    },
+    {
+      "path": "/herencia-inmuebles-varios-estados",
+      "pageId": "herencia-inmuebles-varios-estados",
+      "label": "¿Dónde se tramita una herencia con inmuebles en varios estados?",
+      "language": "es"
+    },
+    {
+      "path": "/herencia-mexico-desde-el-extranjero",
+      "pageId": "herencia-mexico-desde-el-extranjero",
+      "label": "¿Puedo participar en una sucesión en México si vivo en otro país?",
+      "language": "es"
+    },
+    {
+      "path": "/como-hacer-un-testamento",
+      "pageId": "como-hacer-un-testamento",
+      "label": "¿Cómo hacer un testamento ante notario en México?",
+      "language": "es"
+    },
+    {
+      "path": "/como-saber-si-hay-testamento",
+      "pageId": "como-saber-si-hay-testamento",
+      "label": "¿Cómo saber si una persona fallecida dejó testamento?",
+      "language": "es"
+    },
+    {
       "path": "/404",
       "pageId": "not-found",
       "label": "Página no encontrada"
@@ -172,8 +238,8 @@
     },
     "seo": {
       "siteName": "Astra Legal",
-      "title": "Astra Legal | Estrategia jurídica en México",
-      "description": "Estrategia jurídica para empresas, gobiernos y personas en México, con servicios en español, inglés y chino.",
+      "title": "Abogados en México para familias y empresas | Astra Legal",
+      "description": "Asesoría en México para defensa ante el SAT, devolución de ISAI, divorcio, marcas y patentes. Identifica tu asunto y agenda una valoración con Astra Legal.",
       "canonicalOrigin": "https://grupoastralegal.com",
       "defaultImage": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
       "openGraph": {
@@ -184,30 +250,6 @@
       "twitter": {
         "card": "summary_large_image",
         "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
-      },
-      "keywords": {
-        "es": [
-          "Astra Legal",
-          "estrategia jurídica",
-          "soft landing México",
-          "empresas chinas México",
-          "defensa administrativa",
-          "registro de marca"
-        ],
-        "en": [
-          "Astra Legal",
-          "legal strategy Mexico",
-          "Chinese companies Mexico",
-          "administrative defense",
-          "trademark registration"
-        ],
-        "zh": [
-          "Astra Legal",
-          "墨西哥法律策略",
-          "中国企业墨西哥",
-          "行政防御",
-          "商标注册"
-        ]
       },
       "robots": "index,follow,max-image-preview:large"
     },
@@ -288,7 +330,18 @@
   },
   "sitemap": {
     "excludePaths": [
-      "/404"
+      "/404",
+      "/sucesiones-y-testamentos",
+      "/litigio-civil",
+      "/propiedad-intelectual",
+      "/divorcio-y-convenios",
+      "/capitulaciones-y-proteccion-patrimonial",
+      "/diferencia-albacea-heredero",
+      "/que-hacer-si-impugnan-un-testamento",
+      "/herencia-inmuebles-varios-estados",
+      "/herencia-mexico-desde-el-extranjero",
+      "/como-hacer-un-testamento",
+      "/como-saber-si-hay-testamento"
     ]
   }
 }

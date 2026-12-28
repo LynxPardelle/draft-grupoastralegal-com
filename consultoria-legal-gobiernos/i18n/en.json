@@ -5,15 +5,15 @@
   "lang": "en",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Services",
       "title": "Legal consulting for governments",
       "summary": "Legal support for public projects, procedures, procurement, and institutional risk prevention.",
       "intro": "Public operations require defensible decisions, documented processes, and clear institutional communication. Astra Legal supports legal diagnosis, design, and follow-up.",
-      "asideTitle": "Useful when the matter involves",
+      "asideTitle": "Documents for your consultation",
       "asideItems": [
-        "Administrative procedures",
-        "Procurement and projects",
-        "Liability prevention"
+        "Public project description and decision timeline.",
+        "Applicable rules on institutional authority and planning documents.",
+        "Public versions of the tender notice, contract or official letter for review."
       ],
       "cards": [
         {
@@ -56,95 +56,51 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Practical trust",
-      "trustTitle": "Before acting, the matter is organized.",
-      "trustDescription": "Each service starts with context, scope, and a responsible route. Sensitive information is requested only when the channel and objective are clear.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Clear method",
-          "description": "Facts, documents, deadlines, and risks are separated before recommending an action.",
-          "benefits": [
-            "Verifiable judgment"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Information care",
-          "description": "The first contact stays general until scope and channel are confirmed.",
-          "benefits": [
-            "No unnecessary attachments"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Multilingual attention",
-          "description": "The first approach can be prepared in Spanish, English, or Chinese depending on the matter.",
-          "benefits": [
-            "National and international context"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Institutional module",
-      "moduleTitle": "Public decisions with document support.",
-      "moduleDescription": "Government consulting focuses on procedures, procurement, risks, and institutional traceability.",
-      "moduleItems": [
-        {
-          "icon": "account_tree",
-          "title": "Process design",
-          "description": "Authority, acts, owners, and evidence are aligned from the start.",
-          "benefits": [
-            "Defensible flow",
-            "Clear roles"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "Procurement review",
-          "description": "Calls, contracts, and files are reviewed before sensitive decisions.",
-          "benefits": [
-            "Applicable criteria",
-            "Actionable observations"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "analytics",
-          "title": "Public follow-up",
-          "description": "Clarifications and responses are prepared with technical and institutional language.",
-          "benefits": [
-            "Minutes and evidence",
-            "Liability prevention"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Share the context before deciding the route.",
-      "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
+      "ctaTitle": "Ready to discuss your case?",
+      "ctaDescription": "Ask about scope and fees when booking. If you received a notice, mention its date when you first contact us.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "searchTitle": "Legal advice for governments and public bodies",
+      "answer": "Astra Legal assists legal and administrative teams preparing a procurement process, reviewing a procedure or responding to a finding. We start by identifying the pending decision, each department’s authority and the documents supporting the record.",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Identify the action the institution must take and the target date.</li><li>Specify the level of government and, where relevant, the funding source.</li><li>Agree on the scope of review and who will receive the findings.</li></ol>",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20public%20sector%20consulting.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Decisions for public institutions",
+      "answers": [
+        {
+          "q": "What should we check before publishing a tender notice?",
+          "a": "Compare the procurement objective with the specifications, evaluation criteria and draft contract to spot ambiguities or conflicting requirements."
+        },
+        {
+          "q": "What if a project uses local and federal funds?",
+          "a": "Identify the budget source, agreement and relevant exclusions. Article 1 of the Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público distinguishes situations involving states and municipalities."
+        },
+        {
+          "q": "How should we document a contract amendment?",
+          "a": "Compare the original scope with the proposed change. Review its justification, budget impact and required approvals within the responsible department."
+        },
+        {
+          "q": "How can we prepare a response to audit findings?",
+          "a": "For each finding, record what the auditor requests, who is responsible, the deadline and the evidence available. This helps identify missing documents before submission."
+        },
+        {
+          "q": "What if several departments share a procedure?",
+          "a": "Map the sequence of decisions and identify who drafts, reviews and signs each document. This highlights duplicate work and steps that lack supporting records."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, Article 1"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Shield against SAT and government ministries",
+      "moreLink1": "Use cases",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

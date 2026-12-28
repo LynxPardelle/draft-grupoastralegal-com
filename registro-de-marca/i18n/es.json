@@ -5,15 +5,15 @@
   "lang": "es",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Servicios",
       "title": "Registro de marca",
       "summary": "Búsqueda, presentación y seguimiento de marcas para proteger identidad comercial en México.",
       "intro": "Una marca protege más que un nombre. Revisamos disponibilidad, clases, riesgos de oposición y uso comercial antes de presentar.",
-      "asideTitle": "Útil cuando el asunto involucra",
+      "asideTitle": "Documentos para la valoración",
       "asideItems": [
-        "Búsqueda fonética y conceptual",
-        "Clases y estrategia de uso",
-        "Seguimiento de expediente"
+        "Nombre exacto y archivo del logotipo, cuando aplique.",
+        "Lista de productos y servicios con ejemplos de uso.",
+        "Datos del posible titular y antecedentes de uso o solicitudes previas."
       ],
       "cards": [
         {
@@ -56,95 +56,56 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Confianza práctica",
-      "trustTitle": "Antes de actuar, el caso se ordena.",
-      "trustDescription": "Cada servicio inicia con contexto, alcance y una ruta responsable. La información sensible se pide solo cuando el canal y el objetivo están claros.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Método claro",
-          "description": "Hechos, documentos, plazos y riesgos se separan antes de recomendar una acción.",
-          "benefits": [
-            "Criterio verificable"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Cuidado de información",
-          "description": "El primer contacto se mantiene general hasta confirmar alcance y canal adecuado.",
-          "benefits": [
-            "Sin adjuntos innecesarios"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Atención multilingüe",
-          "description": "El primer acercamiento puede prepararse en español, inglés o chino según el asunto.",
-          "benefits": [
-            "Contexto nacional e internacional"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Módulo de marca",
-      "moduleTitle": "Protección comercial antes de salir a mercado.",
-      "moduleDescription": "La marca se prepara como activo: disponibilidad, clases, uso real y seguimiento de autoridad.",
-      "moduleItems": [
-        {
-          "icon": "search",
-          "title": "Riesgo de nombre",
-          "description": "Se revisan coincidencias fonéticas, conceptuales y visuales antes de presentar.",
-          "benefits": [
-            "Búsqueda previa",
-            "Riesgo de oposición"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "filter_alt",
-          "title": "Clases de protección",
-          "description": "La cobertura se alinea con productos, servicios y crecimiento esperado.",
-          "benefits": [
-            "Uso actual",
-            "Expansión futura"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "star",
-          "title": "Activo vigilado",
-          "description": "El expediente se sigue con respuestas oportunas y lectura clara del estado.",
-          "benefits": [
-            "Oficios y vencimientos",
-            "Decisión de uso"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
-      "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
+      "ctaTitle": "¿Quieres revisar tu caso?",
+      "ctaDescription": "Al agendar, pregunta por el alcance y el costo de la valoración. Si recibiste un aviso, menciona la fecha desde el primer contacto.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "searchTitle": "Registro de marca en México ante el IMPI",
+      "answer": "Para registrar una marca, identifica el nombre o diseño que quieres proteger y los productos o servicios que distinguirá. Astra Legal revisa posibles conflictos, prepara la solicitud y da seguimiento a los oficios del Instituto Mexicano de la Propiedad Industrial (IMPI).",
+      "stepsLabel": "Cómo preparar tu consulta",
+      "stepList": "<ol><li>Elige la versión del nombre o logotipo que usarás.</li><li>Enumera los productos y servicios que llevarán la marca.</li><li>Revisa antecedentes y clases antes de presentar la solicitud.</li></ol>",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20registro%20de%20marca.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Qué diferencia hay entre registrar el nombre y el logotipo?",
+          "a": "Puedes solicitar la protección de la palabra, del diseño o de una combinación. Si el dibujo cambia con frecuencia, conviene evaluar por separado qué identifica de forma estable a tu negocio."
+        },
+        {
+          "q": "¿Qué es una clase de marca?",
+          "a": "Es una categoría que agrupa productos o servicios. Vender café envasado y operar una cafetería son actividades distintas. Describir ambas ayuda a definir qué clases revisar."
+        },
+        {
+          "q": "¿Por qué podría negar el IMPI mi registro?",
+          "a": "Un nombre que solo describe el producto o que se confunde con una marca anterior para productos similares puede enfrentar objeciones. La búsqueda previa ayuda a anticipar ese riesgo."
+        },
+        {
+          "q": "¿Qué hago si ya solicité la marca en otro país?",
+          "a": "Indica el país, la fecha de presentación y los productos incluidos. Revisaremos si es posible pedir en México que se reconozca la prioridad de esa primera solicitud."
+        },
+        {
+          "q": "¿Cuánto tarda el registro de una marca?",
+          "a": "Para una solicitud nueva sin requerimientos ni oposición, el artículo 229 Bis prevé hasta cinco meses desde la presentación para que el IMPI resuelva. El resultado puede ser favorable o negativo. Si surge una objeción, revisa el calendario del expediente."
+        },
+        {
+          "q": "¿Qué incluye el costo del trámite?",
+          "a": "Solicita una cotización que distinga las tarifas del IMPI de los honorarios por búsqueda, presentación y seguimiento. Pregunta qué se cobraría si recibes una oposición o un requerimiento."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Ley Federal de Protección a la Propiedad Industrial, artículos 170 a 173 y 214 a 230"
+      ],
+      "moreTitle": "Servicios y guías relacionados",
+      "moreLink0": "Propiedad intelectual",
+      "moreLink1": "Registro de patentes",
+      "moreLink2": "Soft landing para empresas internacionales",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
     }
   }
 }

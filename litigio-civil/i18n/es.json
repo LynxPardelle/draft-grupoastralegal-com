@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "litigio-civil",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Servicios legales",
+      "title": "¿Cuándo necesitas un abogado de litigio civil?",
+      "summary": "Si una persona incumple un contrato, se niega a devolver un inmueble o cuestiona un pago, empieza por precisar qué le pides y con qué lo puedes demostrar. Un abogado puede revisar si conviene negociar, acudir a mediación o plantear una demanda. Si te llegó un emplazamiento, la prioridad es revisar la fecha de notificación y el plazo de respuesta.",
+      "sections": [
+        {
+          "heading": "Contratos, arrendamiento y propiedad",
+          "text": "Un contrato de obra inconcluso, la entrega de una vivienda rentada y una disputa por los límites de un terreno plantean preguntas distintas. En el primer caso importa qué se prometió. En los otros, quién ocupa el inmueble, en qué calidad y con qué documentos. La naturaleza de la operación también puede llevar a una vía mercantil."
+        },
+        {
+          "heading": "1. Reconstruye los acuerdos",
+          "text": "Anota las fechas de firma, entregas, pagos y avisos. Conserva contrato, anexos y comprobantes. Para un acuerdo verbal, identifica mensajes y personas que estuvieron presentes. Separa lo que puedes acreditar de lo que recuerdas."
+        },
+        {
+          "heading": "2. Compara opciones antes de demandar",
+          "text": "Define si buscas cumplimiento, devolución, pago o entrega del inmueble. Compara la posibilidad de un arreglo con la vía judicial, sus gastos y los riesgos de esperar. Si ya hay una demanda, lleva todas las hojas que recibiste."
+        },
+        {
+          "heading": "3. Prepara la defensa o la demanda",
+          "text": "En una controversia judicial pueden existir etapas de demanda y contestación, ofrecimiento de pruebas, audiencias, resolución y ejecución. La secuencia y los plazos dependen de la acción, la entidad y el procedimiento aplicable. Pide un presupuesto que distinga representación, peritajes y ejecución."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20un%20conflicto%20civil.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Puedo consultar si perdí mi contrato?",
+          "a": "Sí. Reúne copias, comprobantes y mensajes completos. Indica quién podría conservar un ejemplar y si hubo modificaciones. La revisión permitirá identificar qué falta."
+        },
+        {
+          "q": "¿Qué llevo si me entregaron una demanda?",
+          "a": "Conserva la cédula, la demanda y sus anexos. Registra la fecha, hora y lugar de entrega. Solicita una revisión inmediata, aunque aún no tengas todas las pruebas."
+        },
+        {
+          "q": "¿Sirven las conversaciones por mensajes?",
+          "a": "Conserva la conversación original, los archivos y las fechas. Evita editarla. Para determinar su utilidad hay que revisar cómo se obtuvo y qué hecho se busca acreditar."
+        },
+        {
+          "q": "¿Cuándo vale la pena considerar la mediación?",
+          "a": "Cuando las partes pueden dialogar y el asunto permite un acuerdo, pregunta si un centro de mediación puede intervenir. Revisa por separado los plazos judiciales que estén corriendo."
+        },
+        {
+          "q": "¿Qué puede cambiar el costo de un juicio civil?",
+          "a": "La cantidad de partes, las pruebas periciales y la necesidad de ejecutar una resolución pueden influir. Solicita un desglose por etapa y pregunta qué gastos quedan fuera."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Centro de Justicia Alternativa de la Ciudad de México · Mediación civil y mercantil",
+        "Cámara de Diputados · Código Nacional de Procedimientos Civiles y Familiares (consulta la entrada en vigor local)"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Protección patrimonial, matrimonio y divorcio",
+      "relatedLink1": "Sucesiones y testamentos",
+      "relatedLink2": "Divorcio y convenios",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}
