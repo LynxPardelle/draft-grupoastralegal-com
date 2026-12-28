@@ -1,95 +1,202 @@
 {
   "version": 1,
-  "pageId": "recuperacion-impuestos-inmobiliarios",
   "domain": "grupoastralegal.com",
+  "pageId": "recuperacion-impuestos-inmobiliarios",
   "combos": {
-    "sectionBase": [
-      "ank-width-100per ank-display-flex ank-justifyContent-center ank-paddingInline-16px ank-paddingBlock-64px ank-paddingBlock-md-84px"
+    "isaiPage": [
+      "ank-bg-HASHFAF6EE ank-color-HASH221B14 ank-width-100per ank-boxSizing-borderMINbox ank-fontFamily-InterCOMNoto__Sans__SCCOMsansMINserif ank-lineHeight-1_55 ank-overflowWrap-anywhere"
     ],
-    "sectionContent": [
-      "ank-width-100per ank-maxWidth-1180px ank-display-flex ank-flexDirection-column ank-gap-24px"
+    "isaiWrap": [
+      "ank-width-100per ank-boxSizing-borderMINbox ank-maxWidth-1120px ank-marginInline-auto ank-paddingInline-20px ank-paddingInline-sm-24px"
     ],
-    "sectionEyebrow": [
-      "ank-width-fitContent ank-paddingInline-12px ank-paddingBlock-7px ank-borderRadius-8px ank-bg-secondaryBgColor ank-color-titleColor ank-fontSize-0_78rem ank-fontWeight-900 ank-textTransform-uppercase ank-letterSpacing-0_06em"
+    "isaiRegion": [
+      "ank-paddingBlock-44px ank-paddingBlock-md-64px"
     ],
-    "sectionTitle": [
-      "ank-m-0 ank-color-titleColor ank-fontSize-2rem ank-fontSize-md-3rem ank-fontWeight-900 ank-lineHeight-1_08 ank-maxWidth-22ch"
+    "isaiButton": [
+      "ank-border-0 ank-cursor-pointer ank-minHeight-44px ank-textDecoration-none ank-boxSizing-borderMINbox ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px ank-display-inlineMINflex ank-alignItems-center ank-justifyContent-center ank-fontWeight-600 ank-textAlign-center ank-bg-HASH221B14 ank-bgHover-HASHAD0218 ank-color-HASHFFFEFB ank-borderRadius-4px ank-paddingBlock-14px ank-paddingInline-24px ank-fontSize-0_95rem ank-fontFamily-InterCOMNoto__Sans__SCCOMsansMINserif"
     ],
-    "sectionSubtitle": [
-      "ank-m-0 ank-color-secondaryTitleColor ank-fontSize-1rem ank-fontSize-md-1_1rem ank-lineHeight-1_72 ank-maxWidth-58rem"
+    "isaiHeading": [
+      "ank-m-0 ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-color-HASH221B14 ank-fontWeight-600 ank-fontSize-clampSD1_5remCOM2_6vwCOM2remED ank-lineHeight-1_2 ank-letterSpacing-MIN0_01em"
     ],
-    "panel": [
-      "ank-width-100per ank-minWidth-0 ank-boxSizing-borderMINbox ank-border-1px__solid__secondaryAccentColor ank-borderRadius-8px ank-bg-bgColor ank-padding-22px ank-boxShadow-0__14px__32px__bgColor__OPA__0_10"
+    "isaiLabel": [
+      "ank-m-0 ank-marginBottom-10px ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-color-HASH846004 ank-textTransform-uppercase ank-fontSize-0_75rem ank-letterSpacing-0_08em ank-fontWeight-600"
     ],
-    "mutedPanel": [
-      "ank-width-100per ank-minWidth-0 ank-boxSizing-borderMINbox ank-border-1px__solid__secondaryAccentColor ank-borderRadius-8px ank-bg-secondaryBgColor ank-padding-20px"
+    "isaiCopy": [
+      "ank-m-0 ank-color-HASH4A4038 ank-fontSize-1_02rem ank-lineHeight-1_55"
     ],
-    "primaryAction": [
-      "ank-display-flex ank-alignItems-center ank-justifyContent-center ank-gap-8px ank-minHeight-44px ank-paddingInline-20px ank-paddingBlock-12px ank-borderRadius-8px ank-bg-linkColor ank-color-bgColor ank-fontWeight-900 ank-textDecoration-none ank-boxShadow-0__12px__24px__linkColor__OPA__0_18"
+    "isaiFine": [
+      "ank-m-0 ank-color-HASH6E5E50 ank-fontSize-0_85rem ank-lineHeight-1_55"
     ],
-    "secondaryAction": [
-      "ank-display-flex ank-alignItems-center ank-justifyContent-center ank-gap-8px ank-minHeight-44px ank-paddingInline-18px ank-paddingBlock-11px ank-borderRadius-8px ank-border-1px__solid__secondaryAccentColor ank-bg-bgColor ank-color-titleColor ank-fontWeight-900 ank-textDecoration-none"
+    "isaiSectionHeading": [
+      "ank-display-flex ank-flexDirection-column ank-minWidth-0 ank-maxWidth-56ch ank-marginBottom-36px"
     ],
-    "cardTitle": ["ank-m-0 ank-color-titleColor ank-fontSize-1_12rem ank-fontWeight-900 ank-lineHeight-1_25"],
-    "cardDescription": ["ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_96rem ank-lineHeight-1_65"],
-    "cardLink": ["ank-display-flex ank-width-fitContent ank-marginTop-12px ank-color-linkColor ank-fontWeight-900 ank-textDecoration-none"],
-    "benefitList": ["ank-listStyle-none ank-padding-0 ank-margin-0 ank-display-flex ank-flexDirection-column ank-gap-8px"],
-    "benefitItem": ["ank-display-flex ank-alignItems-start ank-gap-8px ank-color-secondaryTitleColor ank-fontSize-0_92rem ank-lineHeight-1_45"],
-    "calculatorSection": [
-      "ank-width-100per ank-display-flex ank-justifyContent-center ank-paddingInline-12px ank-paddingBlock-40px ank-paddingBlock-md-64px ank-bg-secondaryBgColor"
+    "isaiTop": [
+      "ank-display-flex ank-alignItems-center ank-justifyContent-spaceMINbetween ank-flexWrap-wrap ank-gap-12px ank-paddingBlock-20px ank-borderBottom-1px__solid__HASHE8DFC9"
+    ],
+    "isaiBrand": [
+      "ank-display-flex ank-alignItems-center ank-gap-10px ank-textDecoration-none ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px"
+    ],
+    "isaiNav": [
+      "ank-border-0 ank-cursor-pointer ank-minHeight-44px ank-textDecoration-none ank-boxSizing-borderMINbox ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px ank-display-inlineMINflex ank-alignItems-center ank-justifyContent-center ank-fontWeight-600 ank-textAlign-center ank-bg-HASH221B14 ank-bgHover-HASHAD0218 ank-color-HASHFFFEFB ank-borderRadius-4px ank-paddingBlock-14px ank-paddingInline-24px ank-fontSize-0_95rem ank-fontFamily-InterCOMNoto__Sans__SCCOMsansMINserif ank-fontSize-0_85rem ank-paddingInline-16px ank-paddingBlock-10px ank-borderRadius-999px"
+    ],
+    "isaiCity": [
+      "ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-display-inlineMINflex ank-alignItems-center ank-justifyContent-center ank-borderRadius-999px ank-paddingBlock-6px ank-paddingInline-12px ank-fontSize-0_75rem"
+    ],
+    "isaiTitle": [
+      "ank-m-0 ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-color-HASH221B14 ank-fontWeight-600 ank-fontSize-clampSD2_1remCOM4_6vwCOM3_4remED ank-lineHeight-1_08 ank-maxWidth-16ch ank-letterSpacing-MIN0_01em"
+    ],
+    "isaiLead": [
+      "ank-color-HASH4A4038 ank-maxWidth-52ch ank-fontSize-1_1rem ank-marginTop-22px ank-marginBottom-30px"
+    ],
+    "isaiBrandNameText": [
+      "ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-fontWeight-600 ank-fontSize-1_05rem ank-color-HASH221B14"
+    ],
+    "isaiDark": [
+      "ank-bg-HASH221B14 ank-color-HASHFAF6EE"
+    ],
+    "isaiLightTitle": [
+      "ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-m-0 ank-color-HASHFAF6EE ank-fontSize-clampSD1_5remCOM2_6vwCOM2remED ank-fontWeight-600 ank-lineHeight-1_2"
+    ],
+    "isaiLightLabel": [
+      "ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-m-0 ank-marginBottom-10px ank-color-HASHFAF6EE ank-textTransform-uppercase ank-fontSize-0_75rem ank-letterSpacing-0_08em"
+    ],
+    "isaiLightText": [
+      "ank-m-0 ank-marginTop-12px ank-color-HASHC9BCA3 ank-fontSize-1_02rem"
     ],
     "calculatorCard": [
-      "ank-position-relative ank-width-100per ank-maxWidth-500px ank-overflow-hidden ank-boxSizing-borderMINbox ank-display-flex ank-flexDirection-column ank-gap-20px ank-padding-24px ank-border-1px__solid__secondaryAccentColor ank-borderRadius-20px ank-bg-bgColor ank-color-textColor ank-fontFamily-InterCOMNoto__Sans__SCCOMsansMINserif ank-boxShadow-0__10px__40px__titleColor__OPA__0_08"
+      "ank-width-100per ank-boxSizing-borderMINbox ank-maxWidth-720px ank-bg-HASHFFFEFB ank-color-HASH221B14 ank-borderRadius-10px ank-paddingBlock-34px ank-paddingInline-clampSD20pxCOM4vwCOM44pxED ank-boxShadow-0__30px__60px__MIN30px__rgbaSD0COM0COM0COM0_5ED"
     ],
-    "calculatorAccent": [
-      "ank-position-absolute ank-top-0 ank-left-0 ank-width-100per ank-height-4px ank-bg-linearMINgradientSD90degCOM__HASHD4A017__0perCOM__HASHE6005C__100perED"
+    "isaiProgress": [
+      "ank-display-grid ank-gridTemplateColumns-1fr__1fr ank-gap-8px ank-marginBottom-28px"
     ],
-    "calculatorHeader": ["ank-display-flex ank-flexDirection-column ank-gap-8px ank-textAlign-center ank-alignItems-center"],
-    "calculatorEyebrow": ["ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_7rem ank-fontWeight-600 ank-letterSpacing-0_06em ank-textTransform-uppercase"],
-    "calculatorTitle": [
-      "ank-m-0 ank-color-titleColor ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-fontSize-1_5rem ank-fontWeight-600 ank-lineHeight-1_25 ank-overflowWrap-anywhere"
+    "isaiProgressDot": [
+      "ank-display-block ank-height-3px ank-borderRadius-2px"
     ],
-    "calculatorDescription": ["ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_85rem ank-lineHeight-1_55"],
-    "calculatorQuestion": ["ank-display-flex ank-flexDirection-column ank-gap-8px ank-minWidth-0"],
-    "calculatorQuestionLabel": ["ank-m-0 ank-color-titleColor ank-fontSize-0_85rem ank-fontWeight-600 ank-lineHeight-1_4"],
-    "calculatorChoices": ["ank-display-grid ank-gridTemplateColumns-1fr ank-gap-8px ank-width-100per"],
-    "calculatorChoicesThree": ["ank-gridTemplateColumns-repeatSD3COMminmaxSD0COM1frEDED"],
-    "calculatorChoicesFour": ["ank-gridTemplateColumns-repeatSD4COMminmaxSD0COM1frEDED"],
-    "calculatorChoice": [
-      "ank-minWidth-0 ank-minHeight-44px ank-paddingInline-8px ank-paddingBlock-10px ank-border-1px__solid__secondaryAccentColor ank-borderRadius-10px ank-bg-bgColor ank-color-titleColor ank-fontSize-0_85rem ank-fontWeight-600 ank-cursor-pointer ank-overflowWrap-anywhere ank-outlineFocus-3px__solid__accentColor ank-outlineOffsetFocus-2px"
+    "calculatorQuestionLabel": [
+      "ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-color-HASH221B14 ank-m-0 ank-fontSize-1_3rem ank-fontWeight-600 ank-lineHeight-1_3 ank-marginBottom-22px"
     ],
-    "calculatorChoiceActive": ["ank-borderColorIsSDSEariaMINcheckedEQtrueEEED-HASHE6AE01 ank-backgroundColorIsSDSEariaMINcheckedEQtrueEEED-HASHE6AE01 ank-colorIsSDSEariaMINcheckedEQtrueEEED-HASH231B16"],
+    "calculatorPriceRow": [
+      "ank-display-flex ank-alignItems-center ank-gap-6px ank-borderBottom-2px__solid__HASH221B14 ank-paddingBottom-10px ank-marginBottom-8px"
+    ],
     "calculatorNumberInput": [
-      "ank-width-100per ank-minWidth-0 ank-minHeight-44px ank-boxSizing-borderMINbox ank-paddingInline-0 ank-paddingBlock-6px ank-border-0 ank-borderBottom-2px__solid__accentColor ank-borderRadius-0 ank-bg-transparent ank-color-titleColor ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-fontSize-1_65rem ank-fontWeight-500 ank-outlineFocus-3px__solid__accentColor ank-outlineOffsetFocus-2px"
+      "ank-width-100per ank-boxSizing-borderMINbox ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px ank-color-HASH221B14 ank-minWidth-0 ank-minHeight-44px ank-border-0 ank-bg-transparent ank-fontWeight-600 ank-fontSize-clampSD1_25remCOM4vwCOM1_8remED"
     ],
-    "calculatorPriceRow": ["ank-display-flex ank-alignItems-start ank-gap-8px ank-width-100per ank-minWidth-0"],
-    "calculatorNumericField": ["ank-width-100per ank-minWidth-0"],
-    "calculatorCurrencySymbol": ["ank-color-secondaryTextColor ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-fontSize-1_4rem ank-paddingTop-10px"],
-    "calculatorCurrencyCode": ["ank-color-secondaryTextColor ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-fontSize-0_75rem ank-paddingTop-18px"],
-    "calculatorSliderField": ["ank-width-100per ank-minWidth-0"],
-    "calculatorSlider": ["ank-width-100per ank-minHeight-44px ank-margin-0 ank-accentColor-linkColor ank-cursor-pointer ank-outlineFocus-3px__solid__accentColor ank-outlineOffsetFocus-2px"],
-    "calculatorSliderLabels": ["ank-display-flex ank-justifyContent-spaceMINbetween ank-gap-12px ank-marginTop-4px ank-marginBottom-MIN10px"],
-    "calculatorSliderLabel": ["ank-color-secondaryTextColor ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-fontSize-0_7rem"],
-    "calculatorSliderHint": ["ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_75rem ank-lineHeight-1_5"],
-    "calculatorError": ["ank-color-errorColor ank-fontSize-0_85rem ank-fontWeight-600 ank-lineHeight-1_4"],
-    "calculatorPrimaryAction": [
-      "ank-display-flex ank-alignItems-center ank-justifyContent-center ank-width-100per ank-minHeight-44px ank-boxSizing-borderMINbox ank-paddingInline-18px ank-paddingBlock-13px ank-border-0 ank-borderRadius-10px ank-bg-linkColor ank-color-bgColor ank-fontWeight-600 ank-textDecoration-none ank-textAlign-center ank-cursor-pointer ank-overflowWrap-anywhere ank-outlineFocus-3px__solid__accentColor ank-outlineOffsetFocus-2px"
+    "calculatorSlider": [
+      "ank-width-100per ank-boxSizing-borderMINbox ank-minHeight-44px ank-margin-0 ank-accentColor-HASHE5AC02 ank-cursor-pointer ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px"
+    ],
+    "calculatorError": [
+      "ank-color-HASHAD0218 ank-fontSize-0_85rem ank-fontWeight-600"
+    ],
+    "calculatorNav": [
+      "ank-display-flex ank-alignItems-center ank-justifyContent-spaceMINbetween ank-gap-8px ank-marginTop-28px ank-flexWrap-wrap"
     ],
     "calculatorSecondaryAction": [
-      "ank-display-flex ank-alignItems-center ank-justifyContent-center ank-width-100per ank-minHeight-44px ank-boxSizing-borderMINbox ank-paddingInline-12px ank-paddingBlock-8px ank-border-0 ank-borderRadius-8px ank-bg-transparent ank-color-titleColor ank-fontWeight-500 ank-textDecoration-underline ank-textAlign-center ank-cursor-pointer ank-outlineFocus-3px__solid__accentColor ank-outlineOffsetFocus-2px"
+      "ank-border-0 ank-cursor-pointer ank-minHeight-44px ank-textDecoration-none ank-boxSizing-borderMINbox ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px ank-bg-transparent ank-color-HASH6E5E50 ank-fontSize-0_9rem ank-fontWeight-600 ank-padding-8px"
+    ],
+    "calculatorYearInput": [
+      "ank-width-100per ank-boxSizing-borderMINbox ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-color-HASH221B14 ank-fontSize-1_1rem ank-padding-14px ank-borderRadius-4px ank-border-1px__solid__HASHE8DFC9 ank-bg-HASHFAF6EE ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px"
+    ],
+    "isaiSymbol": [
+      "ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-color-HASH6E5E50 ank-fontSize-1_4rem"
+    ],
+    "isaiCode": [
+      "ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-color-HASH6E5E50 ank-fontSize-1rem"
+    ],
+    "isaiScale": [
+      "ank-display-flex ank-alignItems-center ank-justifyContent-spaceMINbetween ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-color-HASH6E5E50 ank-fontSize-0_75rem"
     ],
     "calculatorResult": [
-      "ank-display-flex ank-flexDirection-column ank-gap-16px ank-minWidth-0 ank-padding-16px ank-border-1px__solid__accentColor ank-borderRadius-12px ank-bg-secondaryBgColor"
+      "ank-textAlign-center ank-minWidth-0"
     ],
-    "calculatorResultTitle": ["ank-m-0 ank-color-titleColor ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-fontSize-1_15rem ank-fontWeight-600 ank-lineHeight-1_35 ank-textAlign-center"],
-    "calculatorRange": ["ank-display-grid ank-gridTemplateColumns-1fr ank-gridTemplateColumns-sm-repeatSD2COM1frED ank-gap-10px ank-minWidth-0"],
-    "calculatorAmount": ["ank-display-flex ank-flexDirection-column ank-gap-4px ank-minWidth-0 ank-paddingBlock-8px ank-textAlign-center"],
-    "calculatorAmountLabel": ["ank-color-secondaryTextColor ank-fontSize-0_72rem ank-fontWeight-500 ank-textTransform-uppercase"],
-    "calculatorAmountValue": ["ank-color-linkColor ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-fontSize-1_5rem ank-fontWeight-600 ank-lineHeight-1_3 ank-overflowWrap-anywhere"],
-    "calculatorInvestment": ["ank-display-flex ank-alignItems-center ank-justifyContent-spaceMINbetween ank-gap-12px ank-flexWrap-wrap ank-padding-14px ank-border-1px__solid__accentColor ank-borderRadius-10px"],
-    "calculatorInvestmentLabel": ["ank-color-secondaryTextColor ank-fontSize-0_85rem ank-fontWeight-500"],
-    "calculatorInvestmentValue": ["ank-color-titleColor ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-fontSize-1_25rem ank-fontWeight-600 ank-overflowWrap-anywhere"],
-    "calculatorDisclaimer": ["ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_9rem ank-lineHeight-1_55"],
-    "calculatorResultActions": ["ank-display-grid ank-gridTemplateColumns-1fr ank-gap-8px"]
+    "calculatorSeal": [
+      "ank-display-flex ank-alignItems-center ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-color-HASHAD0218 ank-justifyContent-center ank-width-92px ank-height-92px ank-padding-4px ank-boxSizing-borderMINbox ank-borderRadius-50per ank-border-2px__solid__HASHE4031F ank-marginInline-auto ank-marginBlock-18px ank-fontSize-0_64rem ank-textTransform-uppercase ank-lineHeight-1_2 ank-transform-rotateSDMIN8degED"
+    ],
+    "calculatorRange": [
+      "ank-display-flex ank-alignItems-center ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-color-HASHAD0218 ank-justifyContent-center ank-gap-10px ank-flexWrap-wrap ank-fontSize-clampSD1_7remCOM4vwCOM2_4remED ank-marginBlock-6px"
+    ],
+    "isaiFacts": [
+      "ank-textAlign-left ank-marginBlock-26px ank-fontSize-0_92rem ank-borderBottom-1px__solid__HASHE8DFC9"
+    ],
+    "isaiFact": [
+      "ank-display-grid ank-gridTemplateColumns-minmaxSD0COM1frED ank-gap-6px ank-gridTemplateColumns-sm-44per__1fr ank-paddingBlock-12px ank-paddingInline-4px ank-borderTop-1px__solid__HASHE8DFC9 ank-alignItems-start"
+    ],
+    "isaiFactValue": [
+      "ank-fontFamily-IBM__Plex__MonoCOMmonospace ank-color-HASH221B14 ank-fontWeight-600 ank-m-0"
+    ],
+    "isaiNote": [
+      "ank-paddingBlock-16px ank-paddingInline-18px ank-border-1px__solid__HASHE8DFC9 ank-bg-HASHFBEFC7 ank-borderRadius-4px ank-color-HASH4A4038 ank-textAlign-left ank-fontSize-0_88rem ank-marginBlock-24px"
+    ],
+    "calculatorPrimaryAction": [
+      "ank-border-0 ank-cursor-pointer ank-minHeight-44px ank-textDecoration-none ank-boxSizing-borderMINbox ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px ank-display-inlineMINflex ank-alignItems-center ank-justifyContent-center ank-width-100per ank-boxSizing-borderMINbox ank-bg-HASH3E6350 ank-bgHover-HASH325142 ank-color-HASHFFFFFF ank-textAlign-center ank-borderRadius-4px ank-paddingBlock-16px ank-paddingInline-26px ank-fontWeight-600"
+    ],
+    "isaiProcess": [
+      "ank-display-grid ank-gridTemplateColumns-minmaxSD0COM1frED ank-gridTemplateColumns-px761-repeatSD3COMminmaxSD0COM1frEDED ank-gap-28px"
+    ],
+    "isaiStep": [
+      "ank-display-flex ank-flexDirection-column ank-minWidth-0 ank-gap-8px ank-borderTop-2px__solid__HASHE5AC02 ank-paddingTop-16px"
+    ],
+    "isaiSub": [
+      "ank-fontFamily-Playfair__DisplayCOMNoto__Serif__SCCOMserif ank-color-HASH221B14 ank-m-0 ank-fontSize-1_1rem ank-fontWeight-600"
+    ],
+    "isaiLegal": [
+      "ank-display-grid ank-gridTemplateColumns-minmaxSD0COM1frED ank-gridTemplateColumns-px761-repeatSD2COMminmaxSD0COM1frEDED ank-alignItems-center ank-gap-36px ank-padding-clampSD24pxCOM4vwCOM44pxED ank-bg-HASHFFFEFB ank-border-1px__solid__HASHE8DFC9 ank-borderRadius-10px"
+    ],
+    "isaiTeam": [
+      "ank-display-grid ank-gridTemplateColumns-minmaxSD0COM1frED ank-gridTemplateColumns-px641-200px__minmaxSD0COM1frED ank-alignItems-start ank-gap-36px"
+    ],
+    "isaiPhoto": [
+      "ank-display-block ank-width-100per ank-maxWidth-240px ank-height-auto ank-objectFit-cover ank-borderRadius-10px"
+    ],
+    "isaiFinal": [
+      "ank-textAlign-center ank-padding-clampSD32pxCOM6vwCOM64pxED ank-borderRadius-10px"
+    ],
+    "isaiFaqList": [
+      "ank-display-flex ank-flexDirection-column ank-borderBottom-1px__solid__HASHE3D6B0"
+    ],
+    "isaiFaqItem": [
+      "ank-borderTop-1px__solid__HASHE3D6B0"
+    ],
+    "isaiFaqButton": [
+      "ank-width-100per ank-minHeight-52px ank-boxSizing-borderMINbox ank-display-flex ank-alignItems-center ank-justifyContent-spaceMINbetween ank-gap-20px ank-paddingInline-0 ank-paddingBlock-22px ank-border-0 ank-bg-transparent ank-color-HASH231B16 ank-textAlign-left ank-cursor-pointer ank-outlineFocus-3px__solid__HASHE00322 ank-outlineOffsetFocus-MIN3px ank-fontFamily-inherit"
+    ],
+    "isaiFaqPanel": [
+      "ank-paddingBottom-22px ank-color-HASH6B6259"
+    ],
+    "isaiFaqButtonContent": [
+      "ank-display-flex ank-alignItems-center ank-justifyContent-spaceMINbetween ank-gap-20px ank-minWidth-0 ank-flexGrow-1"
+    ],
+    "isaiFaqTextStack": [
+      "ank-display-flex ank-flexDirection-column ank-gap-4px ank-minWidth-0"
+    ],
+    "isaiFaqIndex": [
+      "ank-order-1 ank-flexShrink-0 ank-color-HASHA80119 ank-fontSize-0_75rem ank-fontWeight-400 ank-fontFamily-IBM__Plex__MonoCOMmonospace"
+    ],
+    "isaiFaqQuestion": [
+      "ank-color-HASH231B16 ank-fontSize-1_02rem ank-fontWeight-600"
+    ],
+    "isaiFaqDetail": [
+      "ank-display-flex ank-flexDirection-column ank-gap-8px"
+    ],
+    "isaiFaqHiddenHeader": [
+      "ank-display-none"
+    ],
+    "isaiFaqAnswer": [
+      "ank-m-0 ank-maxWidth-68ch ank-color-HASH6B6259 ank-fontSize-0_96rem"
+    ],
+    "isaiFaqToggle": [
+      "ank-color-HASHA80119 ank-width-18px ank-height-18px ank-flexShrink-0 ank-transition-transform__0_2s"
+    ],
+    "isaiFaqToggleOpen": [
+      "ank-transform-rotateSD45degED"
+    ],
+    "isaiFaqToggleClosed": [
+      "ank-transform-rotateSD0degED"
+    ],
+    "isaiBottom": [
+      "ank-display-flex ank-alignItems-center ank-justifyContent-spaceMINbetween ank-flexWrap-wrap ank-borderTop-1px__solid__HASHE8DFC9 ank-paddingBlock-36px ank-paddingRight-88px ank-gap-12px ank-fontSize-0_82rem"
+    ],
+    "isaiChat": [
+      "ank-display-inlineMINflex ank-alignItems-center ank-justifyContent-center ank-position-fixed ank-bottom-16px ank-right-16px ank-zIndex-40 ank-bg-HASH3E6350 ank-bgHover-HASH325142 ank-color-HASHFFFFFF ank-width-56px ank-height-56px ank-borderRadius-50per ank-textDecoration-none ank-boxShadow-0__10px__24px__MIN8px__rgbaSD0COM0COM0COM0_4ED ank-outlineFocus-3px__solid__HASHE5AC02 ank-outlineOffsetFocus-3px"
+    ]
   }
 }

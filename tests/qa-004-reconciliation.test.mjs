@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const read = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
-const route = '/soft-landing-empresas-chinas';
+const route = '/soft-landing-china/eng#astra-china-main';
 const approved = {
   es: {
     title: 'Soft landing para empresas internacionales',

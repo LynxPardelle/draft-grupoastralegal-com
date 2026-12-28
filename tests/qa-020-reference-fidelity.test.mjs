@@ -43,7 +43,23 @@ test('QA-020 native loop children retain every source field and unique item iden
     assert.deepEqual(templates.map((entry) => entry.loopConfig.bindings[0].sources[0]).sort(), fields.sort());
     assert.equal(templates.every((entry) => entry.loopConfig.path === `page.${path}` && entry.loopConfig.templateId === entry.id), true);
   }
-  assert.deepEqual(component('astraChinaMain').config.components, ['astraChinaHero', 'astraChinaAudience', 'astraChinaServices', 'astraChinaProcess', 'astraChinaWhy', 'astraChinaFaqSection', 'astraChinaBook']);
+  assert.deepEqual(component('astraChinaMain').config.components, ['astraChinaHero', 'astraChinaShip', 'astraChinaAudience', 'astraChinaServices', 'astraChinaProcess', 'astraChinaWhy', 'astraChinaFaqSection', 'astraChinaBook']);
+});
+
+test('QA-023 reuses the ship and its translated descriptions in a dedicated section', () => {
+  const section = component('astraChinaShip').config;
+  assert.equal(section.tag, 'section');
+  assert.deepEqual(section.components, ['astraChinaShipImage']);
+  const image = component('astraChinaShipImage');
+  assert.equal(image.type, 'media');
+  assert.equal(image.valueInstructions, 'set:config.src,var,astraChinaAssets.shipImageUrl;set:config.alt,i18n,page.shipImageAlt');
+  assert.equal(json('soft-landing-china/variables.json').variables.astraChinaAssets.shipImageUrl,
+    json('soft-landing-empresas-chinas/variables.json').variables.pageAssets.heroImageUrl);
+  assert.deepEqual([image.config.width, image.config.height], [1152, 648]);
+  for (const locale of ['en', 'es', 'zh']) {
+    assert.equal(json(`soft-landing-china/i18n/${locale}.json`).dictionary.page.shipImageAlt,
+      json(`soft-landing-empresas-chinas/i18n/${locale}.json`).dictionary.page.heroImageAlt);
+  }
 });
 
 test('QA-020 renders services as native dossier rows rather than two-column cards', () => {

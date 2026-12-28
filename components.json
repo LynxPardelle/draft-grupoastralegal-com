@@ -525,6 +525,12 @@
         "idPrefix": "footerServiceLink",
         "bindings": [
           {
+            "to": "config.preserveLanguageQueryParam",
+            "sources": [
+              "preserveLanguageQueryParam"
+            ]
+          },
+          {
             "to": "config.href",
             "sources": [
               "href",
