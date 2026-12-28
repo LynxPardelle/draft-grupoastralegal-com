@@ -55,6 +55,7 @@
       "valueInstructions": "set:config.text,i18n,page.back",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/servicios",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -836,6 +837,7 @@
       "valueInstructions": "set:config.text,i18n,page.supportLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/diferencia-albacea-heredero",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -847,6 +849,7 @@
       "valueInstructions": "set:config.text,i18n,page.supportLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/que-hacer-si-impugnan-un-testamento",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -858,6 +861,7 @@
       "valueInstructions": "set:config.text,i18n,page.supportLink2",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/herencia-inmuebles-varios-estados",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -869,6 +873,7 @@
       "valueInstructions": "set:config.text,i18n,page.supportLink3",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/herencia-mexico-desde-el-extranjero",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -880,6 +885,7 @@
       "valueInstructions": "set:config.text,i18n,page.supportLink4",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/como-hacer-un-testamento",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -891,6 +897,7 @@
       "valueInstructions": "set:config.text,i18n,page.supportLink5",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/como-saber-si-hay-testamento",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -997,6 +1004,7 @@
       "valueInstructions": "set:config.text,i18n,page.relatedLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/capitulaciones-y-proteccion-patrimonial",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -1008,6 +1016,7 @@
       "valueInstructions": "set:config.text,i18n,page.relatedLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/litigio-civil",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -1019,6 +1028,7 @@
       "valueInstructions": "set:config.text,i18n,page.relatedLink2",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/proteccion-patrimonial-matrimonio-divorcio",
         "classes": "secondaryAction ank-color-titleColor"
       }
@@ -1052,6 +1062,7 @@
       "valueInstructions": "set:config.text,i18n,page.attorneyLink",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/quienes-somos",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
@@ -1135,6 +1146,7 @@
       "valueInstructions": "set:config.text,i18n,page.direct",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "classes": "secondaryAction ank-color-titleColor"
       }

@@ -55,6 +55,7 @@
       "valueInstructions": "set:config.text,i18n,page.back",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/sucesiones-y-testamentos",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -330,6 +331,7 @@
       "valueInstructions": "set:config.text,i18n,page.relatedLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/sucesiones-y-testamentos",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -341,6 +343,7 @@
       "valueInstructions": "set:config.text,i18n,page.relatedLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/herencia-inmuebles-varios-estados",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -375,6 +378,7 @@
       "valueInstructions": "set:config.text,i18n,page.attorneyLink",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/quienes-somos",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
@@ -458,6 +462,7 @@
       "valueInstructions": "set:config.text,i18n,page.direct",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "classes": "secondaryAction ank-color-titleColor"
       }

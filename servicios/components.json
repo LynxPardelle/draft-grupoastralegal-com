@@ -265,6 +265,7 @@
       "valueInstructions": "set:config.text,i18n,page.extraLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/sucesiones-y-testamentos",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -276,6 +277,7 @@
       "valueInstructions": "set:config.text,i18n,page.extraLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/litigio-civil",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -287,6 +289,7 @@
       "valueInstructions": "set:config.text,i18n,page.extraLink2",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/propiedad-intelectual",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -298,6 +301,7 @@
       "valueInstructions": "set:config.text,i18n,page.extraLink3",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/divorcio-y-convenios",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -309,6 +313,7 @@
       "valueInstructions": "set:config.text,i18n,page.extraLink4",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/capitulaciones-y-proteccion-patrimonial",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false

@@ -153,6 +153,7 @@
       "valueInstructions": "set:config.classes,i18n,page.nav.enClasses;set:config.ariaCurrent,i18n,page.nav.enAriaCurrent",
       "config": {
         "id": "astra-china-language-en",
+        "rel": "noopener noreferrer",
         "href": "/soft-landing-china/eng",
         "text": "EN",
         "ariaCurrent": "false",
@@ -166,6 +167,7 @@
       "valueInstructions": "set:config.classes,i18n,page.nav.zhClasses;set:config.ariaCurrent,i18n,page.nav.zhAriaCurrent",
       "config": {
         "id": "astra-china-language-zh",
+        "rel": "noopener noreferrer",
         "href": "/soft-landing-china/zh",
         "text": "中文",
         "ariaCurrent": "false",

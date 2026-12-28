@@ -154,6 +154,7 @@
       "eventInstructions": "trackEvent:cta_click,cta,hero_secondary,location,hero",
       "valueInstructions": "set:config.text,i18n,page.hero.secondary",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/servicios",
         "text": "",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
@@ -357,6 +358,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.about.linkLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/quienes-somos",
         "text": "",
         "classes": "secondaryAction ank-width-fitContent"
@@ -612,6 +614,7 @@
       "valueInstructions": "set:config.text,i18n,page.shortcut",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/recuperacion-impuestos-inmobiliarios",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
@@ -657,6 +660,7 @@
       "valueInstructions": "set:config.text,i18n,page.guidesLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/sucesiones-y-testamentos",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -668,6 +672,7 @@
       "valueInstructions": "set:config.text,i18n,page.guidesLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/litigio-civil",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -679,6 +684,7 @@
       "valueInstructions": "set:config.text,i18n,page.guidesLink2",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/propiedad-intelectual",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
