@@ -96,6 +96,16 @@ test('Every public path allows discovery and only the error page stays excluded'
   }
 });
 
+test('Internal links override the default nofollow relationship', () => {
+  const publicPaths = new Set(pages.map(route => route.path));
+  for (const prefix of ['', ...pages.map(route => route.pageId + '/')]) {
+    for (const {id, type, config} of read(prefix + 'components').components) {
+      if (type !== 'link' || !publicPaths.has(config?.href)) continue;
+      assert.equal(config.rel, 'noopener noreferrer', prefix + id);
+    }
+  }
+});
+
 test('The five Spanish guides and six articles are linked from established pages', () => {
   const spanish = pages.filter(route => route.language === 'es');
   assert.equal(spanish.length, 11);
