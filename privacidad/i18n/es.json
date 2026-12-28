@@ -7,22 +7,22 @@
     "page": {
       "eyebrow": "Astra Legal",
       "title": "Privacidad",
-      "summary": "Información preliminar sobre el tratamiento de datos de contacto en este sitio informativo.",
-      "intro": "Astra Legal recibe datos de contacto por correo, WhatsApp o Calendly para responder al mensaje y valorar el asunto. Si se incorporan formularios u otras funciones de captura, el aviso de privacidad se actualizará antes de solicitar información adicional.",
-      "asideTitle": "Útil cuando el asunto involucra",
+      "summary": "Cómo usamos tus datos de contacto y cómo elegir si permites cookies de analítica.",
+      "intro": "Astra Legal usa los datos que compartes por correo, WhatsApp o Calendly para responderte y valorar tu consulta. Puedes contactarnos y agendar una cita aunque rechaces la analítica.",
+      "asideTitle": "Tu elección de cookies",
       "asideItems": [
-        "No hay cuentas de usuario activas",
-        "Sin analítica activa en esta etapa",
-        "No envíes datos sensibles sin confirmación"
+        "Solo activamos Google Analytics 4 (GA4) si aceptas.",
+        "Elige «Rechazar» para seguir sin cookies de analítica.",
+        "Guardamos tu elección en este navegador. Puedes cambiarla en el botón «Cookies»."
       ],
       "cards": [
         {
           "icon": "mail",
-          "title": "Datos de contacto",
-          "description": "Nombre, medio de contacto y contexto general pueden recibirse por canales externos elegidos por el visitante.",
+          "title": "Contacto y agenda",
+          "description": "Para empezar, comparte solo tu nombre, cómo contactarte y el tema general. Espera a confirmar el canal adecuado antes de enviar documentos sensibles.",
           "benefits": [
-            "Respuesta al mensaje",
-            "Valoración preliminar"
+            "WhatsApp y Calendly aplican sus propias políticas y controles de privacidad.",
+            "Al abrir WhatsApp desde la calculadora, el enlace comparte con WhatsApp la ciudad, el año y el rango calculado. Puedes editar el mensaje antes de enviarlo."
           ],
           "href": "",
           "linkLabel": "",
@@ -31,11 +31,11 @@
         },
         {
           "icon": "security",
-          "title": "Cuidado de información",
-          "description": "Se recomienda no enviar documentos sensibles hasta confirmar alcance, canal y necesidad.",
+          "title": "Qué medimos si aceptas",
+          "description": "GA4 usa cookies para medir las visitas a las páginas. Los informes pueden indicar la región aproximada y, cuando se reconoce, el origen de la visita, el medio y el código de campaña.",
           "benefits": [
-            "Minimización de datos",
-            "Canales adecuados"
+            "Clics para abrir WhatsApp.",
+            "Aperturas de la agenda y citas que Calendly confirma dentro del sitio."
           ],
           "href": "",
           "linkLabel": "",
@@ -44,11 +44,11 @@
         },
         {
           "icon": "account_tree",
-          "title": "Cambios futuros",
-          "description": "Si se activan formularios, áreas de usuario o analítica, el aviso debe actualizarse antes de publicar.",
+          "title": "Qué dejamos fuera",
+          "description": "Registramos si se confirmó una cita. No enviamos a GA4 tu nombre, datos de contacto, mensajes, detalles de tu asunto ni información de la reserva.",
           "benefits": [
-            "Revisión legal previa",
-            "Transparencia para visitantes"
+            "No usamos esta medición para mostrar ni personalizar anuncios.",
+            "Para retirar tu consentimiento, abre «Cookies» y elige «Rechazar»."
           ],
           "href": "",
           "linkLabel": "",

@@ -297,35 +297,11 @@
       }
     },
     "analytics": {
-      "enabled": false,
-      "consentUI": "none",
-      "consentSnoozeSeconds": 30,
-      "track": [
-        "language",
-        "platform",
-        "screenWidth",
-        "screenHeight",
-        "timezone"
-      ],
-      "quickStats": {
-        "pageView": {
-          "event": "page_view",
-          "path": "metrics.pageViews",
-          "by": 1
-        },
-        "events": [
-          {
-            "name": "cta_click",
-            "path": "metrics.ctaClicks",
-            "by": 1
-          },
-          {
-            "name": "nav_click",
-            "path": "metrics.navClicks",
-            "by": 1
-          }
-        ]
-      }
+      "enabled": false
+    },
+    "consentMeasurement": {
+      "measurementId": "G-PNBEDTH339",
+      "privacyPath": "/privacidad"
     }
   },
   "sitemap": {
