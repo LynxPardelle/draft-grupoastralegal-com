@@ -54,6 +54,26 @@
           "linkLabel": "",
           "target": "_self",
           "rel": ""
+        },
+        {
+          "title": "预约时需要提供什么？",
+          "description": "请说明咨询主题、所在城市和期限。发送文件前请先确认安全渠道。",
+          "href": "/contacto",
+          "linkLabel": "选择联系方式",
+          "icon": "help_outline",
+          "benefits": [],
+          "target": "_self",
+          "rel": ""
+        },
+        {
+          "title": "如何确认咨询费用？",
+          "description": "请先确认咨询费用和范围，另行询问代理费及第三方费用。",
+          "href": "/metodo",
+          "linkLabel": "服务流程",
+          "icon": "help_outline",
+          "benefits": [],
+          "target": "_self",
+          "rel": ""
         }
       ],
       "trustEyebrow": "实用信任",

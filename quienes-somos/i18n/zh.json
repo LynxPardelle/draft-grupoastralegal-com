@@ -6,7 +6,7 @@
   "dictionary": {
     "page": {
       "eyebrow": "Astra Legal",
-      "title": "关于我们",
+      "title": "关于 Astra Legal",
       "summary": "一个法律策略团队，以判断力、方法和清晰沟通解决复杂问题。",
       "intro": "Astra Legal 支持的不只是手续，而是需要理解背景、整理文件、制定策略和承担专业责任的法律决策。",
       "asideTitle": "适用于涉及以下事项",
@@ -104,7 +104,14 @@
       "ctaTitle": "在决定路径前先分享背景。",
       "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "前往联系",
+      "profile": {
+        "name": "José Luis Ortega Ochoa 律师",
+        "title": "Astra Legal 创始律师",
+        "description": "墨西哥律师，曾协助中国投资者在墨西哥开展业务，包括前期规划、企业设立和后续合规。",
+        "alt": "Astra Legal 创始律师 José Luis Ortega Ochoa"
+      },
+      "explore": "了解企业落地服务"
     }
   }
 }

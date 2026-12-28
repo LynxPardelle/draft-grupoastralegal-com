@@ -5,16 +5,16 @@
   "lang": "en",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Services",
       "title": "Soft landing for international companies",
       "summary": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
       "heroImageAlt": "Container ship arriving in Mexico for an international business operation",
       "intro": "Astra Legal organizes the legal landing path for companies planning to invest, hire, protect assets, and operate in Mexico. The approach combines prevention, local coordination, and clear documentation for executive decisions.",
-      "asideTitle": "Useful when the matter involves",
+      "asideTitle": "Documents for your consultation",
       "asideItems": [
-        "Mexican market entry",
-        "Government coordination",
-        "Contracts, permits, and early risk"
+        "Project description and proposed location.",
+        "Ownership structure and the foreign company’s stake.",
+        "Draft lease, distribution or supply agreements."
       ],
       "cards": [
         {
@@ -57,95 +57,54 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Practical trust",
-      "trustTitle": "Before acting, the matter is organized.",
-      "trustDescription": "Each service starts with context, scope, and a responsible route. Sensitive information is requested only when the channel and objective are clear.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Clear method",
-          "description": "Facts, documents, deadlines, and risks are separated before recommending an action.",
-          "benefits": [
-            "Verifiable judgment"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Information care",
-          "description": "The first contact stays general until scope and channel are confirmed.",
-          "benefits": [
-            "No unnecessary attachments"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Multilingual attention",
-          "description": "The first approach can be prepared in Spanish, English, or Chinese depending on the matter.",
-          "benefits": [
-            "National and international context"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Entry module",
-      "moduleTitle": "From market intent to defensible operations.",
-      "moduleDescription": "The landing path is organized by milestones: structure, permits, contracts, authorities, and document control for lower-friction operations.",
-      "moduleItems": [
-        {
-          "icon": "saved_search",
-          "title": "Entry read",
-          "description": "Activity, partners, investment, permits, and obligations are reviewed before choosing a route.",
-          "benefits": [
-            "Initial risk map",
-            "Milestone priorities"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "account_tree",
-          "title": "Local coordination",
-          "description": "Contracts, authorities, and third parties are organized through a visible legal agenda.",
-          "benefits": [
-            "Clear owners",
-            "Bilingual or trilingual follow-up"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Protected operation",
-          "description": "Documentation is prepared for audits, regulatory changes, and executive decisions.",
-          "benefits": [
-            "Document control",
-            "Continuity plan"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Share the context before deciding the route.",
-      "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
+      "ctaTitle": "Ready to discuss your case?",
+      "ctaDescription": "Ask about scope and fees when booking. If you received a notice, mention its date when you first contact us.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "searchTitle": "Soft landing in Mexico for international companies",
+      "answer": "To set up a company in Mexico, identify what you plan to sell, where you will operate and who will own the business. Astra Legal reviews foreign ownership, incorporation and any permits you may need before opening.",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Define your main activity and operating location.</li><li>Compare how the owners will make decisions.</li><li>Identify the steps required before signing contracts.</li></ol>",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20setting%20up%20in%20Mexico.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Frequently asked questions",
+      "answers": [
+        {
+          "q": "Do you also work with companies from China?",
+          "a": "Yes. If you operate in China and plan to sell or manufacture in Mexico, tell us your industry, proposed city and preferred consultation language (Spanish, English or Chinese)."
+        },
+        {
+          "q": "Can a foreign company own 100% of the business?",
+          "a": "Many activities allow this. The Ley de Inversión Extranjera reserves certain activities, limits ownership in others and sometimes requires approval. The exact business activity matters."
+        },
+        {
+          "q": "Should I choose an S. de R.L. or an S.A.?",
+          "a": "An S. de R.L. has membership interests and an S.A. has shares. Compare the rules for admitting owners, transferring interests and making decisions."
+        },
+        {
+          "q": "What should I check before leasing a warehouse?",
+          "a": "Explain how you will use the property. Factories, distribution centers and offices may require different permits. Check the location before committing funds."
+        },
+        {
+          "q": "How much will it cost and how long will it take to open?",
+          "a": "Incorporation and the start of operations may have different dates. Ask for a timeline by procedure and a breakdown of professional fees, notarial costs, government charges and translations."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Ley de Inversión Extranjera, Articles 4 to 9",
+        "Ley General de Sociedades Mercantiles, Articles 58, 65 and 87"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Trademark registration",
+      "moreLink1": "Patent registration",
+      "moreLink2": "China to Mexico · English",
+      "moreLink3": "中国企业进入墨西哥 · 中文",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

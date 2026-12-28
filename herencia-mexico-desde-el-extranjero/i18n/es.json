@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "herencia-mexico-desde-el-extranjero",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Sucesiones y testamentos",
+      "title": "¿Puedo participar en una sucesión en México si vivo en otro país?",
+      "summary": "En ciertos trámites puedes actuar por medio de un representante. Antes de comprar un boleto o firmar un poder, pregunta en México qué acto necesitas realizar, si alguien más puede hacerlo en tu nombre y qué facultades deberá acreditar.",
+      "sections": [
+        {
+          "heading": "Pide una descripción precisa del trámite",
+          "text": "Solicitar copias, aceptar una herencia y firmar la adjudicación de un inmueble son actos distintos. Pide a quien lleva el expediente una lista de las facultades que necesitas otorgar. Si solo quieres resolver un trámite, pregunta por la posibilidad de limitar el poder a ese asunto."
+        },
+        {
+          "heading": "¿Qué puedo hacer en el consulado?",
+          "text": "Los consulados mexicanos pueden formalizar poderes para usarse en México. Consulta los requisitos de tu oficina consular y confirma si pueden preparar el instrumento que necesitas. Ten a la mano los datos de la sucesión, de tu representante y de la notaría o el juzgado que recibirá el poder."
+        },
+        {
+          "heading": "Si vas a firmar ante un notario extranjero",
+          "text": "Antes de pagar, comprueba con la oficina receptora en México si se requiere apostilla o legalización, traducción por perito o protocolización ante notario mexicano. Los requisitos pueden variar según el país y el documento. Confirma también quién recibirá el original y cuándo debe presentarlo."
+        },
+        {
+          "heading": "Si ya recibiste una citación",
+          "text": "Informa la fecha de entrega y la fecha de la diligencia al pedir orientación. Pregunta qué debes atender mientras gestionas el poder. La disponibilidad de citas consulares y los plazos del expediente pueden ser distintos."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20herencias%20y%20testamentos.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Reglamento de la Ley del Servicio Exterior Mexicano · arts. 86 y 87 (PDF)",
+        "Secretaría de Relaciones Exteriores · Legalización de documentos públicos extranjeros"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Sucesiones y testamentos",
+      "relatedLink1": "¿Cómo hacer un testamento ante notario en México?",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

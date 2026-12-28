@@ -6,20 +6,21 @@
   "dictionary": {
     "page": {
       "hero": {
-        "eyebrow": "Legal strategy with international reach",
+        "eyebrow": "Legal clarity to improve your life",
         "title": "Astra Legal",
         "subtitle": "Legal clarity to improve your life",
-        "description": "Astra Legal supports companies, governments, and individuals in preventive strategy, defense, intellectual property, soft landing, and asset protection in Mexico.",
+        "description": "A tax notice, a family matter or a brand to register? Astra Legal helps you understand your options and prepare for your first consultation.",
         "quote": "Problems are meant to be solved. The impossible just takes a little more time.",
-        "primary": "Schedule assessment",
-        "secondary": "Explore services",
-        "portraitTitle": "Legal direction",
-        "portraitDescription": "A professional front door for matters that need method, discretion, and precise execution.",
-        "portraitAlt": "Astra Legal professional portrait"
+        "primary": "Book a consultation",
+        "secondary": "View services",
+        "portraitTitle": "Lic. José Luis Ortega Ochoa",
+        "portraitDescription": "Founding Attorney, Astra Legal",
+        "portraitAlt": "Lic. José Luis Ortega Ochoa, founding attorney at Astra Legal",
+        "searchTitle": "Lawyers for families and businesses in Mexico"
       },
       "services": {
         "eyebrow": "Solutions",
-        "title": "Legal work organized by the decision you need to make.",
+        "title": "What can we help you with?",
         "description": "Each service page explains scope, useful documents, and the type of support Astra Legal can provide.",
         "cards": [
           {
@@ -27,7 +28,7 @@
             "title": "Soft landing for international companies",
             "description": "We help you bring your company to Mexico. We handle incorporation, permits, and setup from the ground up so you can focus on operations and growth.",
             "href": "/soft-landing-empresas-chinas",
-            "linkLabel": "View service",
+            "linkLabel": "Soft landing for international companies",
             "benefits": [
               "Mexican market entry",
               "Government coordination"
@@ -38,7 +39,7 @@
             "title": "Asset protection, marriage, and divorce",
             "description": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
             "href": "/proteccion-patrimonial-matrimonio-divorcio",
-            "linkLabel": "View service",
+            "linkLabel": "Asset protection, marriage, and divorce",
             "benefits": [
               "Family agreements",
               "Divorce and asset protection"
@@ -49,7 +50,7 @@
             "title": "Real estate tax recovery",
             "description": "If you bought a home in Mexico City, Tulum, or Los Cabos, we review whether there is a legal basis and you are still within the time limit to request a refund of the Real Estate Acquisition Tax. If your case qualifies, we support you throughout the process.",
             "href": "/recuperacion-impuestos-inmobiliarios",
-            "linkLabel": "View service",
+            "linkLabel": "Real estate tax recovery",
             "benefits": [
               "Payments and contributions",
               "Authority acts"
@@ -60,7 +61,7 @@
             "title": "Shield against SAT and government ministries",
             "description": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
             "href": "/defensa-fiscal-administrativa-amparo",
-            "linkLabel": "View service",
+            "linkLabel": "Shield against SAT and government ministries",
             "benefits": [
               "Fines, tax credits, and resolutions",
               "Administrative remedies"
@@ -71,7 +72,7 @@
             "title": "Trademark registration",
             "description": "Search, filing, and follow-up for trademarks that protect commercial identity in Mexico.",
             "href": "/registro-de-marca",
-            "linkLabel": "View service",
+            "linkLabel": "Trademark registration",
             "benefits": [
               "Phonetic and conceptual search",
               "Classes and use strategy"
@@ -82,7 +83,7 @@
             "title": "Patent registration",
             "description": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
             "href": "/registro-de-patentes",
-            "linkLabel": "View service",
+            "linkLabel": "Patent registration",
             "benefits": [
               "Inventions and utility models",
               "Technical documentation"
@@ -93,7 +94,7 @@
             "title": "Wrongful dismissal and labor claims",
             "description": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
             "href": "/despido-injustificado",
-            "linkLabel": "View service",
+            "linkLabel": "Wrongful dismissal and labor claims",
             "benefits": [
               "Letters, payments, and contracts",
               "Labor conciliation"
@@ -104,7 +105,7 @@
             "title": "Legal consulting for governments",
             "description": "Legal support for public projects, procedures, procurement, and institutional risk prevention.",
             "href": "/consultoria-legal-gobiernos",
-            "linkLabel": "View service",
+            "linkLabel": "Legal consulting for governments",
             "benefits": [
               "Administrative procedures",
               "Procurement and projects"
@@ -114,8 +115,8 @@
       },
       "about": {
         "eyebrow": "Trust and method",
-        "title": "Astra Legal is built for problems with legal, commercial, and human context.",
-        "description": "Astra Legal combines legal judgment, clear communication, and multilingual attention so companies, governments, and people can understand their options before acting.",
+        "title": "Meet our founding attorney",
+        "description": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
         "linkLabel": "About Astra Legal"
       },
       "method": {
@@ -147,7 +148,14 @@
         "calendly": "Schedule 30-minute call",
         "whatsapp": "Send WhatsApp",
         "email": "Send email"
-      }
+      },
+      "shortcut": "ISAI calculator",
+      "fast": "Chat on WhatsApp",
+      "safe": "Start with the topic and city. Please keep files private until we agree on a channel.",
+      "guidesTitle": "Legal guides in Spanish",
+      "guidesLink0": "Sucesiones y testamentos · ES",
+      "guidesLink1": "Litigio civil · ES",
+      "guidesLink2": "Propiedad intelectual · ES"
     }
   }
 }

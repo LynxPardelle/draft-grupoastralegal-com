@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Registro de patentes | Astra Legal",
-      "en": "Patent registration | Astra Legal",
-      "zh": "专利申请 | Astra Legal"
+      "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
+      "en": "How to file a patent application in Mexico | Astra Legal",
+      "zh": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备 | Astra Legal"
     },
     "description": {
-      "es": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
-      "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
-      "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
+      "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
+      "en": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+      "zh": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。"
     },
-    "canonical": "https://grupoastralegal.com/registro-de-patentes",
+    "canonical": {
+      "es": "https://grupoastralegal.com/registro-de-patentes",
+      "en": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+      "zh": "https://grupoastralegal.com/registro-de-patentes?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Registro de patentes | Astra Legal",
-        "en": "Patent registration | Astra Legal",
-        "zh": "专利申请 | Astra Legal"
+        "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
+        "en": "How to file a patent application in Mexico | Astra Legal",
+        "zh": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备 | Astra Legal"
       },
       "description": {
-        "es": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
-        "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
-        "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
+        "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
+        "en": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+        "zh": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。"
       },
-      "url": "https://grupoastralegal.com/registro-de-patentes",
+      "url": {
+        "es": "https://grupoastralegal.com/registro-de-patentes",
+        "en": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+        "zh": "https://grupoastralegal.com/registro-de-patentes?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Registro de patentes | Astra Legal",
-        "en": "Patent registration | Astra Legal",
-        "zh": "专利申请 | Astra Legal"
+        "es": "Solicitud de patentes en México ante el IMPI | Astra Legal",
+        "en": "How to file a patent application in Mexico | Astra Legal",
+        "zh": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备 | Astra Legal"
       },
       "description": {
-        "es": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
-        "en": "Legal structure to protect inventions, organize technical documentation, and prepare authority filings.",
-        "zh": "为保护发明、整理技术文件并准备主管机关申请提供法律架构。"
+        "es": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
+        "en": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+        "zh": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,413 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Registro de patentes | Astra Legal",
-        "description": "Estructura legal para proteger invenciones, ordenar documentación técnica y preparar presentación ante autoridad.",
-        "url": "https://grupoastralegal.com/registro-de-patentes",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/registro-de-patentes#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Solicitud de patentes en México ante el IMPI",
+                "item": "https://grupoastralegal.com/registro-de-patentes"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/registro-de-patentes#servicio",
+            "@type": "Service",
+            "name": "Solicitud de patentes en México ante el IMPI",
+            "description": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
+            "url": "https://grupoastralegal.com/registro-de-patentes",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/registro-de-patentes#pagina",
+            "@type": "FAQPage",
+            "url": "https://grupoastralegal.com/registro-de-patentes",
+            "name": "Solicitud de patentes en México ante el IMPI",
+            "description": "Antes de divulgar tu invención, conoce cómo revisar antecedentes y reunir la información técnica para solicitar una patente en México ante el IMPI.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/registro-de-patentes#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/registro-de-patentes#servicio"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Se puede patentar una idea?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Una idea general por sí sola es insuficiente. Para evaluar una patente se necesita una solución técnica concreta que sea nueva, implique actividad inventiva y tenga aplicación industrial."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo patentar algo que ya mostré en una feria?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Una divulgación previa puede afectar la novedad, aunque existen excepciones. Anota la fecha, qué se mostró y quién tuvo acceso para revisar la situación antes de divulgar más detalles."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuál es la diferencia entre patente y modelo de utilidad?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El modelo de utilidad puede servir para un objeto o herramienta cuya modificación aporta una función distinta o una ventaja práctica. Para elegir la vía hay que comparar la mejora con lo que ya existe."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué errores pueden afectar la solicitud?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Una descripción incompleta puede impedir que se entienda cómo funciona la invención. También hay que comprobar que las reivindicaciones, que delimitan lo que pides proteger, tengan respaldo en la descripción."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánto tarda una patente en México?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Para solicitudes nuevas, el artículo 111 Bis prevé hasta un año para resolver a partir del inicio del examen de fondo. La preparación, el examen de forma y la publicación son etapas previas. El tiempo total puede ser mayor."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué costos debo considerar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pregunta por la búsqueda técnica, la redacción, los dibujos y las tarifas del IMPI. Conviene aclarar si la cotización incluye respuestas a oficios, traducciones y pagos posteriores."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "How to file a patent application in Mexico",
+                  "item": "https://grupoastralegal.com/registro-de-patentes?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#servicio",
+              "@type": "Service",
+              "name": "How to file a patent application in Mexico",
+              "description": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#pagina",
+              "@type": "FAQPage",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=en",
+              "name": "How to file a patent application in Mexico",
+              "description": "Explore what makes an invention eligible for a patent in Mexico, how prior art affects the review and what to prepare before filing with IMPI.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=en#servicio"
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Can I patent an idea?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A general idea alone is insufficient. Patentability requires a concrete technical solution that is new, involves an inventive step and has industrial applicability."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I patent something I’ve shown at a trade fair?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Prior disclosure may affect novelty, although exceptions exist. Note the date, what you displayed and who had access. Seek a review before disclosing more."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does a utility model differ from a patent?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A utility model may suit a modified object or tool with a different function or practical advantage. Compare the improvement with existing solutions before choosing a filing route."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What mistakes can affect my application?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "An incomplete description may make the invention hard to understand. Check that the description supports the claims defining the protection you seek."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How long does it take to obtain a patent in Mexico?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "For new applications, Article 111 Bis allows up to one year for a decision from the start of substantive examination. Preparation, formal examination and publication come earlier, so the total time can be longer."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What costs should I consider?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ask about prior art searches, drafting, drawings and IMPI fees. Check whether the quote includes responses to official notices, translations and subsequent payments."
+                  }
+                }
+              ]
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "法律服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备",
+                  "item": "https://grupoastralegal.com/registro-de-patentes?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#servicio",
+              "@type": "Service",
+              "name": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备",
+              "description": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=zh",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#pagina",
+              "@type": "FAQPage",
+              "url": "https://grupoastralegal.com/registro-de-patentes?lang=zh",
+              "name": "墨西哥专利申请｜IMPI 发明专利与实用新型选择、技术检索及申请文件准备",
+              "description": "发明在展会上公开后还能申请墨西哥专利吗？了解新颖性、创造性及工业实用性如何影响申请，比较发明专利与实用新型的适用情形。Astra Legal 可协助核查现有技术，整理说明书、附图和权利要求，说明墨西哥工业产权局（IMPI）的审查阶段与费用项目。披露技术细节前，请先约定保密沟通方式。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/registro-de-patentes?lang=zh#servicio"
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "一个想法可以申请专利吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "只有笼统的想法还不够。评估专利申请需要具体的技术方案，并考虑新颖性、创造性和工业实用性。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "在展会上展示过的发明还能申请专利吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "此前公开可能影响新颖性，但存在例外。请记录日期、展示内容及哪些人可以接触这些信息，进一步公开前先核查。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "发明专利和实用新型有什么区别？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "若改进使物品或工具具有不同功能或实际优势，可以考虑实用新型。选择申请途径前，应将改进与现有技术进行比较。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "哪些错误会影响申请？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "说明书不完整可能让人难以理解发明的工作原理。界定保护范围的权利要求也应得到说明书的支持。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "在墨西哥申请专利需要多久？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "根据第 111 Bis 条，新申请自实质审查开始之日起，最长一年内作出决定。此前还有材料准备、形式审查和公开等阶段，因此总用时可能更长。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "需要考虑哪些费用？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请了解技术检索、申请文件撰写、制图和 IMPI 规费，并确认报价是否包含答复官方通知、翻译及后续缴费。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

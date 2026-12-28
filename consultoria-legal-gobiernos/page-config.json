@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Consultoría legal para gobiernos | Astra Legal",
-      "en": "Legal consulting for governments | Astra Legal",
-      "zh": "政府法律咨询 | Astra Legal"
+      "es": "Consultoría legal para gobiernos en México | Astra Legal",
+      "en": "Legal advice for public bodies in Mexico | Astra Legal",
+      "zh": "墨西哥政府与公共机构法律咨询｜公共项目采购招标、合同变更及审计意见回复准备 | Astra Legal"
     },
     "description": {
-      "es": "Apoyo jurídico para proyectos públicos, procedimientos, contratación y prevención de riesgos institucionales.",
-      "en": "Legal support for public projects, procedures, procurement, and institutional risk prevention.",
-      "zh": "为公共项目、程序、采购和机构风险预防提供法律支持。"
+      "es": "Apoyo a instituciones públicas para revisar expedientes, contrataciones y procedimientos administrativos. Prepara la consulta con tu área jurídica.",
+      "en": "Preparing a public procurement process or responding to an audit finding? See how Astra Legal reviews agency responsibilities, procedures and records.",
+      "zh": "公共机构准备发布招标公告或回复审计意见时，可先核查决策权限、资金来源及现有文件。Astra Legal 协助墨西哥政府部门对照采购标的、评审标准和合同草案，梳理涉及多个部门的审批流程。了解如何记录合同变更理由、评估预算影响，并按审计要求整理佐证材料。首次咨询请准备可公开的文件版本。"
     },
-    "canonical": "https://grupoastralegal.com/consultoria-legal-gobiernos",
+    "canonical": {
+      "es": "https://grupoastralegal.com/consultoria-legal-gobiernos",
+      "en": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en",
+      "zh": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Consultoría legal para gobiernos | Astra Legal",
-        "en": "Legal consulting for governments | Astra Legal",
-        "zh": "政府法律咨询 | Astra Legal"
+        "es": "Consultoría legal para gobiernos en México | Astra Legal",
+        "en": "Legal advice for public bodies in Mexico | Astra Legal",
+        "zh": "墨西哥政府与公共机构法律咨询｜公共项目采购招标、合同变更及审计意见回复准备 | Astra Legal"
       },
       "description": {
-        "es": "Apoyo jurídico para proyectos públicos, procedimientos, contratación y prevención de riesgos institucionales.",
-        "en": "Legal support for public projects, procedures, procurement, and institutional risk prevention.",
-        "zh": "为公共项目、程序、采购和机构风险预防提供法律支持。"
+        "es": "Apoyo a instituciones públicas para revisar expedientes, contrataciones y procedimientos administrativos. Prepara la consulta con tu área jurídica.",
+        "en": "Preparing a public procurement process or responding to an audit finding? See how Astra Legal reviews agency responsibilities, procedures and records.",
+        "zh": "公共机构准备发布招标公告或回复审计意见时，可先核查决策权限、资金来源及现有文件。Astra Legal 协助墨西哥政府部门对照采购标的、评审标准和合同草案，梳理涉及多个部门的审批流程。了解如何记录合同变更理由、评估预算影响，并按审计要求整理佐证材料。首次咨询请准备可公开的文件版本。"
       },
-      "url": "https://grupoastralegal.com/consultoria-legal-gobiernos",
+      "url": {
+        "es": "https://grupoastralegal.com/consultoria-legal-gobiernos",
+        "en": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en",
+        "zh": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Consultoría legal para gobiernos | Astra Legal",
-        "en": "Legal consulting for governments | Astra Legal",
-        "zh": "政府法律咨询 | Astra Legal"
+        "es": "Consultoría legal para gobiernos en México | Astra Legal",
+        "en": "Legal advice for public bodies in Mexico | Astra Legal",
+        "zh": "墨西哥政府与公共机构法律咨询｜公共项目采购招标、合同变更及审计意见回复准备 | Astra Legal"
       },
       "description": {
-        "es": "Apoyo jurídico para proyectos públicos, procedimientos, contratación y prevención de riesgos institucionales.",
-        "en": "Legal support for public projects, procedures, procurement, and institutional risk prevention.",
-        "zh": "为公共项目、程序、采购和机构风险预防提供法律支持。"
+        "es": "Apoyo a instituciones públicas para revisar expedientes, contrataciones y procedimientos administrativos. Prepara la consulta con tu área jurídica.",
+        "en": "Preparing a public procurement process or responding to an audit finding? See how Astra Legal reviews agency responsibilities, procedures and records.",
+        "zh": "公共机构准备发布招标公告或回复审计意见时，可先核查决策权限、资金来源及现有文件。Astra Legal 协助墨西哥政府部门对照采购标的、评审标准和合同草案，梳理涉及多个部门的审批流程。了解如何记录合同变更理由、评估预算影响，并按审计要求整理佐证材料。首次咨询请准备可公开的文件版本。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,263 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Consultoría legal para gobiernos | Astra Legal",
-        "description": "Apoyo jurídico para proyectos públicos, procedimientos, contratación y prevención de riesgos institucionales.",
-        "url": "https://grupoastralegal.com/consultoria-legal-gobiernos",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Consultoría legal para gobiernos en México",
+                "item": "https://grupoastralegal.com/consultoria-legal-gobiernos"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos#servicio",
+            "@type": "Service",
+            "name": "Consultoría legal para gobiernos en México",
+            "description": "Apoyo a instituciones públicas para revisar expedientes, contrataciones y procedimientos administrativos. Prepara la consulta con tu área jurídica.",
+            "url": "https://grupoastralegal.com/consultoria-legal-gobiernos",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/consultoria-legal-gobiernos",
+            "name": "Consultoría legal para gobiernos en México",
+            "description": "Apoyo a instituciones públicas para revisar expedientes, contrataciones y procedimientos administrativos. Prepara la consulta con tu área jurídica.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos#servicio"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Legal advice for public bodies in Mexico",
+                  "item": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en#servicio",
+              "@type": "Service",
+              "name": "Legal advice for public bodies in Mexico",
+              "description": "Preparing a public procurement process or responding to an audit finding? See how Astra Legal reviews agency responsibilities, procedures and records.",
+              "url": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en",
+              "name": "Legal advice for public bodies in Mexico",
+              "description": "Preparing a public procurement process or responding to an audit finding? See how Astra Legal reviews agency responsibilities, procedures and records.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=en#servicio"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "法律服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "墨西哥政府与公共机构法律咨询｜公共项目采购招标、合同变更及审计意见回复准备",
+                  "item": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh#servicio",
+              "@type": "Service",
+              "name": "墨西哥政府与公共机构法律咨询｜公共项目采购招标、合同变更及审计意见回复准备",
+              "description": "公共机构准备发布招标公告或回复审计意见时，可先核查决策权限、资金来源及现有文件。Astra Legal 协助墨西哥政府部门对照采购标的、评审标准和合同草案，梳理涉及多个部门的审批流程。了解如何记录合同变更理由、评估预算影响，并按审计要求整理佐证材料。首次咨询请准备可公开的文件版本。",
+              "url": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh",
+              "name": "墨西哥政府与公共机构法律咨询｜公共项目采购招标、合同变更及审计意见回复准备",
+              "description": "公共机构准备发布招标公告或回复审计意见时，可先核查决策权限、资金来源及现有文件。Astra Legal 协助墨西哥政府部门对照采购标的、评审标准和合同草案，梳理涉及多个部门的审批流程。了解如何记录合同变更理由、评估预算影响，并按审计要求整理佐证材料。首次咨询请准备可公开的文件版本。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/consultoria-legal-gobiernos?lang=zh#servicio"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

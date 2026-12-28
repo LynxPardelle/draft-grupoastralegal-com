@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "como-hacer-un-testamento",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Sucesiones y testamentos",
+      "title": "¿Cómo hacer un testamento ante notario en México?",
+      "summary": "Para otorgar un testamento público abierto, pide una cita en una notaría y confirma los requisitos de tu estado. Piensa a quién quieres dejar tu patrimonio y quién podría encargarse de cumplir tu voluntad. Puedes llevar tus dudas por escrito para revisarlas antes de firmar.",
+      "sections": [
+        {
+          "heading": "Decide si quieres dejar una parte o un bien concreto",
+          "text": "Quizá quieras que dos personas reciban partes iguales de tu patrimonio o que una reciba un inmueble específico. En este último caso, pregunta por el legado. Lleva la ubicación precisa del inmueble y aclara si lo compartes con otra persona. La notaría te orientará sobre cómo describir tus derechos."
+        },
+        {
+          "heading": "Piensa en quién podría hacerse cargo",
+          "text": "Al elegir albacea considera su disponibilidad para organizar documentos, administrar bienes y rendir cuentas. Pregunta cómo nombrar a alguien que pueda sustituirlo. Si hay personas que dependen económicamente de ti, comenta con la notaría qué obligaciones debes considerar al distribuir tu patrimonio."
+        },
+        {
+          "heading": "Revisa los nombres y las instrucciones",
+          "text": "Comprueba el nombre completo de las personas que incluyes y pregunta qué pasaría si alguna fallece antes que tú. Si ya habías otorgado un testamento, explica qué deseas conservar o cambiar y consulta cómo formalizar la nueva voluntad."
+        },
+        {
+          "heading": "Deja una referencia fácil de localizar",
+          "text": "Conserva el documento en un lugar seguro. Puedes indicar a una persona de confianza en qué notaría lo otorgaste y en qué fecha. Si cambian tus circunstancias familiares o patrimoniales, revisa si las instrucciones todavía reflejan tus decisiones."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20herencias%20y%20testamentos.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Secretaría de Gobernación · Preguntas frecuentes sobre el testamento",
+        "PENSIONISSSTE · Funciones del albacea y del heredero"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Sucesiones y testamentos",
+      "relatedLink1": "¿Cómo saber si una persona fallecida dejó testamento?",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

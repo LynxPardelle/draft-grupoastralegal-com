@@ -50,8 +50,8 @@ test('campaign main return target reuses the sticky-header clearance of its sect
 
 test('campaign media dimensions beat the shared intrinsic-image selector', () => {
   assert.deepEqual(component('astraChinaLogo').config.styles, { height: '34px', width: 'auto' });
-  assert.equal(component('astraChinaLogo').config.width, 1204);
-  assert.equal(component('astraChinaLogo').config.height, 379);
+  assert.equal(component('astraChinaLogo').config.width, 384);
+  assert.equal(component('astraChinaLogo').config.height, 121);
   assert.equal(component('astraChinaAttorneyImage').config.styles?.height, '140px');
 });
 

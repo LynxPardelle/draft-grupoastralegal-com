@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "pageId": "capitulaciones-y-proteccion-patrimonial",
+  "domain": "grupoastralegal.com",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "contentPage",
+    "siteFooter"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "local-draft",
+    "owner": "Astra Legal",
+    "review": "pending-legal-review",
+    "updatedAt": "2026-12-27"
+  },
+  "seo": {
+    "robots": "noindex,nofollow",
+    "canonical": {
+      "es": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial"
+    },
+    "title": {
+      "es": "Capitulaciones y protección del patrimonio | Astra Legal"
+    },
+    "description": {
+      "es": "Identifica los bienes, deudas y acuerdos que conviene revisar antes del matrimonio o al modificar las capitulaciones. Prepara tu consulta patrimonial."
+    },
+    "openGraph": {
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "url": {
+        "es": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial"
+      },
+      "title": {
+        "es": "Capitulaciones y protección del patrimonio | Astra Legal"
+      },
+      "description": {
+        "es": "Identifica los bienes, deudas y acuerdos que conviene revisar antes del matrimonio o al modificar las capitulaciones. Prepara tu consulta patrimonial."
+      }
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "title": {
+        "es": "Capitulaciones y protección del patrimonio | Astra Legal"
+      },
+      "description": {
+        "es": "Identifica los bienes, deudas y acuerdos que conviene revisar antes del matrimonio o al modificar las capitulaciones. Prepara tu consulta patrimonial."
+      }
+    }
+  },
+  "analytics": {
+    "sectionIds": [
+      "main-content",
+      "site-footer"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Capitulaciones y protección del patrimonio",
+                "item": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial#servicio",
+            "@type": "Service",
+            "name": "Capitulaciones y protección del patrimonio",
+            "description": "Identifica los bienes, deudas y acuerdos que conviene revisar antes del matrimonio o al modificar las capitulaciones. Prepara tu consulta patrimonial.",
+            "url": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial#pagina",
+            "@type": "FAQPage",
+            "url": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial",
+            "name": "Capitulaciones y protección del patrimonio",
+            "description": "Identifica los bienes, deudas y acuerdos que conviene revisar antes del matrimonio o al modificar las capitulaciones. Prepara tu consulta patrimonial.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/capitulaciones-y-proteccion-patrimonial#servicio"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué diferencia hay entre el régimen y las capitulaciones?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El régimen organiza las relaciones patrimoniales del matrimonio. Las capitulaciones recogen los acuerdos de la pareja dentro de las reglas aplicables."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo revisar mis acuerdos después de casarme?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Para estudiar una modificación conviene revisar el acta, el texto vigente, la entidad y las operaciones realizadas desde el matrimonio."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si uno de los dos ya tenía un inmueble?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Identifica la fecha y el título de adquisición, la hipoteca y los pagos posteriores. El tratamiento del inmueble requiere revisar esos antecedentes junto con el régimen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué información llevo si participo en una empresa?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ubica la fecha de ingreso, los documentos de participación y las obligaciones que asumiste. Conserva los documentos corporativos para una revisión confidencial."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué gastos debo preguntar antes de formalizar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pide distinguir la revisión legal y la redacción de los acuerdos de posibles gastos notariales, registrales y de obtención de documentos."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
-      "en": "Asset protection, marriage, and divorce | Astra Legal",
-      "zh": "婚姻、离婚与资产保护 | Astra Legal"
+      "es": "Divorcio y protección patrimonial en México | Astra Legal",
+      "en": "Divorce and marital property in Mexico | Astra Legal",
+      "zh": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询 | Astra Legal"
     },
     "description": {
-      "es": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
-      "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
-      "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
+      "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
+      "en": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+      "zh": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。"
     },
-    "canonical": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+    "canonical": {
+      "es": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+      "en": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+      "zh": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
-        "en": "Asset protection, marriage, and divorce | Astra Legal",
-        "zh": "婚姻、离婚与资产保护 | Astra Legal"
+        "es": "Divorcio y protección patrimonial en México | Astra Legal",
+        "en": "Divorce and marital property in Mexico | Astra Legal",
+        "zh": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询 | Astra Legal"
       },
       "description": {
-        "es": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
-        "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
-        "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
+        "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
+        "en": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+        "zh": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。"
       },
-      "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+      "url": {
+        "es": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+        "en": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+        "zh": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
-        "en": "Asset protection, marriage, and divorce | Astra Legal",
-        "zh": "婚姻、离婚与资产保护 | Astra Legal"
+        "es": "Divorcio y protección patrimonial en México | Astra Legal",
+        "en": "Divorce and marital property in Mexico | Astra Legal",
+        "zh": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询 | Astra Legal"
       },
       "description": {
-        "es": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
-        "en": "Strategy to protect assets, organize obligations, and reduce uncertainty in complex family decisions.",
-        "zh": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。"
+        "es": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
+        "en": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+        "zh": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,413 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Protección patrimonial, matrimonio y divorcio | Astra Legal",
-        "description": "Estrategia para proteger patrimonio, ordenar obligaciones y reducir incertidumbre en decisiones familiares complejas.",
-        "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Divorcio y protección patrimonial en México",
+                "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#servicio",
+            "@type": "Service",
+            "name": "Divorcio y protección patrimonial en México",
+            "description": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
+            "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#pagina",
+            "@type": "FAQPage",
+            "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio",
+            "name": "Divorcio y protección patrimonial en México",
+            "description": "Conoce qué revisar antes de casarte o al preparar un convenio de divorcio. Ubica tu régimen matrimonial, tus bienes y los documentos para la consulta.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio#servicio"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué son las capitulaciones matrimoniales?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Son acuerdos sobre los bienes y su administración durante el matrimonio. Para prepararlas conviene distinguir lo que cada persona ya tiene de lo que esperan adquirir en conjunto."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si desconozco mi régimen matrimonial?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Empieza por consultar el acta de matrimonio y ubicar si firmaron capitulaciones. Son el punto de partida para revisar las reglas del estado que corresponda."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿La casa se divide a la mitad en el divorcio?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Para estimar qué corresponde a cada persona hay que revisar el régimen, la fecha y forma de adquisición, los pagos y la ley aplicable. El nombre en la escritura es solo uno de esos datos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si aún debemos la hipoteca?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Conviene distinguir la propiedad de la obligación de pago. Identifica quién firmó el crédito, el saldo pendiente y qué exige el contrato si alguien quiere asumir la deuda."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué debe aclarar una propuesta de convenio?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Describe quién usará la vivienda, cómo se pagarán los gastos y qué se propone para los bienes. Si hay hijos, incluye sus necesidades de cuidado, convivencia y alimentos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué hago si ya recibí una demanda?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Anota la fecha de notificación y conserva las hojas y anexos. Solicita una revisión pronta del plazo de respuesta en la entidad correspondiente, aunque sigan negociando."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Services",
+                  "item": "https://grupoastralegal.com/servicios?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Divorce and marital property in Mexico",
+                  "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#servicio",
+              "@type": "Service",
+              "name": "Divorce and marital property in Mexico",
+              "description": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#pagina",
+              "@type": "FAQPage",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en",
+              "name": "Divorce and marital property in Mexico",
+              "description": "Planning a marriage or considering divorce in Mexico? Learn how marital property agreements, shared debts and settlement terms can affect your next steps.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=en#servicio"
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What are capitulaciones matrimoniales?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "These agreements govern assets and their management during marriage. Start by listing what each person already owns and what you plan to acquire together."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if I don’t know which marital property regime applies?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Check your marriage certificate and whether you signed a marital property agreement. These documents help identify the relevant state rules."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Will we split our home equally in a divorce?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The answer depends on your property regime, how and when you acquired the home, payments and applicable law. The name on the deed is one factor."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if we still owe money on the mortgage?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Consider ownership and debt separately. Check who signed the loan, the balance due and what the agreement requires for one person to take over the debt."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should a proposed settlement cover?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Explain who will live in the home, how you will cover expenses and how you propose to divide assets. Address children’s care, parenting time and support where applicable."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What should I do if I’ve been served with a lawsuit?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Note the date of service and keep every page and attachment. Have the response deadline checked promptly under the relevant state rules, even if negotiations continue."
+                  }
+                }
+              ]
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "法律服务",
+                  "item": "https://grupoastralegal.com/servicios?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询",
+                  "item": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#servicio",
+              "@type": "Service",
+              "name": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询",
+              "description": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh",
+              "provider": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "areaServed": "MX"
+            },
+            {
+              "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#pagina",
+              "@type": "FAQPage",
+              "url": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh",
+              "name": "墨西哥离婚与婚姻财产保护｜夫妻财产协议、住房归属、未还房贷及离婚协议咨询",
+              "description": "在墨西哥准备结婚或离婚，先了解夫妻财产制度及协议怎样影响资产管理。Astra Legal 可协助核查结婚证、产权文书、贷款合同和付款记录，分析住房归属、未还房贷及家庭开支安排。涉及子女时，还需考虑照护、相处时间与抚养费。如果已收到起诉材料，请保存附件并尽快核查当地适用的答辩期限。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#ruta"
+              },
+              "about": {
+                "@id": "https://grupoastralegal.com/proteccion-patrimonial-matrimonio-divorcio?lang=zh#servicio"
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "什么是夫妻财产协议（capitulaciones matrimoniales）？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "这类协议约定婚姻期间的财产及其管理方式。起草前可分别列出双方现有财产和计划共同购置的财产。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "不清楚自己适用哪种夫妻财产制度怎么办？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "先查看结婚证，确认是否签过夫妻财产协议，再结合相关州的法律核查。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "离婚时房屋一定平分吗？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "要结合夫妻财产制度、购房时间和方式、付款记录及适用法律判断。产权文书上的姓名只是其中一个因素。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "房贷还没还清怎么办？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "需要分别核查房屋所有权和还贷义务。确认贷款签约人、未还余额，以及合同对一方承接债务的要求。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "离婚协议草案应写明什么？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "写明谁居住房屋、费用如何分担及财产如何处置。如有子女，还应考虑照护、与父母相处的安排及抚养费。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "收到起诉材料后怎么办？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "记录送达日期，保存全部文书和附件。即使还在协商，也请尽快核查当地适用的答辩期限。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

@@ -4,13 +4,13 @@
   "domain": "grupoastralegal.com",
   "variables": {
     "astraChinaAssets": {
-      "logoUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-legal-wordmark.png",
+      "logoUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-legal-wordmark-384.webp",
       "attorneyPortraitUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
       "wechatQrUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/wechat-qr.jpeg",
       "wechatQrStatus": "verified-public-asset",
       "redIconUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-icon-red.png",
       "whiteIconUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-icon-white.png",
-      "textureUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-card-texture.png",
+      "textureUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-card-texture-optimized.webp",
       "checkUrl": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/soft-landing-china/images/astra-source-check.svg"
     },
     "astraChinaContact": {

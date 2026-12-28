@@ -5,15 +5,15 @@
   "lang": "es",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Servicios",
       "title": "Consultoría legal para gobiernos",
       "summary": "Apoyo jurídico para proyectos públicos, procedimientos, contratación y prevención de riesgos institucionales.",
       "intro": "La operación pública requiere decisiones defendibles, procesos documentados y comunicación institucional clara. Astra Legal apoya en diagnóstico, diseño y seguimiento jurídico.",
-      "asideTitle": "Útil cuando el asunto involucra",
+      "asideTitle": "Documentos para la valoración",
       "asideItems": [
-        "Procedimientos administrativos",
-        "Contratación y proyectos",
-        "Prevención de responsabilidad"
+        "Descripción pública del proyecto y calendario de decisiones.",
+        "Normas de competencia y documentos de planeación aplicables.",
+        "Versiones públicas de la convocatoria, contrato u oficio a revisar."
       ],
       "cards": [
         {
@@ -56,95 +56,51 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Confianza práctica",
-      "trustTitle": "Antes de actuar, el caso se ordena.",
-      "trustDescription": "Cada servicio inicia con contexto, alcance y una ruta responsable. La información sensible se pide solo cuando el canal y el objetivo están claros.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Método claro",
-          "description": "Hechos, documentos, plazos y riesgos se separan antes de recomendar una acción.",
-          "benefits": [
-            "Criterio verificable"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Cuidado de información",
-          "description": "El primer contacto se mantiene general hasta confirmar alcance y canal adecuado.",
-          "benefits": [
-            "Sin adjuntos innecesarios"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Atención multilingüe",
-          "description": "El primer acercamiento puede prepararse en español, inglés o chino según el asunto.",
-          "benefits": [
-            "Contexto nacional e internacional"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Módulo institucional",
-      "moduleTitle": "Decisiones públicas con soporte documental.",
-      "moduleDescription": "La consultoría para gobiernos se enfoca en procedimientos, contratación, riesgos y trazabilidad institucional.",
-      "moduleItems": [
-        {
-          "icon": "account_tree",
-          "title": "Diseño de proceso",
-          "description": "Se alinean competencias, actos, responsables y evidencias desde el inicio.",
-          "benefits": [
-            "Flujo defendible",
-            "Roles claros"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "Revisión de contratación",
-          "description": "Convocatorias, contratos y expedientes se revisan antes de decisiones sensibles.",
-          "benefits": [
-            "Criterios aplicables",
-            "Observaciones accionables"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "analytics",
-          "title": "Seguimiento público",
-          "description": "Las aclaraciones y respuestas se preparan con lenguaje técnico e institucional.",
-          "benefits": [
-            "Minutas y evidencia",
-            "Prevención de responsabilidad"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
-      "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
+      "ctaTitle": "¿Quieres revisar tu caso?",
+      "ctaDescription": "Al agendar, pregunta por el alcance y el costo de la valoración. Si recibiste un aviso, menciona la fecha desde el primer contacto.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "searchTitle": "Consultoría legal para gobiernos y entidades públicas",
+      "answer": "Astra Legal apoya a las áreas jurídicas y administrativas que preparan una contratación, revisan un procedimiento o deben responder a una observación. El trabajo comienza con la decisión pendiente, las atribuciones de cada área y la documentación que respalda el expediente.",
+      "stepsLabel": "Cómo preparar tu consulta",
+      "stepList": "<ol><li>Identifica el acto que debe emitir la institución y la fecha prevista.</li><li>Señala el nivel de gobierno y, si aplica, el origen de los recursos.</li><li>Acuerda el alcance de la revisión y quién recibirá las observaciones.</li></ol>",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20consultor%C3%ADa%20institucional.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Decisiones que puede enfrentar una institución",
+      "answers": [
+        {
+          "q": "¿Qué revisar antes de publicar una convocatoria?",
+          "a": "El equipo puede contrastar el objeto de la contratación con las especificaciones, los criterios de evaluación y el proyecto de contrato para identificar ambigüedades o requisitos contradictorios."
+        },
+        {
+          "q": "¿Qué cambia si el proyecto combina recursos locales y federales?",
+          "a": "Primero se identifican la fuente presupuestal, el convenio y las exclusiones aplicables. El artículo 1 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público distingue supuestos que involucran a estados y municipios."
+        },
+        {
+          "q": "¿Cómo documentar una modificación de contrato?",
+          "a": "Se compara el alcance original con el cambio propuesto y se revisan su justificación, sus efectos presupuestales y las autorizaciones que corresponden al área responsable."
+        },
+        {
+          "q": "¿Cómo preparar una respuesta a observaciones de auditoría?",
+          "a": "Para cada observación se identifica lo solicitado, el área responsable, el plazo y la evidencia disponible. Así pueden detectarse documentos faltantes antes de entregar la respuesta."
+        },
+        {
+          "q": "¿Qué hacer cuando varias áreas participan en el mismo trámite?",
+          "a": "Se puede reconstruir la secuencia de decisiones y señalar quién prepara, revisa y firma cada documento. La revisión permite ubicar duplicidades y pasos sin respaldo documental."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, artículo 1"
+      ],
+      "moreTitle": "Servicios y guías relacionados",
+      "moreLink0": "Escudo vs SAT y Secretarías de Gobierno",
+      "moreLink1": "Casos de uso",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
     }
   }
 }

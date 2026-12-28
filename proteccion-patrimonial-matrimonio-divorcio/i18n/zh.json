@@ -5,15 +5,15 @@
   "lang": "zh",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · 法律服务",
       "title": "婚姻、离婚与资产保护",
       "summary": "在复杂家庭决策中保护资产、梳理义务并降低不确定性。",
       "intro": "资产保护需要秩序、敏感度和严谨文件。我们支持预防性和争议性事项，让每项决定都有明确法律框架。",
-      "asideTitle": "适用于涉及以下事项",
+      "asideTitle": "咨询前准备的材料",
       "asideItems": [
-        "家庭协议",
-        "离婚与资产保护",
-        "预防未来争议"
+        "结婚证及已签署的夫妻财产协议（如有）。",
+        "产权文书、贷款合同及付款凭证。",
+        "协议草案和以往裁判文书（如有）。"
       ],
       "cards": [
         {
@@ -56,95 +56,57 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "实用信任",
-      "trustTitle": "行动前先整理事项。",
-      "trustDescription": "每项服务都从背景、范围和负责任路径开始。只有在渠道和目标明确后才请求敏感信息。",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "清晰方法",
-          "description": "在建议行动前区分事实、文件、期限和风险。",
-          "benefits": [
-            "可验证判断"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "信息保护",
-          "description": "在确认范围和渠道前，初次联系保持一般信息。",
-          "benefits": [
-            "避免不必要附件"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "多语言支持",
-          "description": "初步沟通可根据事项以西班牙语、英语或中文准备。",
-          "benefits": [
-            "本地与国际背景"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "资产模块",
-      "moduleTitle": "决策、谈判或诉讼前先建立秩序。",
-      "moduleDescription": "资产策略结合清单、文件、家庭情景和法律效果，以降低不确定性。",
-      "moduleItems": [
-        {
-          "icon": "home",
-          "title": "资产与义务地图",
-          "description": "区分资产、债务、协议、风险和支持每项决策的文件。",
-          "benefits": [
-            "法律清单",
-            "争议点"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "groups",
-          "title": "家庭情景",
-          "description": "路径考虑相关人员、可能协议和合理谈判边界。",
-          "benefits": [
-            "清晰协议",
-            "Lenguaje cuidadoso"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "正式路径",
-          "description": "当谈判不足时，为有序防御准备档案。",
-          "benefits": [
-            "可用证据",
-            "可验证下一步"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "在决定路径前先分享背景。",
-      "ctaDescription": "Astra Legal 可以审查一般背景并识别负责任的下一步。在确认渠道和范围前，不要发送敏感文件。",
+      "ctaTitle": "需要咨询您的情况吗？",
+      "ctaDescription": "预约时请询问咨询范围和费用。如收到通知，请在首次联系时说明日期。",
       "primaryLabel": "预约评估",
-      "secondaryLabel": "前往联系"
+      "secondaryLabel": "前往联系",
+      "searchTitle": "离婚与财产保护律师",
+      "answer": "准备结婚时，夫妻财产协议可明确婚后的财产管理方式。准备离婚时，Astra Legal 可协助核查夫妻财产制度、债务以及离婚协议需约定的事项。",
+      "stepsLabel": "如何准备咨询",
+      "stepList": "<ol><li>确认结婚登记所在州及双方现居地。</li><li>按取得或发生日期整理财产和债务。</li><li>列明已达成一致的事项和仍有分歧的问题。</li></ol>",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=%E6%82%A8%E5%A5%BD%EF%BC%8CAstra%20Legal%E3%80%82%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%EF%BC%8C%E4%B8%BB%E9%A2%98%E6%98%AF%E5%A9%9A%E5%A7%BB%E4%B8%8E%E8%B4%A2%E4%BA%A7%E3%80%82",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。",
+      "questionLabel": "常见问题",
+      "answers": [
+        {
+          "q": "什么是夫妻财产协议（capitulaciones matrimoniales）？",
+          "a": "这类协议约定婚姻期间的财产及其管理方式。起草前可分别列出双方现有财产和计划共同购置的财产。"
+        },
+        {
+          "q": "不清楚自己适用哪种夫妻财产制度怎么办？",
+          "a": "先查看结婚证，确认是否签过夫妻财产协议，再结合相关州的法律核查。"
+        },
+        {
+          "q": "离婚时房屋一定平分吗？",
+          "a": "要结合夫妻财产制度、购房时间和方式、付款记录及适用法律判断。产权文书上的姓名只是其中一个因素。"
+        },
+        {
+          "q": "房贷还没还清怎么办？",
+          "a": "需要分别核查房屋所有权和还贷义务。确认贷款签约人、未还余额，以及合同对一方承接债务的要求。"
+        },
+        {
+          "q": "离婚协议草案应写明什么？",
+          "a": "写明谁居住房屋、费用如何分担及财产如何处置。如有子女，还应考虑照护、与父母相处的安排及抚养费。"
+        },
+        {
+          "q": "收到起诉材料后怎么办？",
+          "a": "记录送达日期，保存全部文书和附件。即使还在协商，也请尽快核查当地适用的答辩期限。"
+        }
+      ],
+      "references": "参考资料",
+      "sourceList": [
+        "《Código Civil Federal》第 178 至 189 条。仅供一般参考，具体以当地法律为准"
+      ],
+      "moreTitle": "相关服务和指南",
+      "moreLink0": "Divorcio y convenios · ES",
+      "moreLink1": "Capitulaciones y protección patrimonial · ES",
+      "moreLink2": "Sucesiones y testamentos · ES",
+      "moreLink3": "Litigio civil · ES",
+      "byline": "Astra Legal · 更新于 2026 年 12 月 27 日",
+      "attorneyLink": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
+      "notice": "本文仅供参考，不构成法律意见或结果保证。具体途径与期限取决于个案。"
     }
   }
 }

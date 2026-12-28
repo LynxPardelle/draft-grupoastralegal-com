@@ -6,8 +6,8 @@
   "dictionary": {
     "page": {
       "eyebrow": "Astra Legal",
-      "title": "Contacto",
-      "summary": "Agenda una valoración inicial o envía un mensaje con el contexto esencial de tu asunto.",
+      "title": "Agenda una valoración legal",
+      "summary": "Elige un horario para una llamada o inicia una conversación por WhatsApp. Si recibiste una notificación, menciona cuándo llegó.",
       "intro": "Para cuidar tu información, en el primer mensaje comparte solo contexto general, fechas importantes y cómo prefieres dar seguimiento. Los documentos sensibles se solicitan después de confirmar el alcance.",
       "asideTitle": "Útil cuando el asunto involucra",
       "asideItems": [
@@ -104,7 +104,12 @@
       "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
       "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ver aviso de privacidad",
+      "policy": "Ver aviso de privacidad",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%20Astra%20Legal%2C%20quiero%20solicitar%20una%20valoraci%C3%B3n%20inicial.",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles."
     }
   }
 }

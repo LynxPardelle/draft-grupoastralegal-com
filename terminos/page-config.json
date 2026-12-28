@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Términos de uso | Astra Legal",
-      "en": "Terms of use | Astra Legal",
-      "zh": "使用条款 | Astra Legal"
+      "es": "Términos de uso del sitio y la información | Astra Legal",
+      "en": "Website terms of use and legal information | Astra Legal",
+      "zh": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立"
     },
     "description": {
-      "es": "Condiciones básicas para consultar este sitio informativo de Astra Legal.",
-      "en": "Basic terms for viewing this informational Astra Legal site.",
-      "zh": "浏览 Astra Legal 信息网站的基本条款。"
+      "es": "Consulta las condiciones de uso del sitio de Astra Legal, el alcance de los materiales informativos y cómo se formaliza una relación de asesoría legal.",
+      "en": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
+      "zh": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。"
     },
-    "canonical": "https://grupoastralegal.com/terminos",
+    "canonical": {
+      "es": "https://grupoastralegal.com/terminos",
+      "en": "https://grupoastralegal.com/terminos?lang=en",
+      "zh": "https://grupoastralegal.com/terminos?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Términos de uso | Astra Legal",
-        "en": "Terms of use | Astra Legal",
-        "zh": "使用条款 | Astra Legal"
+        "es": "Términos de uso del sitio y la información | Astra Legal",
+        "en": "Website terms of use and legal information | Astra Legal",
+        "zh": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立"
       },
       "description": {
-        "es": "Condiciones básicas para consultar este sitio informativo de Astra Legal.",
-        "en": "Basic terms for viewing this informational Astra Legal site.",
-        "zh": "浏览 Astra Legal 信息网站的基本条款。"
+        "es": "Consulta las condiciones de uso del sitio de Astra Legal, el alcance de los materiales informativos y cómo se formaliza una relación de asesoría legal.",
+        "en": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
+        "zh": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。"
       },
-      "url": "https://grupoastralegal.com/terminos",
+      "url": {
+        "es": "https://grupoastralegal.com/terminos",
+        "en": "https://grupoastralegal.com/terminos?lang=en",
+        "zh": "https://grupoastralegal.com/terminos?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Términos de uso | Astra Legal",
-        "en": "Terms of use | Astra Legal",
-        "zh": "使用条款 | Astra Legal"
+        "es": "Términos de uso del sitio y la información | Astra Legal",
+        "en": "Website terms of use and legal information | Astra Legal",
+        "zh": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立"
       },
       "description": {
-        "es": "Condiciones básicas para consultar este sitio informativo de Astra Legal.",
-        "en": "Basic terms for viewing this informational Astra Legal site.",
-        "zh": "浏览 Astra Legal 信息网站的基本条款。"
+        "es": "Consulta las condiciones de uso del sitio de Astra Legal, el alcance de los materiales informativos y cómo se formaliza una relación de asesoría legal.",
+        "en": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
+        "zh": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,203 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Términos de uso | Astra Legal",
-        "description": "Condiciones básicas para consultar este sitio informativo de Astra Legal.",
-        "url": "https://grupoastralegal.com/terminos",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/terminos#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Términos de uso del sitio y la información",
+                "item": "https://grupoastralegal.com/terminos"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/terminos#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/terminos",
+            "name": "Términos de uso del sitio y la información",
+            "description": "Consulta las condiciones de uso del sitio de Astra Legal, el alcance de los materiales informativos y cómo se formaliza una relación de asesoría legal.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/terminos#ruta"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/terminos?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Website terms of use and legal information",
+                  "item": "https://grupoastralegal.com/terminos?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/terminos?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/terminos?lang=en",
+              "name": "Website terms of use and legal information",
+              "description": "Read the terms for using the Astra Legal website and learn why general information cannot replace a review of your facts, evidence and deadlines.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/terminos?lang=en#ruta"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/terminos?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立",
+                  "item": "https://grupoastralegal.com/terminos?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/terminos?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/terminos?lang=zh",
+              "name": "Astra Legal 网站使用条款｜墨西哥法律信息的用途、个案评估、正式委托条件及律师与客户关系的建立",
+              "description": "浏览 Astra Legal 网站时，请先了解服务介绍、一般法律信息和参考材料的适用范围。网站内容用于帮助您认识相关问题，具体法律意见需要结合事实及文件另行评估。查阅网页或发出初步咨询不会自动建立律师与客户之间的委托关系。双方需明确接受服务范围和约定条件，网站也不对个案结果作出承诺。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/terminos?lang=zh#ruta"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

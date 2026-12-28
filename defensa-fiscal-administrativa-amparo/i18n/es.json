@@ -5,15 +5,15 @@
   "lang": "es",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Escudo vs SAT y Secretarías de Gobierno",
       "title": "Escudo vs SAT y Secretarías de Gobierno",
       "summary": "Si el SAT o cualquier otra Secretaría de gobierno quieren frenarte o multarte a ti o a tu empresa cuentas con nuestro escudo para protegerte.",
       "intro": "Cada acto de autoridad tiene tiempos y consecuencias. Ordenamos el expediente, definimos la vía y cuidamos que la estrategia se sostenga con pruebas.",
-      "asideTitle": "Útil cuando el asunto involucra",
+      "asideTitle": "Documentos para la valoración",
       "asideItems": [
-        "Multas, créditos y resoluciones",
-        "Recursos administrativos",
-        "Juicio y amparo"
+        "Oficio o resolución completa con sus anexos.",
+        "Acuse electrónico o constancia de notificación.",
+        "Declaraciones, pagos y respuestas previas relacionadas."
       ],
       "cards": [
         {
@@ -56,95 +56,57 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Confianza práctica",
-      "trustTitle": "Antes de actuar, el caso se ordena.",
-      "trustDescription": "Cada servicio inicia con contexto, alcance y una ruta responsable. La información sensible se pide solo cuando el canal y el objetivo están claros.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Método claro",
-          "description": "Hechos, documentos, plazos y riesgos se separan antes de recomendar una acción.",
-          "benefits": [
-            "Criterio verificable"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Cuidado de información",
-          "description": "El primer contacto se mantiene general hasta confirmar alcance y canal adecuado.",
-          "benefits": [
-            "Sin adjuntos innecesarios"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Atención multilingüe",
-          "description": "El primer acercamiento puede prepararse en español, inglés o chino según el asunto.",
-          "benefits": [
-            "Contexto nacional e internacional"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Módulo de defensa",
-      "moduleTitle": "Plazos, prueba y vía antes de responder.",
-      "moduleDescription": "La defensa frente a autoridad necesita una lectura rápida del acto, sus consecuencias y la evidencia que puede sostener la estrategia.",
-      "moduleItems": [
-        {
-          "icon": "schedule",
-          "title": "Reloj procesal",
-          "description": "Se fijan fechas críticas para evitar respuestas tardías o vías perdidas.",
-          "benefits": [
-            "Calendario de defensa",
-            "Alertas de urgencia"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "Matriz de prueba",
-          "description": "Cada argumento se liga con hechos, documentos y criterios aplicables.",
-          "benefits": [
-            "Hechos verificables",
-            "Soporte documental"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "gavel",
-          "title": "Selección de vía",
-          "description": "Se compara recurso, juicio, amparo o conversación institucional según el caso.",
-          "benefits": [
-            "Costo y consecuencia",
-            "Ejecución documentada"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
-      "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
+      "ctaTitle": "¿Quieres revisar tu caso?",
+      "ctaDescription": "Al agendar, pregunta por el alcance y el costo de la valoración. Si recibiste un aviso, menciona la fecha desde el primer contacto.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "searchTitle": "Defensa fiscal ante el SAT y litigio administrativo",
+      "answer": "¿Recibiste una multa, un crédito fiscal o un requerimiento? Conserva el documento y la constancia de notificación. Con Escudo vs SAT y Secretarías de Gobierno, Astra Legal revisa qué exige la autoridad, cuándo vence el plazo y qué alternativas de defensa existen.",
+      "stepsLabel": "Cómo preparar tu consulta",
+      "stepList": "<ol><li>Identifica la autoridad, el tipo de documento y qué solicita.</li><li>Anota cómo y cuándo recibiste la notificación.</li><li>Solicita una revisión del plazo antes de elegir la respuesta.</li></ol>",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20defensa%20ante%20una%20autoridad.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Un requerimiento del SAT significa que ya tengo una multa?",
+          "a": "Un requerimiento puede pedir información o documentos. Revisa si el oficio además impone una sanción o determina un adeudo. La actuación necesaria cambia según lo que ordene."
+        },
+        {
+          "q": "¿Cuándo procede el recurso de revocación?",
+          "a": "Permite impugnar ciertos actos fiscales federales ante la autoridad administrativa. El artículo 121 del Código Fiscal de la Federación prevé, en general, 30 días desde el día siguiente a aquel en que surte efectos la notificación. Hay excepciones."
+        },
+        {
+          "q": "¿En qué consiste el juicio de nulidad federal?",
+          "a": "El Tribunal Federal de Justicia Administrativa revisa la legalidad de la resolución. Para impugnar una resolución definitiva, el artículo 13 de la Ley Federal de Procedimiento Contencioso Administrativo prevé, en general, 30 días desde el día siguiente a aquel en que surte efectos la notificación."
+        },
+        {
+          "q": "¿Puedo acudir directamente al amparo?",
+          "a": "Depende del acto, de los derechos afectados y de si antes debes agotar otra defensa. La Ley de Amparo establece un plazo general de 15 días, con excepciones y distintas reglas de inicio. Solicita que revisen tu notificación de inmediato."
+        },
+        {
+          "q": "¿Estos plazos aplican a una multa municipal?",
+          "a": "Una multa local puede tener reglas y plazos distintos. Identifica el estado, el municipio y la autoridad que firmó el acto para revisar la ley que corresponde."
+        },
+        {
+          "q": "¿Qué comparto en el primer contacto?",
+          "a": "Indica la autoridad, el tipo de acto y la fecha de notificación. Conserva el expediente para un canal acordado y nunca compartas contraseñas ni archivos de tu e.firma."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Fiscal de la Federación, artículos 116 a 121 y 127",
+        "Ley Federal de Procedimiento Contencioso Administrativo, artículos 2 y 13",
+        "Ley de Amparo, artículos 17, 18 y 61"
+      ],
+      "moreTitle": "Servicios y guías relacionados",
+      "moreLink0": "Explora si puedes recuperar el ISAI que pagaste de más",
+      "moreLink1": "Consultoría legal para gobiernos",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
     }
   }
 }
