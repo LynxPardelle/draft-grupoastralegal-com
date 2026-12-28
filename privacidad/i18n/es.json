@@ -35,7 +35,8 @@
           "description": "GA4 usa cookies para medir las visitas a las páginas. Los informes pueden indicar la región aproximada y, cuando se reconoce, el origen de la visita, el medio y el código de campaña.",
           "benefits": [
             "Clics para abrir WhatsApp.",
-            "Aperturas de la agenda y citas que Calendly confirma dentro del sitio."
+            "Aperturas de la agenda y citas que Calendly confirma dentro del sitio.",
+            "En la calculadora de ISAI medimos si la ves, empiezas a usarla, completas un cálculo, ves el resultado o pulsas el botón de WhatsApp del resultado."
           ],
           "href": "",
           "linkLabel": "",
@@ -45,7 +46,7 @@
         {
           "icon": "account_tree",
           "title": "Qué dejamos fuera",
-          "description": "Registramos si se confirmó una cita. No enviamos a GA4 tu nombre, datos de contacto, mensajes, detalles de tu asunto ni información de la reserva.",
+          "description": "Registramos si se confirmó una cita. No enviamos a GA4 tu nombre, datos de contacto, mensajes, detalles de tu asunto ni información de la reserva. Tampoco enviamos a GA4 los datos que introduces en la calculadora, el año de compra, los importes ni el resultado.",
           "benefits": [
             "No usamos esta medición para mostrar ni personalizar anuncios.",
             "Para retirar tu consentimiento, abre «Cookies» y elige «Rechazar»."

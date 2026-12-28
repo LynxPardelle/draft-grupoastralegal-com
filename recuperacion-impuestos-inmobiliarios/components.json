@@ -317,7 +317,7 @@
         "id": "isai-calculator",
         "tag": "form",
         "noValidate": true,
-        "classes": "calculatorCard",
+        "classes": "calculatorCard measure-calculator",
         "initialValues": {
           "propertyValue": 5000000,
           "propertyValueSlider": 5000000,
@@ -816,7 +816,7 @@
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "calculatorRange",
+        "classes": "calculatorRange measure-estimate",
         "components": [
           "calculatorRangeMinValue",
           "rangeAnd",
@@ -1061,7 +1061,7 @@
         "text": "",
         "target": "_blank",
         "rel": "noopener noreferrer",
-        "classes": "calculatorPrimaryAction ank-color-HASHFFFFFF"
+        "classes": "calculatorPrimaryAction ank-color-HASHFFFFFF measure-contact"
       }
     },
     {
@@ -1081,7 +1081,7 @@
       "condition": "all:scopeEq,values.step,3",
       "config": {
         "tag": "div",
-        "classes": "calculatorResult",
+        "classes": "calculatorResult measure-result",
         "components": [
           "calculatorSeal",
           "calculatorResultTitle",
