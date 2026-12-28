@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "sucesiones-y-testamentos",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Servicios legales",
+      "title": "¿Cómo tramitar una sucesión o herencia en México?",
+      "summary": "Para iniciar una sucesión en México, reúne el acta de defunción, identifica el último domicilio de la persona fallecida y averigua si dejó testamento. La sucesión es el trámite para reconocer a quienes tienen derecho a heredar, identificar los bienes y las deudas, y formalizar el reparto.",
+      "sections": [
+        {
+          "heading": "Sucesión testamentaria e intestamentaria",
+          "text": "La testamentaria sigue las disposiciones válidas de quien falleció. En la intestamentaria, la ley aplicable determina quién tiene derecho a heredar. Ambas pueden coincidir si el testamento solo dispone de una parte del patrimonio. Para saber cuál procede, primero hay que comprobar qué documentos existen y qué abarcan."
+        },
+        {
+          "heading": "1. Localiza el testamento y los antecedentes",
+          "text": "Reúne el acta de defunción, datos del último domicilio y cualquier copia del testamento. Si conoces la notaría, registra su número y ciudad. Pregunta quién solicitará el informe de avisos de testamento. Si el asunto ya empezó, ubica el juzgado o la notaría y la última actuación."
+        },
+        {
+          "heading": "2. Acredita el vínculo e identifica al albacea",
+          "text": "Según el caso, pueden servir las actas de nacimiento o matrimonio, las capitulaciones y otros documentos que acrediten el vínculo. Identifica a las personas interesadas y revisa quién aceptó el cargo de albacea, la persona encargada de administrar la herencia y rendir cuentas."
+        },
+        {
+          "heading": "3. Prepara el inventario y revisa las cuentas",
+          "text": "Separa los bienes, los derechos de cobro y las deudas. Para cada inmueble, localiza escrituras o contratos y verifica quién figura como titular. Reúne comprobantes de gastos e ingresos, por ejemplo, de mantenimiento o rentas. Pregunta qué bienes necesitan avalúo, una estimación formal de su valor."
+        },
+        {
+          "heading": "4. Revisa el reparto y la adjudicación",
+          "text": "La partición indica cómo se distribuyen los bienes. La adjudicación formaliza qué le corresponde a cada persona. Compara el proyecto de reparto con el inventario, las cuentas y las deudas pendientes. Si hay inmuebles, confirma qué escritura e inscripción requiere cada uno."
+        },
+        {
+          "heading": "Qué incluir en el presupuesto de una sucesión",
+          "text": "Pide un desglose por etapa de honorarios del abogado, gastos notariales, avalúos, copias, publicaciones, derechos de registro e impuestos que pudieran aplicar. Pregunta qué gastos se pagan a terceros y si la cotización incluye la inscripción de los inmuebles. Si surge una controversia, solicita una estimación por separado."
+        },
+        {
+          "heading": "Cuándo pedir una revisión individual",
+          "text": "Si un heredero vive en el extranjero, conviene revisar si puede otorgar un poder. Si hay propiedades en varios estados o falta una escritura, identifica el antecedente de cada bien. Ante una impugnación o la falta de cuentas del albacea, reúne las notificaciones y los últimos escritos antes de valorar qué se puede solicitar."
+        },
+        {
+          "heading": "Cómo preparar tu propio testamento",
+          "text": "Una opción es el testamento público abierto ante notario. Las modalidades especiales, como el testamento simplificado para ciertos inmuebles, dependen de la legislación y de las circunstancias. Pregunta cuál puedes utilizar. Verifica los nombres, describe con precisión cualquier bien que quieras dejar en particular y considera quién podría sustituir a tu albacea."
+        }
+      ],
+      "compare": "Vía notarial o judicial",
+      "decision": "Si hay acuerdo y se cumplen los requisitos aplicables, una notaría puede ser una opción. Si alguien impugna el testamento o hay una disputa sobre quién debe heredar, conviene revisar la vía judicial. Antes de elegir, toma en cuenta si hay menores de edad, familiares en el extranjero o inmuebles sin escritura. Las reglas dependen del estado y de la fecha de inicio del procedimiento. Para una primera consulta, basta con explicar en qué etapa está el trámite y cuál es tu duda. Si ya te llegó una notificación, pide que revisen el plazo de respuesta de inmediato, aunque todavía estés reuniendo papeles.",
+      "routesTable": "<table cellpadding=\"6\" cellspacing=\"6\"><thead><tr><th scope=\"col\">Vía notarial</th><th scope=\"col\">Vía judicial</th></tr></thead><tbody><tr><th scope=\"rowgroup\" colspan=\"2\"><p>Cuándo considerarla</p></th></tr><tr><td valign=\"top\">Hay acuerdo y se cumplen los requisitos para acudir a una notaría.</td><td valign=\"top\">Hay una controversia o se necesita una decisión del juzgado.</td></tr></tbody><tbody><tr><th scope=\"rowgroup\" colspan=\"2\"><p>Qué preparar</p></th></tr><tr><td valign=\"top\">Actas, testamento si lo hay, documentos de propiedad y datos de los interesados.</td><td valign=\"top\">Actas y documentos de respaldo. Si ya hay juicio, incluye escritos, resoluciones y notificaciones.</td></tr></tbody><tbody><tr><th scope=\"rowgroup\" colspan=\"2\"><p>Qué influye en los tiempos</p></th></tr><tr><td valign=\"top\">Informes, publicaciones, avalúos, disponibilidad de firmas e inscripción.</td><td valign=\"top\">Citaciones, pruebas, audiencias y resolución de desacuerdos.</td></tr></tbody><tbody><tr><th scope=\"rowgroup\" colspan=\"2\"><p>Qué cotizar</p></th></tr><tr><td valign=\"top\">Honorarios notariales, avalúos, escrituras y derechos aplicables.</td><td valign=\"top\">Honorarios de representación, peritajes, publicaciones y formalización de los bienes.</td></tr></tbody></table>",
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20herencias%20y%20testamentos.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Qué pasa si mi familiar murió sin testamento?",
+          "a": "Si se confirma que no hay testamento, se revisa la sucesión intestamentaria. Para determinar quién puede heredar hay que comprobar los vínculos familiares o de pareja y consultar el orden que fija la ley aplicable."
+        },
+        {
+          "q": "¿Puedo ir a una notaría si no hay testamento?",
+          "a": "Puede ser posible si hay acuerdo y se cumplen los requisitos de la entidad. Pregunta cómo acreditar el parentesco, a quiénes deben citar y qué representación se requiere si hay menores de edad."
+        },
+        {
+          "q": "¿Cuánto tarda un juicio sucesorio?",
+          "a": "Depende de la localización de las personas interesadas, los documentos disponibles, los avalúos y los posibles desacuerdos. Para estimar el tiempo restante, identifica la última resolución y la siguiente diligencia pendiente."
+        },
+        {
+          "q": "¿Cuánto cuesta tramitar una herencia?",
+          "a": "El monto depende de los bienes, de la vía y de las gestiones necesarias. Para comparar presupuestos, solicita el costo por etapa e identifica si incluyen avalúos, escrituración e inscripción."
+        },
+        {
+          "q": "¿Puedo recibir una herencia en México si vivo en el extranjero?",
+          "a": "Vivir fuera del país no impide por sí solo heredar. Consulta si puedes actuar mediante un representante, qué facultades debe incluir el poder y qué documentos aceptará la autoridad en México."
+        },
+        {
+          "q": "¿Qué hago si el albacea no informa de los gastos?",
+          "a": "Anota qué cuentas faltan y desde cuándo las solicitaste. Revisa con un abogado si ya se presentaron en el expediente y qué opciones existen para pedirlas u objetarlas."
+        },
+        {
+          "q": "¿Cómo se incluye una casa sin escritura?",
+          "a": "Primero hay que aclarar si se perdió el documento o si la adquisición quedó sin formalizar. Reúne contratos, comprobantes y datos del registro para identificar qué derechos pueden acreditarse."
+        },
+        {
+          "q": "¿Qué pasa si impugnan el testamento?",
+          "a": "Hay que identificar qué se cuestiona y revisar las resoluciones del expediente. Puede quedar pendiente la adjudicación mientras continúan otras actuaciones. Si te notificaron, pide una revisión pronta de los plazos."
+        },
+        {
+          "q": "¿Puedo cambiar un testamento que ya firmé?",
+          "a": "Sí. Acude a una notaría para explicar qué disposiciones quieres conservar o modificar y cómo formalizar la nueva voluntad. Si tienes los datos del testamento anterior, llévalos a la cita."
+        }
+      ],
+      "supportTitle": "Guías para resolver dudas sobre herencias",
+      "supportLink0": "¿Qué diferencia hay entre un albacea y un heredero?",
+      "supportLink1": "¿Qué hago si impugnan el testamento de un familiar?",
+      "supportLink2": "¿Dónde se tramita una herencia con inmuebles en varios estados?",
+      "supportLink3": "¿Puedo participar en una sucesión en México si vivo en otro país?",
+      "supportLink4": "¿Cómo hacer un testamento ante notario en México?",
+      "supportLink5": "¿Cómo saber si una persona fallecida dejó testamento?",
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Nacional de Procedimientos Civiles y Familiares · libro quinto, título primero y régimen transitorio (PDF)",
+        "Secretaría de Gobernación · Preguntas frecuentes sobre el testamento",
+        "Reglamento de la Ley del Servicio Exterior Mexicano · arts. 86 y 87 (PDF)"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Capitulaciones y protección patrimonial",
+      "relatedLink1": "Litigio civil",
+      "relatedLink2": "Protección patrimonial, matrimonio y divorcio",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

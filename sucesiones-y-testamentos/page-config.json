@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "pageId": "sucesiones-y-testamentos",
+  "domain": "grupoastralegal.com",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "contentPage",
+    "siteFooter"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "local-draft",
+    "owner": "Astra Legal",
+    "review": "pending-legal-review",
+    "updatedAt": "2026-12-27"
+  },
+  "seo": {
+    "robots": "noindex,nofollow",
+    "canonical": {
+      "es": "https://grupoastralegal.com/sucesiones-y-testamentos"
+    },
+    "title": {
+      "es": "Sucesiones, herencias y testamentos en México | Astra Legal"
+    },
+    "description": {
+      "es": "¿Heredaste bienes en México? Compara las vías notarial y judicial, reúne documentos y conoce qué revisar con un abogado si hay o falta un testamento."
+    },
+    "openGraph": {
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "url": {
+        "es": "https://grupoastralegal.com/sucesiones-y-testamentos"
+      },
+      "title": {
+        "es": "Sucesiones, herencias y testamentos en México | Astra Legal"
+      },
+      "description": {
+        "es": "¿Heredaste bienes en México? Compara las vías notarial y judicial, reúne documentos y conoce qué revisar con un abogado si hay o falta un testamento."
+      }
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "title": {
+        "es": "Sucesiones, herencias y testamentos en México | Astra Legal"
+      },
+      "description": {
+        "es": "¿Heredaste bienes en México? Compara las vías notarial y judicial, reúne documentos y conoce qué revisar con un abogado si hay o falta un testamento."
+      }
+    }
+  },
+  "analytics": {
+    "sectionIds": [
+      "main-content",
+      "site-footer"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/sucesiones-y-testamentos#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Servicios",
+                "item": "https://grupoastralegal.com/servicios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Sucesiones, herencias y testamentos en México",
+                "item": "https://grupoastralegal.com/sucesiones-y-testamentos"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/sucesiones-y-testamentos#servicio",
+            "@type": "Service",
+            "name": "Sucesiones, herencias y testamentos en México",
+            "description": "¿Heredaste bienes en México? Compara las vías notarial y judicial, reúne documentos y conoce qué revisar con un abogado si hay o falta un testamento.",
+            "url": "https://grupoastralegal.com/sucesiones-y-testamentos",
+            "provider": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "areaServed": "MX"
+          },
+          {
+            "@id": "https://grupoastralegal.com/sucesiones-y-testamentos#pagina",
+            "@type": "FAQPage",
+            "url": "https://grupoastralegal.com/sucesiones-y-testamentos",
+            "name": "Sucesiones, herencias y testamentos en México",
+            "description": "¿Heredaste bienes en México? Compara las vías notarial y judicial, reúne documentos y conoce qué revisar con un abogado si hay o falta un testamento.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/sucesiones-y-testamentos#ruta"
+            },
+            "about": {
+              "@id": "https://grupoastralegal.com/sucesiones-y-testamentos#servicio"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si mi familiar murió sin testamento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Si se confirma que no hay testamento, se revisa la sucesión intestamentaria. Para determinar quién puede heredar hay que comprobar los vínculos familiares o de pareja y consultar el orden que fija la ley aplicable."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo ir a una notaría si no hay testamento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Puede ser posible si hay acuerdo y se cumplen los requisitos de la entidad. Pregunta cómo acreditar el parentesco, a quiénes deben citar y qué representación se requiere si hay menores de edad."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánto tarda un juicio sucesorio?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Depende de la localización de las personas interesadas, los documentos disponibles, los avalúos y los posibles desacuerdos. Para estimar el tiempo restante, identifica la última resolución y la siguiente diligencia pendiente."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánto cuesta tramitar una herencia?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El monto depende de los bienes, de la vía y de las gestiones necesarias. Para comparar presupuestos, solicita el costo por etapa e identifica si incluyen avalúos, escrituración e inscripción."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo recibir una herencia en México si vivo en el extranjero?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Vivir fuera del país no impide por sí solo heredar. Consulta si puedes actuar mediante un representante, qué facultades debe incluir el poder y qué documentos aceptará la autoridad en México."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué hago si el albacea no informa de los gastos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Anota qué cuentas faltan y desde cuándo las solicitaste. Revisa con un abogado si ya se presentaron en el expediente y qué opciones existen para pedirlas u objetarlas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se incluye una casa sin escritura?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Primero hay que aclarar si se perdió el documento o si la adquisición quedó sin formalizar. Reúne contratos, comprobantes y datos del registro para identificar qué derechos pueden acreditarse."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué pasa si impugnan el testamento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hay que identificar qué se cuestiona y revisar las resoluciones del expediente. Puede quedar pendiente la adjudicación mientras continúan otras actuaciones. Si te notificaron, pide una revisión pronta de los plazos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo cambiar un testamento que ya firmé?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Acude a una notaría para explicar qué disposiciones quieres conservar o modificar y cómo formalizar la nueva voluntad. Si tienes los datos del testamento anterior, llévalos a la cita."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

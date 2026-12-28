@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Contacto | Astra Legal",
-      "en": "Contact | Astra Legal",
-      "zh": "联系 | Astra Legal"
+      "es": "Contacto para agendar una valoración legal | Astra Legal",
+      "en": "Book a legal consultation in Mexico with Astra Legal",
+      "zh": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间 | Astra Legal"
     },
     "description": {
-      "es": "Agenda una valoración inicial o envía un mensaje con el contexto esencial de tu asunto.",
-      "en": "Schedule an initial assessment or send a message with the essential context of your matter.",
-      "zh": "预约初步评估，或发送包含事项核心背景的信息。"
+      "es": "Agenda una llamada con Astra Legal o escribe por WhatsApp o correo. Indica el tipo de asunto, tu ciudad y si recibiste una notificación con fecha límite.",
+      "en": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
+      "zh": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。"
     },
-    "canonical": "https://grupoastralegal.com/contacto",
+    "canonical": {
+      "es": "https://grupoastralegal.com/contacto",
+      "en": "https://grupoastralegal.com/contacto?lang=en",
+      "zh": "https://grupoastralegal.com/contacto?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Contacto | Astra Legal",
-        "en": "Contact | Astra Legal",
-        "zh": "联系 | Astra Legal"
+        "es": "Contacto para agendar una valoración legal | Astra Legal",
+        "en": "Book a legal consultation in Mexico with Astra Legal",
+        "zh": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间 | Astra Legal"
       },
       "description": {
-        "es": "Agenda una valoración inicial o envía un mensaje con el contexto esencial de tu asunto.",
-        "en": "Schedule an initial assessment or send a message with the essential context of your matter.",
-        "zh": "预约初步评估，或发送包含事项核心背景的信息。"
+        "es": "Agenda una llamada con Astra Legal o escribe por WhatsApp o correo. Indica el tipo de asunto, tu ciudad y si recibiste una notificación con fecha límite.",
+        "en": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
+        "zh": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。"
       },
-      "url": "https://grupoastralegal.com/contacto",
+      "url": {
+        "es": "https://grupoastralegal.com/contacto",
+        "en": "https://grupoastralegal.com/contacto?lang=en",
+        "zh": "https://grupoastralegal.com/contacto?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Contacto | Astra Legal",
-        "en": "Contact | Astra Legal",
-        "zh": "联系 | Astra Legal"
+        "es": "Contacto para agendar una valoración legal | Astra Legal",
+        "en": "Book a legal consultation in Mexico with Astra Legal",
+        "zh": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间 | Astra Legal"
       },
       "description": {
-        "es": "Agenda una valoración inicial o envía un mensaje con el contexto esencial de tu asunto.",
-        "en": "Schedule an initial assessment or send a message with the essential context of your matter.",
-        "zh": "预约初步评估，或发送包含事项核心背景的信息。"
+        "es": "Agenda una llamada con Astra Legal o escribe por WhatsApp o correo. Indica el tipo de asunto, tu ciudad y si recibiste una notificación con fecha límite.",
+        "en": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
+        "zh": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,203 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Contacto | Astra Legal",
-        "description": "Agenda una valoración inicial o envía un mensaje con el contexto esencial de tu asunto.",
-        "url": "https://grupoastralegal.com/contacto",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/contacto#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contacto para agendar una valoración legal",
+                "item": "https://grupoastralegal.com/contacto"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/contacto#pagina",
+            "@type": "ContactPage",
+            "url": "https://grupoastralegal.com/contacto",
+            "name": "Contacto para agendar una valoración legal",
+            "description": "Agenda una llamada con Astra Legal o escribe por WhatsApp o correo. Indica el tipo de asunto, tu ciudad y si recibiste una notificación con fecha límite.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/contacto#ruta"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/contacto?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Book a legal consultation in Mexico with Astra Legal",
+                  "item": "https://grupoastralegal.com/contacto?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/contacto?lang=en#pagina",
+              "@type": "ContactPage",
+              "url": "https://grupoastralegal.com/contacto?lang=en",
+              "name": "Book a legal consultation in Mexico with Astra Legal",
+              "description": "Schedule a call or contact Astra Legal by WhatsApp or email. Share your city, the issue and any deadlines, and wait for guidance before sending documents.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/contacto?lang=en#ruta"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/contacto?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间",
+                  "item": "https://grupoastralegal.com/contacto?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/contacto?lang=zh#pagina",
+              "@type": "ContactPage",
+              "url": "https://grupoastralegal.com/contacto?lang=zh",
+              "name": "预约墨西哥法律咨询｜通过 WhatsApp 联系律师或在线选择电话咨询时间",
+              "description": "通过 Calendly 选择方便的时间，预约与 Astra Legal 的 30 分钟初步通话，也可使用 WhatsApp 或电子邮件联系。首次沟通请简述事项、关键日期和希望采用的联系方式。如果已经收到正式通知，请说明送达日期。为保护个人信息，请在确认服务范围和文件接收方式后再提供敏感资料。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/contacto?lang=zh#ruta"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

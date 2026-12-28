@@ -104,7 +104,15 @@
       "ctaTitle": "Comparte el contexto antes de decidir la ruta.",
       "ctaDescription": "Astra Legal puede revisar contexto general e identificar un siguiente paso responsable. No envíes documentos sensibles hasta confirmar canal y alcance.",
       "primaryLabel": "Agendar valoración",
-      "secondaryLabel": "Ir a contacto"
+      "secondaryLabel": "Ir a contacto",
+      "readTitle": "Herencias y testamentos",
+      "readLink0": "Sucesiones y testamentos",
+      "readLink1": "¿Qué diferencia hay entre un albacea y un heredero?",
+      "readLink2": "¿Qué hago si impugnan el testamento de un familiar?",
+      "readLink3": "¿Dónde se tramita una herencia con inmuebles en varios estados?",
+      "readLink4": "¿Puedo participar en una sucesión en México si vivo en otro país?",
+      "readLink5": "¿Cómo hacer un testamento ante notario en México?",
+      "readLink6": "¿Cómo saber si una persona fallecida dejó testamento?"
     }
   }
 }

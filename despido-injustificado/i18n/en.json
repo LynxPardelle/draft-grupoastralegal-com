@@ -5,15 +5,15 @@
   "lang": "en",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Astra Legal · Services",
       "title": "Wrongful dismissal and labor claims",
       "summary": "Guidance to assess labor rights, evidence, and claim path when wrongful dismissal may exist.",
       "intro": "The first step is organizing facts and documents. That defines a realistic route for conciliation, claim, or defense.",
-      "asideTitle": "Useful when the matter involves",
+      "asideTitle": "Documents for your consultation",
       "asideItems": [
-        "Letters, payments, and contracts",
-        "Labor conciliation",
-        "Claim or defense"
+        "Employment contract and available pay slips.",
+        "Dismissal notice, messages or emails about the termination.",
+        "Breakdown of your final payment and copies of anything you signed."
       ],
       "cards": [
         {
@@ -56,95 +56,55 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Practical trust",
-      "trustTitle": "Before acting, the matter is organized.",
-      "trustDescription": "Each service starts with context, scope, and a responsible route. Sensitive information is requested only when the channel and objective are clear.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Clear method",
-          "description": "Facts, documents, deadlines, and risks are separated before recommending an action.",
-          "benefits": [
-            "Verifiable judgment"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Information care",
-          "description": "The first contact stays general until scope and channel are confirmed.",
-          "benefits": [
-            "No unnecessary attachments"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Multilingual attention",
-          "description": "The first approach can be prepared in Spanish, English, or Chinese depending on the matter.",
-          "benefits": [
-            "National and international context"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Labor module",
-      "moduleTitle": "Facts, calculation, and conciliation with evidence.",
-      "moduleDescription": "The labor route starts with dates, payments, documents, and communications to decide whether to conciliate or claim.",
-      "moduleItems": [
-        {
-          "icon": "history",
-          "title": "Timeline",
-          "description": "Start date, exit, payments, notices, and relevant conversations are organized.",
-          "benefits": [
-            "Verifiable dates",
-            "Key documents"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "Initial calculation",
-          "description": "Claimable concepts are separated from expectations or incomplete information.",
-          "benefits": [
-            "Labor concepts",
-            "Negotiation limits"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "groups",
-          "title": "Conciliation or claim",
-          "description": "The next action is defined by evidence, urgency, and party disposition.",
-          "benefits": [
-            "Possible agreement",
-            "Formal file"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Share the context before deciding the route.",
-      "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
+      "ctaTitle": "Ready to discuss your case?",
+      "ctaDescription": "Ask about scope and fees when booking. If you received a notice, mention its date when you first contact us.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "searchTitle": "What can I do about an unjustified dismissal in Mexico?",
+      "answer": "If you were dismissed, immediately record the date and how you were informed. Keep pay slips and work messages. Request a review of deadlines, outstanding payments and whether you need to attend labor conciliation.",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Record your start and dismissal dates.</li><li>List your wages, benefits and outstanding payments.</li><li>Check the deadline and identify the appropriate conciliation center.</li></ol>",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20a%20labor%20matter.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Frequently asked questions",
+      "answers": [
+        {
+          "q": "How long do I have to challenge a dismissal?",
+          "a": "Article 518 of the Ley Federal del Trabajo allows two months for claims arising from termination, starting the day after dismissal. A statutory conciliation request pauses this period. Have your dates checked promptly."
+        },
+        {
+          "q": "Must I try conciliation before filing a lawsuit?",
+          "a": "The Ley Federal del Trabajo generally requires a conciliation attempt before going to court. Article 685 Ter lists exceptions. The appropriate authority depends on the industry and circumstances."
+        },
+        {
+          "q": "What if my employer dismissed me verbally?",
+          "a": "Record when and where it happened, who informed you and who was present. Keep messages, shift change notices and any pay slips."
+        },
+        {
+          "q": "Can I ask for advice without a written contract?",
+          "a": "Yes. Collect payment records, schedules, instructions and other communications that show how you worked and for whom."
+        },
+        {
+          "q": "How can I estimate what I’m owed?",
+          "a": "Separate unpaid wages and benefits from possible compensation for dismissal. The estimate depends on dates, wages, past payments and the reason for termination."
+        },
+        {
+          "q": "What if I signed a document when I left?",
+          "a": "Keep a copy and explain whether you signed a resignation, receipt or agreement and who witnessed it. Its wording and the circumstances help establish its effect."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Ley Federal del Trabajo, Articles 20, 26, 48, 518, 521, 684-B and 685 Ter"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Work Materials",
+      "moreLink1": "The Astra method",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

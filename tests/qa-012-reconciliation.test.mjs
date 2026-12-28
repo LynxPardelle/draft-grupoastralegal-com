@@ -7,6 +7,12 @@ const names = { es: 'Materiales de Trabajo', en: 'Work Materials', zh: '工作�
 const path = '/recursos-legales';
 const canonical = `https://grupoastralegal.com${path}`;
 
+const previewTitles = {
+  es: 'Materiales de Trabajo para tu consulta legal | Astra Legal',
+  en: 'Work Materials for your legal consultation | Astra Legal',
+  zh: '墨西哥法律咨询工作资料清单｜如何按时间整理合同、付款凭证、关键日期与待咨询问题 | Astra Legal',
+};
+
 test('QA-012 uses the localized work-materials name in desktop and mobile navigation', () => {
   const { navigation, navMenus } = readJson('variables.json').variables;
   for (const [surface, items] of [['desktop', navigation], ['mobile', navMenus.mobileMenu]]) {
@@ -23,12 +29,12 @@ test('QA-012 uses the same localized page and preview titles without changing th
   for (const [locale, name] of Object.entries(names)) {
     assert.equal(readJson(`recursos-legales/i18n/${locale}.json`).dictionary.page.title, name, `${locale} page heading`);
     for (const metadata of [seo, seo.openGraph, seo.twitter]) {
-      assert.equal(metadata.title[locale], `${name} | Astra Legal`, `${locale} preview title`);
+      assert.equal(metadata.title[locale], previewTitles[locale], locale);
     }
   }
   assert.deepEqual(readJson('site-config.json').routes.filter((route) => route.pageId === 'recursos-legales'), [
     { path, pageId: 'recursos-legales', label: names.es },
   ]);
-  assert.equal(seo.canonical, canonical);
-  assert.equal(seo.openGraph.url, canonical);
+  assert.deepEqual(seo.canonical, { es: canonical, en: canonical + '?lang=en', zh: canonical + '?lang=zh' });
+  assert.deepEqual(seo.openGraph.url, seo.canonical);
 });

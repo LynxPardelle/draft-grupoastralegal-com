@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "como-saber-si-hay-testamento",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Sucesiones y testamentos",
+      "title": "¿Cómo saber si una persona fallecida dejó testamento?",
+      "summary": "Pregunta en la notaría o el juzgado que lleva la sucesión cómo solicitar el informe de avisos de testamento. Aunque en casa no aparezca ninguna copia, es posible que exista un testamento. Si ya encontraron uno, conviene verificar si la persona otorgó otro después.",
+      "sections": [
+        {
+          "heading": "Qué datos reunir antes de la búsqueda",
+          "text": "Ten a la mano el acta de defunción y revisa cómo aparecen los nombres y apellidos. Anota el último domicilio y las entidades donde pudo haber otorgado testamento. Si alguien recuerda alguna notaría, agrega la ciudad, el número y el año aproximado, aunque no tengas la escritura."
+        },
+        {
+          "heading": "Qué indica el informe oficial",
+          "text": "El Registro Nacional de Avisos de Testamento reúne información sobre avisos. Donde resulta aplicable el artículo 710 del Código Nacional de Procedimientos Civiles y Familiares, el juzgado o la notaría obtiene el informe mediante la autoridad correspondiente. Para conocer las disposiciones concretas hay que localizar el instrumento."
+        },
+        {
+          "heading": "Qué hacer si aparecen dos documentos",
+          "text": "Conserva los dos y anota la fecha y la notaría de cada uno. Pide que se revise su alcance antes de repartir bienes. Si ya se inició una sucesión intestamentaria, informa del hallazgo a quien la tramita para que evalúe cómo afecta al expediente."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20herencias%20y%20testamentos.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Nacional de Procedimientos Civiles y Familiares · arts. 709, 710, 806 y 807 (PDF)",
+        "Secretaría de Gobernación · Preguntas frecuentes sobre el testamento"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Sucesiones y testamentos",
+      "relatedLink1": "¿Qué diferencia hay entre un albacea y un heredero?",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Preguntas frecuentes | Astra Legal",
-      "en": "Frequently asked questions | Astra Legal",
-      "zh": "常见问题 | Astra Legal"
+      "es": "Preguntas frecuentes sobre la consulta legal | Astra Legal",
+      "en": "Legal consultation fees and booking FAQs | Astra Legal",
+      "zh": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系 | Astra Legal"
     },
     "description": {
-      "es": "Respuestas claras sobre el primer contacto, idiomas, alcance y expectativas razonables.",
-      "en": "Clear answers about first contact, languages, scope, and reasonable expectations.",
-      "zh": "关于初次联系、语言、范围和合理预期的清晰回答。"
+      "es": "Resuelve dudas sobre el primer contacto con Astra Legal, los idiomas disponibles, el alcance de una valoración y cómo compartir información de forma segura.",
+      "en": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
+      "zh": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。"
     },
-    "canonical": "https://grupoastralegal.com/preguntas-frecuentes",
+    "canonical": {
+      "es": "https://grupoastralegal.com/preguntas-frecuentes",
+      "en": "https://grupoastralegal.com/preguntas-frecuentes?lang=en",
+      "zh": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Preguntas frecuentes | Astra Legal",
-        "en": "Frequently asked questions | Astra Legal",
-        "zh": "常见问题 | Astra Legal"
+        "es": "Preguntas frecuentes sobre la consulta legal | Astra Legal",
+        "en": "Legal consultation fees and booking FAQs | Astra Legal",
+        "zh": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系 | Astra Legal"
       },
       "description": {
-        "es": "Respuestas claras sobre el primer contacto, idiomas, alcance y expectativas razonables.",
-        "en": "Clear answers about first contact, languages, scope, and reasonable expectations.",
-        "zh": "关于初次联系、语言、范围和合理预期的清晰回答。"
+        "es": "Resuelve dudas sobre el primer contacto con Astra Legal, los idiomas disponibles, el alcance de una valoración y cómo compartir información de forma segura.",
+        "en": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
+        "zh": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。"
       },
-      "url": "https://grupoastralegal.com/preguntas-frecuentes",
+      "url": {
+        "es": "https://grupoastralegal.com/preguntas-frecuentes",
+        "en": "https://grupoastralegal.com/preguntas-frecuentes?lang=en",
+        "zh": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Preguntas frecuentes | Astra Legal",
-        "en": "Frequently asked questions | Astra Legal",
-        "zh": "常见问题 | Astra Legal"
+        "es": "Preguntas frecuentes sobre la consulta legal | Astra Legal",
+        "en": "Legal consultation fees and booking FAQs | Astra Legal",
+        "zh": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系 | Astra Legal"
       },
       "description": {
-        "es": "Respuestas claras sobre el primer contacto, idiomas, alcance y expectativas razonables.",
-        "en": "Clear answers about first contact, languages, scope, and reasonable expectations.",
-        "zh": "关于初次联系、语言、范围和合理预期的清晰回答。"
+        "es": "Resuelve dudas sobre el primer contacto con Astra Legal, los idiomas disponibles, el alcance de una valoración y cómo compartir información de forma segura.",
+        "en": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
+        "zh": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,329 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Preguntas frecuentes | Astra Legal",
-        "description": "Respuestas claras sobre el primer contacto, idiomas, alcance y expectativas razonables.",
-        "url": "https://grupoastralegal.com/preguntas-frecuentes",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/preguntas-frecuentes#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Preguntas frecuentes sobre la consulta legal",
+                "item": "https://grupoastralegal.com/preguntas-frecuentes"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/preguntas-frecuentes#pagina",
+            "@type": "FAQPage",
+            "url": "https://grupoastralegal.com/preguntas-frecuentes",
+            "name": "Preguntas frecuentes sobre la consulta legal",
+            "description": "Resuelve dudas sobre el primer contacto con Astra Legal, los idiomas disponibles, el alcance de una valoración y cómo compartir información de forma segura.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/preguntas-frecuentes#ruta"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿El primer contacto crea relación abogado-cliente?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. La relación profesional requiere aceptación expresa, alcance definido y condiciones acordadas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Atienden en español, inglés y chino?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Astra Legal puede orientar el primer contacto en español, inglés o chino. El idioma de seguimiento se confirma según el asunto y la disponibilidad."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Prometen resultados?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Se explica viabilidad, riesgos y rutas posibles. Los resultados dependen de hechos, pruebas y autoridades."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué necesito para agendar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Indica el tema, tu ciudad y si tienes una fecha límite. Espera a confirmar el canal antes de enviar archivos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se cotiza la consulta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pide que te confirmen el costo de la valoración y qué incluye. Solicita por separado el presupuesto de representación y los gastos de terceros."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Legal consultation fees and booking FAQs",
+                  "item": "https://grupoastralegal.com/preguntas-frecuentes?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=en#pagina",
+              "@type": "FAQPage",
+              "url": "https://grupoastralegal.com/preguntas-frecuentes?lang=en",
+              "name": "Legal consultation fees and booking FAQs",
+              "description": "What should you share when booking a call? Learn about consultation fees, language options and when an attorney-client relationship begins at Astra Legal.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=en#ruta"
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Does first contact create an attorney-client relationship?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. A professional relationship requires express acceptance, defined scope, and agreed terms."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you support Spanish, English, and Chinese?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Astra Legal can guide the first contact in Spanish, English, or Chinese. The follow-up language is confirmed based on the matter and availability."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you promise outcomes?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Viability, risks, and possible routes are explained. Outcomes depend on facts, evidence, and authorities."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What do I need to book?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Share the topic, city and any deadline. Confirm a channel before sending files."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How are fees determined?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Confirm the consultation fee and scope. Ask separately about representation fees and third-party expenses."
+                  }
+                }
+              ]
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系",
+                  "item": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh#pagina",
+              "@type": "FAQPage",
+              "url": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh",
+              "name": "墨西哥法律咨询常见问题｜首次联系律师、中文沟通安排、服务范围与律师委托关系",
+              "description": "第一次联系 Astra Legal 应该提供什么信息？可以用中文咨询墨西哥法律问题吗？了解西班牙语、英语和中文沟通的安排，以及初步评估与正式委托的区别。发送咨询信息前，建议先列出事项背景和重要日期，确认哪些文件适合提供。本页还说明如何明确服务范围与约定条件，以及为什么具体结论需要个案审查。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/preguntas-frecuentes?lang=zh#ruta"
+              },
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "初次联系是否建立律师客户关系？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "不会。专业关系需要明确接受、确定范围和约定条件。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "是否支持西班牙语、英语和中文？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Astra Legal 可用西班牙语、英语或中文引导初次联系。后续沟通语言将根据事项和可用性确认。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "是否承诺结果？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "不承诺。我们说明可行性、风险和路径，结果取决于事实、证据和主管机关。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "预约时需要提供什么？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请说明咨询主题、所在城市和期限。发送文件前请先确认安全渠道。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "如何确认咨询费用？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "请先确认咨询费用和范围，另行询问代理费及第三方费用。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

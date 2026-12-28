@@ -5,15 +5,15 @@
   "lang": "en",
   "dictionary": {
     "page": {
-      "eyebrow": "Astra Legal",
+      "eyebrow": "Shield against SAT and government ministries",
       "title": "Shield against SAT and government ministries",
       "summary": "If SAT or another government ministry seeks to stop or fine you or your company, you can count on our shield to protect you.",
       "intro": "Every authority act has timing and consequences. We organize the file, define the route, and make sure the strategy is supported by evidence.",
-      "asideTitle": "Useful when the matter involves",
+      "asideTitle": "Documents for your consultation",
       "asideItems": [
-        "Fines, tax credits, and resolutions",
-        "Administrative remedies",
-        "Trial and amparo"
+        "Complete official letter or decision, including attachments.",
+        "Electronic acknowledgment or proof of service.",
+        "Related tax returns, payments and prior responses."
       ],
       "cards": [
         {
@@ -56,95 +56,57 @@
           "rel": ""
         }
       ],
-      "trustEyebrow": "Practical trust",
-      "trustTitle": "Before acting, the matter is organized.",
-      "trustDescription": "Each service starts with context, scope, and a responsible route. Sensitive information is requested only when the channel and objective are clear.",
-      "trustItems": [
-        {
-          "icon": "fact_check",
-          "title": "Clear method",
-          "description": "Facts, documents, deadlines, and risks are separated before recommending an action.",
-          "benefits": [
-            "Verifiable judgment"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "security",
-          "title": "Information care",
-          "description": "The first contact stays general until scope and channel are confirmed.",
-          "benefits": [
-            "No unnecessary attachments"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "translate",
-          "title": "Multilingual attention",
-          "description": "The first approach can be prepared in Spanish, English, or Chinese depending on the matter.",
-          "benefits": [
-            "National and international context"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "moduleEyebrow": "Defense module",
-      "moduleTitle": "Deadlines, evidence, and route before responding.",
-      "moduleDescription": "Defense against authorities requires a quick read of the act, its consequences, and evidence that can support the strategy.",
-      "moduleItems": [
-        {
-          "icon": "schedule",
-          "title": "Procedural clock",
-          "description": "Critical dates are set to avoid late responses or lost routes.",
-          "benefits": [
-            "Defense calendar",
-            "Urgency alerts"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "fact_check",
-          "title": "Evidence matrix",
-          "description": "Each argument is tied to facts, documents, and applicable criteria.",
-          "benefits": [
-            "Verifiable facts",
-            "Document support"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        },
-        {
-          "icon": "gavel",
-          "title": "Route selection",
-          "description": "Remedy, trial, amparo, or institutional conversation are compared by matter.",
-          "benefits": [
-            "Cost and consequence",
-            "Documented execution"
-          ],
-          "href": "",
-          "linkLabel": "",
-          "target": "_self",
-          "rel": ""
-        }
-      ],
-      "ctaTitle": "Share the context before deciding the route.",
-      "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
+      "ctaTitle": "Ready to discuss your case?",
+      "ctaDescription": "Ask about scope and fees when booking. If you received a notice, mention its date when you first contact us.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Go to contact",
+      "searchTitle": "Tax defense before the SAT and administrative litigation",
+      "answer": "Received a fine, tax assessment or formal request? Keep the document and proof of service. Through Escudo vs SAT y Secretarías de Gobierno, Astra Legal reviews what the authority requires, when the deadline falls and which remedies may apply.",
+      "stepsLabel": "Preparing for a consultation",
+      "stepList": "<ol><li>Identify the authority, type of document and what it requests.</li><li>Note when and how you received notice.</li><li>Have the deadline checked before choosing how to respond.</li></ol>",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hello%2C%20Astra%20Legal.%20I%20would%20like%20to%20arrange%20a%20consultation%20about%20a%20government%20notice.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files.",
+      "questionLabel": "Frequently asked questions",
+      "answers": [
+        {
+          "q": "Does a request from the SAT mean I’ve been fined?",
+          "a": "It may simply request information or documents. Check whether the notice also imposes a penalty or determines an amount due. Its terms guide your response."
+        },
+        {
+          "q": "When can I file a recurso de revocación?",
+          "a": "This administrative appeal challenges certain federal tax actions. Article 121 of the Código Fiscal de la Federación generally allows 30 days beginning the day after notice takes legal effect. Exceptions apply."
+        },
+        {
+          "q": "What is a federal juicio de nulidad?",
+          "a": "The Tribunal Federal de Justicia Administrativa reviews whether a decision is lawful. For final decisions, Article 13 of the Ley Federal de Procedimiento Contencioso Administrativo generally allows 30 days beginning the day after notice takes legal effect."
+        },
+        {
+          "q": "Can I seek amparo directly?",
+          "a": "It depends on the act, the rights affected and whether you must first exhaust another remedy. The Ley de Amparo generally allows 15 days, with exceptions and different starting dates. Have the notice reviewed immediately."
+        },
+        {
+          "q": "Do these deadlines apply to a municipal fine?",
+          "a": "Local fines may follow different rules and deadlines. Identify the state, municipality and issuing authority to determine the applicable law."
+        },
+        {
+          "q": "What should I share when I first contact you?",
+          "a": "State the authority, type of action and date of notice. Use an agreed channel for case files. Never share passwords or e.firma files."
+        }
+      ],
+      "references": "References",
+      "sourceList": [
+        "Código Fiscal de la Federación, Articles 116 to 121 and 127",
+        "Ley Federal de Procedimiento Contencioso Administrativo, Articles 2 and 13",
+        "Ley de Amparo, Articles 17, 18 and 61"
+      ],
+      "moreTitle": "Related services and guides",
+      "moreLink0": "Explore whether you could recover overpaid ISAI",
+      "moreLink1": "Legal consulting for governments",
+      "byline": "Astra Legal · Updated December 27, 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Founding Attorney, Astra Legal",
+      "notice": "General information only. This is not legal advice or a guarantee of results. Options and deadlines depend on your case."
     }
   }
 }

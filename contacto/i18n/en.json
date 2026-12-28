@@ -6,8 +6,8 @@
   "dictionary": {
     "page": {
       "eyebrow": "Astra Legal",
-      "title": "Contact",
-      "summary": "Schedule an initial assessment or send a message with the essential context of your matter.",
+      "title": "Book a legal consultation",
+      "summary": "Pick a time for a call or contact us on WhatsApp. If you received a notice, tell us when.",
       "intro": "To protect your information, share only general context, important dates, and preferred follow-up in the first message. Sensitive documents are requested after scope confirmation.",
       "asideTitle": "Useful when the matter involves",
       "asideItems": [
@@ -104,7 +104,12 @@
       "ctaTitle": "Share the context before deciding the route.",
       "ctaDescription": "Astra Legal can review general context and identify a responsible next step. Do not send sensitive documents until the channel and scope are confirmed.",
       "primaryLabel": "Schedule assessment",
-      "secondaryLabel": "Go to contact"
+      "secondaryLabel": "Privacy notice",
+      "policy": "Privacy notice",
+      "whats": "Chat on WhatsApp",
+      "book": "Book a consultation",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%20Astra%20Legal%2C%20quiero%20solicitar%20una%20valoraci%C3%B3n%20inicial.",
+      "discretion": "Start with the subject and your city. Avoid sending sensitive details or files."
     }
   }
 }

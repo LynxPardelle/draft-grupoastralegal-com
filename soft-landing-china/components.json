@@ -69,8 +69,8 @@
         "tag": "image",
         "src": "",
         "alt": "Astra Legal",
-        "width": 1204,
-        "height": 379,
+        "width": 384,
+        "height": 121,
         "loading": "eager",
         "decoding": "async",
         "fetchPriority": "high",
@@ -1123,7 +1123,8 @@
         "classes": "astraChinaWrap astraChinaFooterInner",
         "components": [
           "astraChinaFooterIdentity",
-          "astraChinaFooterLinks"
+          "astraChinaFooterLinks",
+          "astraChinaDisclaimer"
         ]
       }
     },
@@ -1678,6 +1679,17 @@
           "astraChinaEyebrowLineOnDark",
           "astraChinaContactEyebrow"
         ]
+      }
+    },
+    {
+      "id": "astraChinaDisclaimer",
+      "type": "text",
+      "valueInstructions": "set:config.text,i18n,footer.disclaimer;set:config.styles,i18n,page.presentation.styles.footer",
+      "config": {
+        "id": "astra-china-disclaimer",
+        "tag": "p",
+        "text": "",
+        "classes": "astraChinaFooterText ank-m-0 ank-lineHeight-1_6"
       }
     }
   ]

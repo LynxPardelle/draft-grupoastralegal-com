@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "que-hacer-si-impugnan-un-testamento",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Sucesiones y testamentos",
+      "title": "¿Qué hago si impugnan el testamento de un familiar?",
+      "summary": "Si recibiste una notificación, conserva todas las hojas y los anexos, apunta cuándo y cómo te la entregaron y pide una revisión jurídica cuanto antes. Para conocer el plazo de respuesta hay que leer el documento y revisar qué reglas aplican al expediente.",
+      "sections": [
+        {
+          "heading": "Identifica el motivo del desacuerdo",
+          "text": "Que un familiar cuestione el reparto puede significar varias cosas. Quizá duda de la validez del testamento, quizá falta un inmueble en el inventario o quizá se opone a que alguien reciba una casa en particular. Busca en el escrito qué pide exactamente la otra persona y a quién se dirige."
+        },
+        {
+          "heading": "¿Se detiene toda la sucesión?",
+          "text": "Depende del procedimiento y de la resolución. Por ejemplo, cuando aplica el artículo 734 del Código Nacional de Procedimientos Civiles y Familiares, la impugnación de validez que ahí se regula suspende la adjudicación de los bienes. Otras actuaciones pueden continuar. Hay que verificar la vigencia de esa regla para tu caso."
+        },
+        {
+          "heading": "Prepara una cronología para la consulta",
+          "text": "Ordena las fechas de los testamentos que conozcas, el fallecimiento, el inicio de la sucesión y las notificaciones. Distingue los hechos que puedes documentar de lo que recuerdas por conversaciones. Lleva las copias disponibles y pregunta qué trámite requiere atención primero, aunque te falten antecedentes."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20herencias%20y%20testamentos.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Nacional de Procedimientos Civiles y Familiares · arts. 734, 777, 778 y 809, régimen transitorio (PDF)"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Sucesiones y testamentos",
+      "relatedLink1": "¿Dónde se tramita una herencia con inmuebles en varios estados?",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

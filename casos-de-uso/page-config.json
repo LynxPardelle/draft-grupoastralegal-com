@@ -16,65 +16,50 @@
   },
   "seo": {
     "title": {
-      "es": "Casos de uso | Astra Legal",
-      "en": "Use cases | Astra Legal",
-      "zh": "使用场景 | Astra Legal"
+      "es": "Cuándo consultar a un abogado en México | Astra Legal",
+      "en": "When to speak with a lawyer in Mexico | Astra Legal",
+      "zh": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形 | Astra Legal"
     },
     "description": {
-      "es": "Situaciones donde Astra Legal puede ordenar la estrategia antes de que el problema escale.",
-      "en": "Situations where Astra Legal can organize strategy before the problem escalates.",
-      "zh": "Astra Legal 可在问题升级前整理策略的典型场景。"
+      "es": "Identifica situaciones familiares, empresariales y fiscales en las que conviene una revisión legal. Encuentra el servicio y prepara tu primera consulta.",
+      "en": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
+      "zh": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。"
     },
-    "canonical": "https://grupoastralegal.com/casos-de-uso",
+    "canonical": {
+      "es": "https://grupoastralegal.com/casos-de-uso",
+      "en": "https://grupoastralegal.com/casos-de-uso?lang=en",
+      "zh": "https://grupoastralegal.com/casos-de-uso?lang=zh"
+    },
     "robots": "index,follow,max-image-preview:large",
-    "keywords": {
-      "es": [
-        "Astra Legal",
-        "estrategia jurídica",
-        "soft landing México",
-        "defensa administrativa",
-        "protección patrimonial"
-      ],
-      "en": [
-        "Astra Legal",
-        "legal strategy Mexico",
-        "soft landing Mexico",
-        "administrative defense",
-        "asset protection"
-      ],
-      "zh": [
-        "Astra Legal",
-        "墨西哥法律策略",
-        "企业落地",
-        "行政防御",
-        "资产保护"
-      ]
-    },
     "openGraph": {
       "title": {
-        "es": "Casos de uso | Astra Legal",
-        "en": "Use cases | Astra Legal",
-        "zh": "使用场景 | Astra Legal"
+        "es": "Cuándo consultar a un abogado en México | Astra Legal",
+        "en": "When to speak with a lawyer in Mexico | Astra Legal",
+        "zh": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形 | Astra Legal"
       },
       "description": {
-        "es": "Situaciones donde Astra Legal puede ordenar la estrategia antes de que el problema escale.",
-        "en": "Situations where Astra Legal can organize strategy before the problem escalates.",
-        "zh": "Astra Legal 可在问题升级前整理策略的典型场景。"
+        "es": "Identifica situaciones familiares, empresariales y fiscales en las que conviene una revisión legal. Encuentra el servicio y prepara tu primera consulta.",
+        "en": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
+        "zh": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。"
       },
-      "url": "https://grupoastralegal.com/casos-de-uso",
+      "url": {
+        "es": "https://grupoastralegal.com/casos-de-uso",
+        "en": "https://grupoastralegal.com/casos-de-uso?lang=en",
+        "zh": "https://grupoastralegal.com/casos-de-uso?lang=zh"
+      },
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
     },
     "twitter": {
       "title": {
-        "es": "Casos de uso | Astra Legal",
-        "en": "Use cases | Astra Legal",
-        "zh": "使用场景 | Astra Legal"
+        "es": "Cuándo consultar a un abogado en México | Astra Legal",
+        "en": "When to speak with a lawyer in Mexico | Astra Legal",
+        "zh": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形 | Astra Legal"
       },
       "description": {
-        "es": "Situaciones donde Astra Legal puede ordenar la estrategia antes de que el problema escale.",
-        "en": "Situations where Astra Legal can organize strategy before the problem escalates.",
-        "zh": "Astra Legal 可在问题升级前整理策略的典型场景。"
+        "es": "Identifica situaciones familiares, empresariales y fiscales en las que conviene una revisión legal. Encuentra el servicio y prepara tu primera consulta.",
+        "en": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
+        "zh": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。"
       },
       "card": "summary_large_image",
       "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg"
@@ -84,30 +69,203 @@
     "entries": [
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Casos de uso | Astra Legal",
-        "description": "Situaciones donde Astra Legal puede ordenar la estrategia antes de que el problema escale.",
-        "url": "https://grupoastralegal.com/casos-de-uso",
-        "inLanguage": [
-          "es",
-          "en",
-          "zh"
-        ],
-        "provider": {
-          "@type": "LegalService",
-          "name": "Astra Legal",
-          "url": "https://grupoastralegal.com",
-          "telephone": "+52 33 1993 7983",
-          "email": "grupoastralegal@gmail.com",
-          "areaServed": "Mexico",
-          "availableLanguage": [
-            "Spanish",
-            "English",
-            "Chinese"
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/casos-de-uso#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Cuándo consultar a un abogado en México",
+                "item": "https://grupoastralegal.com/casos-de-uso"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/casos-de-uso#pagina",
+            "@type": "WebPage",
+            "url": "https://grupoastralegal.com/casos-de-uso",
+            "name": "Cuándo consultar a un abogado en México",
+            "description": "Identifica situaciones familiares, empresariales y fiscales en las que conviene una revisión legal. Encuentra el servicio y prepara tu primera consulta.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "breadcrumb": {
+              "@id": "https://grupoastralegal.com/casos-de-uso#ruta"
+            }
+          }
+        ]
+      }
+    ],
+    "entriesByLanguage": {
+      "en": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "Founding attorney",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/casos-de-uso?lang=en#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://grupoastralegal.com/?lang=en"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "When to speak with a lawyer in Mexico",
+                  "item": "https://grupoastralegal.com/casos-de-uso?lang=en"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/casos-de-uso?lang=en#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/casos-de-uso?lang=en",
+              "name": "When to speak with a lawyer in Mexico",
+              "description": "Explore examples involving a new business, a home purchase or a dismissal. Learn which records to keep and when to ask a lawyer in Mexico for a review.",
+              "inLanguage": "en",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/casos-de-uso?lang=en#ruta"
+              }
+            }
           ]
         }
-      }
-    ]
+      ],
+      "zh": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@id": "https://grupoastralegal.com/#firma",
+              "@type": "LegalService",
+              "name": "Astra Legal",
+              "url": "https://grupoastralegal.com/",
+              "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+              "telephone": "+523319937983",
+              "email": "grupoastralegal@gmail.com",
+              "areaServed": {
+                "@type": "Country",
+                "name": "México"
+              },
+              "founder": {
+                "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+              }
+            },
+            {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+              "@type": "Person",
+              "name": "José Luis Ortega Ochoa",
+              "jobTitle": "创始律师",
+              "worksFor": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+              "url": "https://grupoastralegal.com/quienes-somos"
+            },
+            {
+              "@id": "https://grupoastralegal.com/casos-de-uso?lang=zh#ruta",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首页",
+                  "item": "https://grupoastralegal.com/?lang=zh"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形",
+                  "item": "https://grupoastralegal.com/casos-de-uso?lang=zh"
+                }
+              ]
+            },
+            {
+              "@id": "https://grupoastralegal.com/casos-de-uso?lang=zh#pagina",
+              "@type": "WebPage",
+              "url": "https://grupoastralegal.com/casos-de-uso?lang=zh",
+              "name": "何时需要在墨西哥咨询律师？企业跨境投资、家庭财产变动与员工劳动争议常见情形",
+              "description": "准备投资、购房或处理劳动争议时，哪些问题值得先请律师核查？通过墨西哥企业落地、家庭财产变动和收到行政通知等典型情形，了解何时需要整理合同、确认许可或记录送达日期。您可以对照自己的情况，列出已知事实、关键文件和待解决的问题。这些场景仅用于说明咨询思路，具体的处理方案取决于个案审查。",
+              "inLanguage": "zh",
+              "publisher": {
+                "@id": "https://grupoastralegal.com/#firma"
+              },
+              "breadcrumb": {
+                "@id": "https://grupoastralegal.com/casos-de-uso?lang=zh#ruta"
+              }
+            }
+          ]
+        }
+      ]
+    }
   },
   "analytics": {
     "sectionIds": [

@@ -9,26 +9,39 @@
       "title": "了解您是否可以追回多缴的 ISAI",
       "summary": "如果您在墨西哥城、洛斯卡沃斯或图卢姆购买了住宅或公寓，只需回答三个问题，即可获得参考估算，无需注册，也无需承诺。",
       "intro": "我们会审查您的购房合同、ISAI 缴款凭证及适用时限，以确认是否存在清晰的追回途径。计算结果仅为一般估算，并非保证。",
-      "asideTitle": "开始前须知",
-      "asideItems": ["三个问题", "免费估算", "正式法律程序"],
+      "asideTitle": "咨询前准备的材料",
+      "asideItems": [
+        "购房产权文书或买卖合同。",
+        "注明日期和金额的 ISAI 缴款凭证。",
+        "公证处费用明细和房产估价报告（如有）。"
+      ],
       "cards": [
         {
           "icon": "saved_search",
           "title": "评估您的情况",
           "description": "我们会审查合同、ISAI 缴款凭证及适用时限，以确认是否可以申请追回。",
-          "benefits": ["合同与凭证", "适用时限"]
+          "benefits": [
+            "合同与凭证",
+            "适用时限"
+          ]
         },
         {
           "icon": "assignment",
           "title": "制定法律策略",
           "description": "如果您的情况符合条件，我们会整理完整材料并向相应主管部门启动程序。",
-          "benefits": ["清晰法律路径", "完整材料"]
+          "benefits": [
+            "清晰法律路径",
+            "完整材料"
+          ]
         },
         {
           "icon": "account_balance_wallet",
           "title": "持续跟进",
           "description": "我们会陪同程序直至作出决定，并在每个阶段向您说明进展。",
-          "benefits": ["持续跟进", "清晰沟通"]
+          "benefits": [
+            "持续跟进",
+            "清晰沟通"
+          ]
         }
       ],
       "calculator": {
@@ -37,9 +50,18 @@
         "description": "三个问题。无需注册，无任何承诺。",
         "cityLabel": "您的房产购买于哪里？",
         "cityOptions": [
-          { "value": 8, "label": "墨西哥城" },
-          { "value": 3, "label": "洛斯卡沃斯" },
-          { "value": -3, "label": "图卢姆" }
+          {
+            "value": 8,
+            "label": "墨西哥城"
+          },
+          {
+            "value": 3,
+            "label": "洛斯卡沃斯"
+          },
+          {
+            "value": -3,
+            "label": "图卢姆"
+          }
         ],
         "propertyLabel": "购买房产时的价格是多少？",
         "propertyPlaceholder": "例如 5,000,000",
@@ -47,19 +69,45 @@
         "sliderHint": "滑动或输入准确价格。也可手动输入超过两千万墨西哥比索的金额。",
         "sliderOutOfScale": "输入的价格超出了滑块范围；估算将使用您输入的准确金额。",
         "propertyValidation": [
-          { "type": "required", "message": "请输入房产购买价格。" },
-          { "type": "min", "value": 1000000, "message": "请输入至少 $1,000,000 MXN 的金额。" }
+          {
+            "type": "required",
+            "message": "请输入房产购买价格。"
+          },
+          {
+            "type": "min",
+            "value": 1000000,
+            "message": "请输入至少 $1,000,000 MXN 的金额。"
+          }
         ],
         "yearLabel": "您在哪一年购买了该房产？",
         "yearOptions": [
-          { "value": 2021, "label": "2021" },
-          { "value": 2022, "label": "2022" },
-          { "value": 2023, "label": "2023" },
-          { "value": 2024, "label": "2024" }
+          {
+            "value": 2021,
+            "label": "2021"
+          },
+          {
+            "value": 2022,
+            "label": "2022"
+          },
+          {
+            "value": 2023,
+            "label": "2023"
+          },
+          {
+            "value": 2024,
+            "label": "2024"
+          }
         ],
         "yearValidation": [
-          { "type": "required", "message": "请选择购买年份。" },
-          { "type": "pattern", "value": "^(2021|2022|2023|2024)$", "message": "请选择购买年份。" }
+          {
+            "type": "required",
+            "message": "请选择购买年份。"
+          },
+          {
+            "type": "pattern",
+            "value": "^(2021|2022|2023|2024)$",
+            "message": "请选择购买年份。"
+          }
         ],
         "errors": {
           "propertyRequired": "请输入房产购买价格。",
@@ -75,10 +123,56 @@
         "resultCta": "通过 WhatsApp 联系 Astra Legal",
         "reset": "重新计算"
       },
-      "ctaTitle": "您是否在墨西哥城、洛斯卡沃斯或图卢姆购买过房产？",
+      "ctaTitle": "需要咨询您的情况吗？",
       "ctaDescription": "我们会审查您的具体情况和适用时限，以确认是否存在可行的追回途径。",
       "primaryLabel": "预约初步评估",
-      "secondaryLabel": "查看联系方式"
+      "secondaryLabel": "查看联系方式",
+      "searchTitle": "在墨西哥买房时缴纳的 ISAI 可以退吗？",
+      "answer": "要评估能否申请退还不动产购置税（Impuesto sobre Adquisición de Inmuebles，简称 ISAI），需要核查缴税地点、日期和计税方式。Astra Legal 的计算器可估算在墨西哥城（Ciudad de México）、Los Cabos 和 Tulum 购房的相关金额。",
+      "stepsLabel": "如何准备咨询",
+      "stepList": "<ol><li>确认购房地点和缴税日期。</li><li>在公证处的费用明细中找到 ISAI。</li><li>请专业人士核查计税方式及现行期限。</li></ol>",
+      "calcNote": "计算器适用于 2021 至 2024 年间购买且价格不少于 100 万墨西哥比索的房产。其他情况请直接咨询。",
+      "whats": "通过 WhatsApp 咨询",
+      "book": "预约咨询",
+      "writeTo": "https://wa.me/5213319937983?text=%E6%82%A8%E5%A5%BD%EF%BC%8CAstra%20Legal%E3%80%82%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%EF%BC%8C%E4%B8%BB%E9%A2%98%E6%98%AF%E8%B4%AD%E6%88%BF%E7%A8%8E%E5%A4%8D%E6%A0%B8%E3%80%82",
+      "discretion": "首次联系时请提供咨询主题和所在城市，勿发送文件或敏感信息。",
+      "questionLabel": "常见问题",
+      "answers": [
+        {
+          "q": "ISAI 和房产税（predial）一样吗？",
+          "a": "二者不同。此次核查针对取得房产时缴纳的税款。如果您只知道办理产权文书的总费用，请向公证处索取明细和缴款证明。"
+        },
+        {
+          "q": "墨西哥最高法院如何裁定墨西哥城（CDMX）的 ISAI 问题？",
+          "a": "在登记号为 2032742 的裁判要旨中，最高法院认定，墨西哥城《Código Fiscal capitalino》第 113 条在 2024 年适用的税率表违反了税收比例原则。仅凭这一裁判要旨不会自动获得退税。"
+        },
+        {
+          "q": "Los Cabos 或 Tulum 也适用同一裁判标准吗？",
+          "a": "上述裁判针对墨西哥城（Ciudad de México）2024 年的税率表。对于 Los Cabos 和 Tulum 的购房交易，需要核查当地相应年度的规定及实际计税方式。"
+        },
+        {
+          "q": "我还有多长时间可以申请核查？",
+          "a": "请尽早咨询。具体期限取决于地点、缴税日期、收到的通知及可用的救济途径。计算器可选某个年份，并不代表您仍在期限内。"
+        },
+        {
+          "q": "如何核查 2024 年在墨西哥城（CDMX）购房的情况？",
+          "a": "假设购房人在 2024 年买了一套公寓，只知道支付给公证处的总金额。应先查清 ISAI 金额，再核对计税依据、税率表和收据，评估是否仍有可行的救济途径。"
+        },
+        {
+          "q": "计算器没有我的购房年份或金额怎么办？",
+          "a": "请提供购房城市和年份，申请单独评估。计算器的范围仅用于估算，请勿为了得到结果而更改购房年份或价格。"
+        }
+      ],
+      "references": "参考资料",
+      "sourceList": [
+        "Suprema Corte de Justicia de la Nación，关于 CDMX 2024 年税率表的裁判要旨，登记号 2032742"
+      ],
+      "moreTitle": "相关服务和指南",
+      "moreLink0": "应对 SAT 及政府部门的法律护盾",
+      "moreLink1": "婚姻、离婚与资产保护",
+      "byline": "Astra Legal · 更新于 2026 年 12 月 27 日",
+      "attorneyLink": "José Luis Ortega Ochoa 律师 · Astra Legal 创始律师",
+      "notice": "本文仅供参考，不构成法律意见或结果保证。具体途径与期限取决于个案。"
     }
   }
 }

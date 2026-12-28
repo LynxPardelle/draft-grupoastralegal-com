@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "domain": "grupoastralegal.com",
+  "pageId": "divorcio-y-convenios",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "back": "Servicios legales",
+      "title": "¿Cómo preparar un convenio de divorcio en México?",
+      "summary": "Empieza por separar los acuerdos que ya existen de los temas pendientes. Si hay hijos, anota sus necesidades, horarios y gastos. Después identifica la vivienda, los bienes, las deudas y el régimen matrimonial. Con esa información se puede revisar qué proponer y qué puntos requieren atención inmediata según la entidad.",
+      "sections": [
+        {
+          "heading": "Hijos, gastos y convivencia",
+          "text": "Prepara un calendario realista de escuela, traslados y cuidados. Haz una lista de gastos habituales y extraordinarios. Describe cómo se cubren hoy y qué cambios prevés. Evita incluir datos de menores en el primer mensaje."
+        },
+        {
+          "heading": "Vivienda y obligaciones compartidas",
+          "text": "Ubica el acta de matrimonio, las capitulaciones si existen y los contratos de crédito. Distingue quién aparece como propietario, quién firmó cada obligación y quién realiza los pagos."
+        },
+        {
+          "heading": "Revisión de la propuesta",
+          "text": "Antes de firmar, revisa qué hará cada persona, cuándo y cómo quedará constancia del cumplimiento. Si ya recibiste documentos del juzgado, prioriza la fecha de respuesta. Si hay riesgo para tu seguridad, pide atención especializada antes de negociar."
+        }
+      ],
+      "lastTitle": "¿Quieres revisar tu situación con Astra Legal?",
+      "next": "Solicita una valoración",
+      "direct": "Ver todas las opciones de contacto",
+      "whats": "Escribir por WhatsApp",
+      "book": "Agendar valoración",
+      "writeTo": "https://wa.me/5213319937983?text=Hola%2C%20Astra%20Legal.%20Quisiera%20una%20valoraci%C3%B3n%20sobre%20divorcio%20y%20convenios.%20%C2%BFC%C3%B3mo%20puedo%20agendarla%3F",
+      "discretion": "En el primer mensaje basta con el tema y tu ciudad. Evita enviar documentos o datos sensibles.",
+      "questionLabel": "Preguntas frecuentes",
+      "answers": [
+        {
+          "q": "¿Puedo pedir orientación si aún no tenemos un acuerdo?",
+          "a": "Sí. Identifica los temas en desacuerdo y las decisiones urgentes. El despacho puede revisar las alternativas conforme a la legislación aplicable."
+        },
+        {
+          "q": "¿Qué pasa si no tenemos hijos?",
+          "a": "Conviene revisar si quedan bienes, deudas, vivienda u otras obligaciones por resolver. Prepara el acta de matrimonio y los acuerdos patrimoniales que existan."
+        },
+        {
+          "q": "¿Cómo organizo los gastos de los hijos?",
+          "a": "Separa gastos habituales como alimentos y transporte de los extraordinarios como ciertos gastos médicos. Anota quién los cubre y qué comprobantes conservas."
+        },
+        {
+          "q": "¿Qué hago si ya hay un convenio firmado?",
+          "a": "Lleva el texto completo, la resolución que lo aprobó si existe y los comprobantes de cumplimiento. Explica qué cambió y desde cuándo."
+        },
+        {
+          "q": "¿Cómo estimar tiempos y honorarios?",
+          "a": "La entidad, los asuntos por resolver y la existencia de un procedimiento previo son datos clave. Pide un presupuesto por etapa e identifica qué sucede si se requiere una audiencia adicional."
+        }
+      ],
+      "references": "Fuentes para consultar",
+      "sourceList": [
+        "Código Civil Federal · referencia general, consulta el código de tu estado",
+        "Cámara de Diputados · Código Nacional de Procedimientos Civiles y Familiares (consulta la entrada en vigor local)"
+      ],
+      "relatedTitle": "También te puede servir",
+      "relatedLink0": "Capitulaciones y protección patrimonial",
+      "relatedLink1": "Protección patrimonial, matrimonio y divorcio",
+      "relatedLink2": "Litigio civil",
+      "byline": "Contenido de Astra Legal · Actualizado el 27 de diciembre de 2026",
+      "attorneyLink": "Lic. José Luis Ortega Ochoa · Abogado fundador, Astra Legal",
+      "notice": "Información general. No constituye asesoría legal ni garantiza un resultado. La vía y los plazos dependen de tu caso."
+    }
+  }
+}

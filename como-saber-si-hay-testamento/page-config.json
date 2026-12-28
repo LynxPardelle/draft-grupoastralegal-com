@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "pageId": "como-saber-si-hay-testamento",
+  "domain": "grupoastralegal.com",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "contentPage",
+    "siteFooter"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "local-draft",
+    "owner": "Astra Legal",
+    "review": "pending-legal-review",
+    "updatedAt": "2026-12-27"
+  },
+  "seo": {
+    "robots": "noindex,nofollow",
+    "canonical": {
+      "es": "https://grupoastralegal.com/como-saber-si-hay-testamento"
+    },
+    "title": {
+      "es": "Cómo saber si un familiar dejó testamento en México"
+    },
+    "description": {
+      "es": "Si tu familia no encuentra el testamento, conoce cómo se pide la búsqueda oficial, qué datos tener a la mano y qué hacer si aparecen varias versiones."
+    },
+    "openGraph": {
+      "type": "article",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "url": {
+        "es": "https://grupoastralegal.com/como-saber-si-hay-testamento"
+      },
+      "title": {
+        "es": "Cómo saber si un familiar dejó testamento en México"
+      },
+      "description": {
+        "es": "Si tu familia no encuentra el testamento, conoce cómo se pide la búsqueda oficial, qué datos tener a la mano y qué hacer si aparecen varias versiones."
+      }
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+      "title": {
+        "es": "Cómo saber si un familiar dejó testamento en México"
+      },
+      "description": {
+        "es": "Si tu familia no encuentra el testamento, conoce cómo se pide la búsqueda oficial, qué datos tener a la mano y qué hacer si aparecen varias versiones."
+      }
+    }
+  },
+  "analytics": {
+    "sectionIds": [
+      "main-content",
+      "site-footer"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@id": "https://grupoastralegal.com/#firma",
+            "@type": "LegalService",
+            "name": "Astra Legal",
+            "url": "https://grupoastralegal.com/",
+            "logo": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/logos/astra-legal-logo.png",
+            "telephone": "+523319937983",
+            "email": "grupoastralegal@gmail.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "México"
+            },
+            "founder": {
+              "@id": "https://grupoastralegal.com/quienes-somos#fundador"
+            }
+          },
+          {
+            "@id": "https://grupoastralegal.com/quienes-somos#fundador",
+            "@type": "Person",
+            "name": "José Luis Ortega Ochoa",
+            "jobTitle": "Abogado fundador",
+            "worksFor": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "image": "https://assets.zoolandingpage.com.mx/grupoastralegal.com/shared/images/jose-luis-portrait.jpg",
+            "url": "https://grupoastralegal.com/quienes-somos"
+          },
+          {
+            "@id": "https://grupoastralegal.com/como-saber-si-hay-testamento#ruta",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://grupoastralegal.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Sucesiones y testamentos",
+                "item": "https://grupoastralegal.com/sucesiones-y-testamentos"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Cómo saber si un familiar dejó testamento en México",
+                "item": "https://grupoastralegal.com/como-saber-si-hay-testamento"
+              }
+            ]
+          },
+          {
+            "@id": "https://grupoastralegal.com/como-saber-si-hay-testamento#articulo",
+            "@type": "Article",
+            "url": "https://grupoastralegal.com/como-saber-si-hay-testamento",
+            "name": "Cómo saber si un familiar dejó testamento en México",
+            "description": "Si tu familia no encuentra el testamento, conoce cómo se pide la búsqueda oficial, qué datos tener a la mano y qué hacer si aparecen varias versiones.",
+            "inLanguage": "es",
+            "publisher": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "headline": "¿Cómo saber si una persona fallecida dejó testamento?",
+            "author": {
+              "@id": "https://grupoastralegal.com/#firma"
+            },
+            "dateModified": "2026-12-27",
+            "mainEntityOfPage": "https://grupoastralegal.com/como-saber-si-hay-testamento",
+            "articleSection": "Sucesiones y testamentos"
+          }
+        ]
+      }
+    ]
+  }
+}
