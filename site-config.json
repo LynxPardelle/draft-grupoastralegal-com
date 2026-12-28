@@ -330,18 +330,7 @@
   },
   "sitemap": {
     "excludePaths": [
-      "/404",
-      "/sucesiones-y-testamentos",
-      "/litigio-civil",
-      "/propiedad-intelectual",
-      "/divorcio-y-convenios",
-      "/capitulaciones-y-proteccion-patrimonial",
-      "/diferencia-albacea-heredero",
-      "/que-hacer-si-impugnan-un-testamento",
-      "/herencia-inmuebles-varios-estados",
-      "/herencia-mexico-desde-el-extranjero",
-      "/como-hacer-un-testamento",
-      "/como-saber-si-hay-testamento"
+      "/404"
     ]
   }
 }
