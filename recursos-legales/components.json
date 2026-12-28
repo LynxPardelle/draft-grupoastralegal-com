@@ -467,6 +467,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.primaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction ank-width-fitContent"
@@ -623,6 +624,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.secondaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction"
@@ -673,6 +675,7 @@
       "valueInstructions": "set:config.text,i18n,page.readLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/sucesiones-y-testamentos",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -684,6 +687,7 @@
       "valueInstructions": "set:config.text,i18n,page.readLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/diferencia-albacea-heredero",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -695,6 +699,7 @@
       "valueInstructions": "set:config.text,i18n,page.readLink2",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/que-hacer-si-impugnan-un-testamento",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -706,6 +711,7 @@
       "valueInstructions": "set:config.text,i18n,page.readLink3",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/herencia-inmuebles-varios-estados",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -717,6 +723,7 @@
       "valueInstructions": "set:config.text,i18n,page.readLink4",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/herencia-mexico-desde-el-extranjero",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -728,6 +735,7 @@
       "valueInstructions": "set:config.text,i18n,page.readLink5",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/como-hacer-un-testamento",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false
@@ -739,6 +747,7 @@
       "valueInstructions": "set:config.text,i18n,page.readLink6",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/como-saber-si-hay-testamento",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere",
         "preserveLanguageQueryParam": false

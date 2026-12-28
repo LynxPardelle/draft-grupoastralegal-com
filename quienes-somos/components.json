@@ -467,6 +467,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.primaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction ank-width-fitContent"
@@ -623,6 +624,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.secondaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction"
@@ -715,6 +717,7 @@
       "valueInstructions": "set:config.text,i18n,page.explore",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/soft-landing-empresas-chinas",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }

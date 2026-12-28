@@ -329,6 +329,7 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.secondaryLabel",
       "config": {
+        "rel": "noopener noreferrer",
         "href": "/contacto",
         "text": "",
         "classes": "secondaryAction"
@@ -727,6 +728,7 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink0",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/divorcio-y-convenios",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -738,6 +740,7 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink1",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/capitulaciones-y-proteccion-patrimonial",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -749,6 +752,7 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink2",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/sucesiones-y-testamentos",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -760,6 +764,7 @@
       "valueInstructions": "set:config.text,i18n,page.moreLink3",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/litigio-civil",
         "classes": "secondaryAction ank-color-titleColor",
         "preserveLanguageQueryParam": false
@@ -794,6 +799,7 @@
       "valueInstructions": "set:config.text,i18n,page.attorneyLink",
       "config": {
         "text": "",
+        "rel": "noopener noreferrer",
         "href": "/quienes-somos",
         "classes": "ank-color-linkColor ank-fontWeight-800 ank-lineHeight-1_5 ank-textDecoration-underline ank-paddingBlock-8px ank-overflowWrap-anywhere"
       }
