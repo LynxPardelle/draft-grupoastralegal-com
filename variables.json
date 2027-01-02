@@ -3,6 +3,7 @@
   "domain": "grupoastralegal.com",
   "pageId": "allPages",
   "variables": {
+    "urlLanguageOnly": true,
     "brand": {
       "displayName": "Astra Legal",
       "tagline": "Los problemas son para resolverse. Lo imposible solo toma un poco más de tiempo.",
@@ -85,6 +86,7 @@
           },
           "href": "/soft-landing-china/eng#astra-china-main",
           "value": "/soft-landing-china/eng#astra-china-main",
+          "preserveLanguageQueryParam": false,
           "ariaLabel": {
             "es": "Soft landing para empresas internacionales",
             "en": "Soft landing for international companies",
@@ -333,6 +335,7 @@
           },
           "href": "/soft-landing-china/eng#astra-china-main",
           "value": "/soft-landing-china/eng#astra-china-main",
+          "preserveLanguageQueryParam": false,
           "ariaLabel": {
             "es": "Soft landing para empresas internacionales",
             "en": "Soft landing for international companies",
