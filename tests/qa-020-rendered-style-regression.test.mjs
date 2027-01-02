@@ -48,12 +48,15 @@ test('campaign main return target reuses the sticky-header clearance of its sect
   assert.equal(component('astraChinaSkip').config.href, `#${component('astraChinaMain').config.id}`);
 });
 
-test('QA-022 sends the campaign logo to the clean home page in each language', () => {
+test('QA-022 sends the campaign logo to the canonical home page in each language', () => {
   const brand = component('astraChinaBrandLink');
   assert.equal(brand.config.href, '/');
   assert.equal(brand.config.preserveLanguageQueryParam, false);
-  assert.equal(brand.valueInstructions, 'set:config.ariaLabel,i18n,page.nav.homeAria');
+  assert.equal(brand.valueInstructions, 'set:config.ariaLabel,i18n,page.nav.homeAria;set:config.href,i18n,ui.homeHref');
+  const home = read('default/page-config.json').seo.canonical;
   for (const locale of ['en', 'es', 'zh']) {
+    const {homeHref} = read(`i18n/${locale}.json`).dictionary.ui;
+    assert.equal(new URL(homeHref, home.es).href, home[locale]);
     assert.match(read(`soft-landing-china/i18n/${locale}.json`).dictionary.page.nav.homeAria, /Astra Legal/);
   }
 });

@@ -45,7 +45,7 @@
     {
       "id": "astraChinaBrandLink",
       "type": "link",
-      "valueInstructions": "set:config.ariaLabel,i18n,page.nav.homeAria",
+      "valueInstructions": "set:config.ariaLabel,i18n,page.nav.homeAria;set:config.href,i18n,ui.homeHref",
       "config": {
         "id": "astra-china-brand-link",
         "href": "/",

@@ -6,6 +6,7 @@
   "dictionary": {
     "ui": {
       "skipToMain": "Saltar al contenido principal",
+      "homeHref": "/",
       "selectLanguage": "es · Seleccionar idioma",
       "toggleTheme": "Cambiar tema",
       "logoAlt": "Logotipo de Astra Legal",
