@@ -7,6 +7,44 @@ const site = read('site-config');
 const origin = site.site.seo.canonicalOrigin;
 const pages = site.routes.filter(route => route.pageId !== site.notFoundPageId);
 
+test('All routes inherit URL-only language selection without a page override', () => {
+  const shared = read('variables');
+  assert.equal(shared.pageId, 'allPages');
+  assert.equal(shared.variables.urlLanguageOnly, true);
+  assert.equal(site.site.i18n.defaultLanguage, 'es');
+  assert.deepEqual(site.site.i18n.supportedLanguages.map(({code}) => code), ['es', 'en', 'zh']);
+  for (const {pageId, path} of site.routes) {
+    const page = read(pageId + '/variables');
+    assert.equal(Object.hasOwn(page.variables, 'urlLanguageOnly'), false, path);
+  }
+});
+
+test('Shared and fixed routes map each supported locale to a unique canonical URL', () => {
+  const urls = new Set();
+  const shared = pages.filter(route => !route.language);
+  const fixed = pages.filter(route => route.language);
+  assert.equal(shared.length, 18);
+  assert.equal(fixed.length, 13);
+  for (const {path, pageId, language} of pages) {
+    const {canonical} = read(pageId + '/page-config').seo;
+    for (const code of language ? [language] : ['es', 'en', 'zh']) {
+      const expected = origin + path + (language || code === 'es' ? '' : '?lang=' + code);
+      assert.equal(canonical[code], expected, path + ' ' + code);
+      assert.ok(!urls.has(expected), expected);
+      urls.add(expected);
+    }
+  }
+  assert.equal(urls.size, shared.length * 3 + fixed.length);
+});
+
+test('Menu links to the fixed English campaign do not inherit language parameters', () => {
+  const menus = read('variables').variables.navMenus;
+  for (const name of ['servicesMenu', 'mobileMenu', 'footerServices']) {
+    const entry = menus[name].find(item => item.href === '/soft-landing-china/eng#astra-china-main');
+    assert.equal(entry?.preserveLanguageQueryParam, false, name);
+  }
+});
+
 test('Language switcher name starts with the visible language code', () => {
   for (const lang of ['es', 'en', 'zh']) {
     assert.ok(read('i18n/' + lang).dictionary.ui.selectLanguage.startsWith(lang + ' '));
