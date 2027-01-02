@@ -37,6 +37,27 @@ test('Shared and fixed routes map each supported locale to a unique canonical UR
   assert.equal(urls.size, shared.length * 3 + fixed.length);
 });
 
+test('The sitemap extends the 31 public routes with all 36 English and Chinese variants', () => {
+  const routeUrls = [];
+  const variants = [];
+  for (const {pageId, language} of pages) {
+    const {canonical} = read(pageId + '/page-config').seo;
+    routeUrls.push(canonical[language ?? 'es']);
+    if (!language) variants.push(canonical.en, canonical.zh);
+  }
+  assert.equal(routeUrls.length, 31);
+  assert.equal(site.sitemap.urls.length, 36);
+  assert.deepEqual(new Set(site.sitemap.urls), new Set(variants));
+  const published = new Set([...routeUrls, ...site.sitemap.urls]);
+  assert.equal(published.size, 67);
+  assert.deepEqual(published, new Set([...routeUrls, ...variants]));
+  for (const url of published) {
+    const parsed = new URL(url);
+    assert.equal(parsed.origin, 'https://grupoastralegal.com');
+    assert.notEqual(parsed.pathname, '/404');
+  }
+});
+
 test('Menu links to the fixed English campaign do not inherit language parameters', () => {
   const menus = read('variables').variables.navMenus;
   for (const name of ['servicesMenu', 'mobileMenu', 'footerServices']) {
